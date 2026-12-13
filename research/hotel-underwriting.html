@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotel underwriting scenarios</title>
+<style>
+:root{--ink:var(--foreground,#172d3a);--faint:color-mix(in srgb,var(--ink) 68%,transparent);--rule:var(--border,#cfd9df);--tint:color-mix(in srgb,var(--ink) 6%,transparent);--teal:var(--chart-2,#13827d);--blue:var(--chart-1,#336cc7);--gold:var(--chart-4,#d49936);--round:var(--radius,10px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:14px/1.45 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+main{max-width:800px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr)}
+section{grid-area:2/1}
+section[hidden]{display:block;visibility:hidden;pointer-events:none}
+nav,.row,.label{display:flex;align-items:center;justify-content:space-between;gap:8px}
+nav{border-bottom:1px solid var(--rule);gap:0}
+button{font:inherit;color:var(--faint);background:none;border:0;cursor:pointer;font-weight:550;padding:7px;min-height:36px}
+nav button{width:33.333%;border-bottom:3px solid transparent;white-space:nowrap}
+button[aria-pressed=true]{border-color:var(--teal);color:var(--ink);font-weight:700;background:color-mix(in srgb,var(--teal) 9%,transparent);border-radius:6px 6px 0 0}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ring,#3873b0);outline-offset:2px}
+button:hover{color:var(--ink);background-color:var(--tint)}
+h2{margin:13px 0 3px;font-size:18px;letter-spacing:-.02em;line-height:1.25}
+p{margin:5px 0 9px}
+.sub,footer,.label,small{color:var(--faint);font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;margin:14px 0 6px}
+label{display:block}
+.label b,output{color:var(--ink);font-weight:650}
+input{width:100%;margin:3px 0 0;accent-color:var(--teal);height:20px;cursor:pointer}
+.figure{padding:12px 0;border-block:1px solid var(--rule);margin:8px 0 10px}
+.track{height:14px;border-radius:4px;display:flex;overflow:hidden;background:var(--tint)}
+.track i{display:block;height:100%;background:var(--blue)}
+.track i.alt{background:var(--teal)}.track i.cost{background:var(--gold)}
+.track i.other{background:repeating-linear-gradient(130deg,var(--gold) 0 4px,transparent 4px 7px)}
+.line{display:grid;grid-template-columns:132px 1fr 60px;column-gap:12px;align-items:center;font-size:13px}
+.line+.line{margin-top:8px}.line strong{text-align:right}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:2px 0 10px}
+.stats span{display:block;color:var(--faint);font-size:12px}
+.stats b{display:block;font-size:clamp(17px,3.7vw,23px);line-height:1.4;letter-spacing:-.03em}
+.note{background:var(--tint);border-radius:var(--round);padding:16px;margin:5px 0 0;font-size:13px;line-height:1.5}
+.legend{display:flex;flex-wrap:wrap;gap:4px 15px;font-size:12px;margin:9px 0 0;color:var(--faint)}
+.legend span:before{content:"";display:inline-block;height:9px;width:9px;margin-right:5px;border-radius:2px;background:var(--teal)}
+.legend span:nth-child(2):before{background:var(--gold)}
+.legend span:nth-child(3):before{background:repeating-linear-gradient(130deg,var(--gold) 0 3px,transparent 3px 5px);border:1px solid var(--gold)}
+footer{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;margin-top:4px}
+footer button{font-size:12px;text-decoration:underline;white-space:nowrap}
+@media(max-width:500px){.line{grid-template-columns:98px 1fr 47px;gap:7px}.grid{gap:7px 15px}.stats span{min-height:34px}nav button{font-size:13px;padding-inline:2px}.label{font-size:12px}.stats{gap:6px}h2{font-size:17px}.note{padding:16px}.sub{font-size:12px}}
+@media(prefers-color-scheme:dark){:root{--ink:var(--foreground,#e6eeee);--rule:var(--border,#3b464e);--teal:var(--chart-2,#43b8ac);--blue:var(--chart-1,#78a7f3);--gold:var(--chart-4,#ebb35a);color-scheme:dark}}
+</style></head>
+<body><main>
+<nav aria-label="Example portfolio size">
+<button aria-pressed="true" aria-controls="one">1 hotel</button><button aria-pressed="false" aria-controls="chain">20 hotels</button><button aria-pressed="false" aria-controls="fund">100 hotels</button>
+</nav>
+<section id="one">
+<h2>How many room nights would a water leak cost?</h2>
+<p class="sub">150 rooms · 30 nights · $180 room rate · $30 saved per lost room night</p>
+<div class="grid">
+<label><span class="label">Usual occupancy <output id="oc"></output></span><input id="occ" type="range" min="20" max="100" step="2" value="70"></label>
+<label><span class="label">Rooms closed <output id="rc"></output></span><input id="closed" type="range" min="0" max="150" step="5" value="60"></label>
+</div>
+<div class="figure">
+<div class="line"><span>Nightly demand</span><div class="track"><i id="dBar"></i></div><strong id="dem"></strong></div>
+<div class="line"><span>Rooms open</span><div class="track"><i class="alt" id="rBar"></i></div><strong id="op"></strong></div>
+</div>
+<div class="stats" aria-live="polite"><div><span>Lost room nights</span><b id="rn"></b></div><div><span>Lost room revenue</span><b id="rev"></b></div><div><span>After saved costs</span><b id="bi"></b></div></div>
+<p class="note" id="oneText"></p>
+<p class="sub">Try 60% and 90% occupancy with the same 60 rooms closed.</p>
+</section>
+<section hidden id="chain">
+<h2>Which manager deserves a closer look?</h2>
+<p class="sub">One year of guest injury claims. Manager A runs 16 hotels with 600,000 occupied room nights. Manager B runs four with 150,000.</p>
+<div class="grid">
+<label><span class="label">A claims <output id="ac"></output></span><input id="a" type="range" min="1" max="50" value="24"></label>
+<label><span class="label">B claims <output id="bc"></output></span><input id="b" type="range" min="1" max="25" value="12"></label>
+</div>
+<div class="figure">
+<p class="sub" style="margin-top:0">Claims per 10,000 occupied room nights</p>
+<div class="line"><span>Manager A</span><div class="track"><i id="aBar"></i></div><strong id="afr"></strong></div>
+<div class="line"><span>Manager B</span><div class="track"><i id="bBar" class="alt"></i></div><strong id="bfr"></strong></div>
+</div>
+<p class="note" id="twoText" aria-live="polite"></p>
+<p class="sub">Try six claims for B and 24 for A. How does the comparison change?</p>
+</section>
+<section hidden id="fund">
+<h2>How much of one storm does the owner retain?</h2>
+<p class="sub">Each affected hotel has $30 million of insured value and $6 million of eligible wind loss. A single limit applies after separate hotel deductibles.</p>
+<div class="grid">
+<label><span class="label">Hotels hit <output id="hits"></output></span><input id="sites" type="range" min="1" max="20" value="8"></label>
+<label><span class="label">Limit per storm <output id="cap"></output></span><input id="lim" type="range" min="5" max="125" step="5" value="25"></label>
+</div>
+<div class="figure">
+<div class="row"><b id="total"></b><small>Owner retains</small></div>
+<div class="line" style="margin-top:8px"><span>5% deductible</span><div class="track"><i id="p5" class="alt"></i><i id="d5" class="cost"></i><i id="u5" class="other"></i></div><strong id="r5"></strong></div>
+<div class="line"><span>2% deductible</span><div class="track"><i id="p2" class="alt"></i><i id="d2" class="cost"></i><i id="u2" class="other"></i></div><strong id="r2"></strong></div>
+<div class="legend"><span>Insurer pays</span><span>Deductibles</span><span>Over limit</span></div>
+</div>
+<div class="stats" aria-live="polite"><div><span>Insurer pays at 5%</span><b id="pay5"></b></div><div><span>Insurer pays at 2%</span><b id="pay2"></b></div><div><span>Extra recovery</span><b id="diff"></b></div></div>
+<p class="note" id="threeText"></p>
+</section>
+<footer><span>Illustrative scenarios only. Actual policy terms govern.</span><button id="reset">Reset example</button></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), put=(id,v)=>$(id).textContent=v, val=id=>+$(id).value, width=(id,x)=>$(id).style.width=100*x+'%';
+const usd=n=>'$'+n.toLocaleString('en-US'), mm=n=>'$'+Number(n.toFixed(1))+'M';
+const tabs=[...document.querySelectorAll('nav button')], pages=[...document.querySelectorAll('section')];
+function show(i){pages.forEach((p,k)=>{p.hidden=i!==k;tabs[k].setAttribute('aria-pressed',i===k?'true':'false')})}
+tabs.forEach((btn,k)=>btn.onclick=()=>show(k));
+function update(){
+const d=150*val('occ')/100,r=150-val('closed'),gap=Math.max(0,d-r),n=gap*30;
+put('oc',val('occ')+'%');put('rc',val('closed'));put('dem',d);put('op',r);width('dBar',d/150);width('rBar',r/150);
+put('rn',n.toLocaleString('en-US'));put('rev',usd(n*180));put('bi',usd(n*150));
+put('oneText',(gap?'Demand exceeds capacity by '+gap+' rooms each night.':'The remaining rooms can absorb all expected bookings.')+' This assumes identical nights and interchangeable rooms. Check actual bookings, room types and group commitments before estimating business income loss.');
+const a=val('a'),b=val('b'),fa=a/60,fb=b/15,maxRate=Math.max(fa,fb);
+put('ac',a);put('bc',b);put('afr',fa.toFixed(2));put('bfr',fb.toFixed(2));width('aBar',fa/maxRate);width('bBar',fb/maxRate);
+put('twoText',(fa===fb?'Both managers have the same claim frequency.':'Manager '+(fa>fb?'A':'B')+' has '+Number((maxRate/Math.min(fa,fb)).toFixed(2))+' times the claim frequency of manager '+(fa>fb?'B':'A')+'.')+' Compare incident reporting, amenities, claim severity and local conditions before attributing the difference to management.');
+const sites=val('sites'),t=6*sites,cap=val('lim');
+put('hits',sites);put('cap',mm(cap));put('total',mm(t)+' total loss');
+function layer(percent){let ded=sites*30*percent/100,pay=Math.min(cap,t-ded),over=t-ded-pay; width('p'+percent,pay/t);width('d'+percent,ded/t);width('u'+percent,over/t);put('r'+percent,mm(t-pay));put('pay'+percent,mm(pay));return {pay,ded,over};}
+let x=layer(5),y=layer(2),diff=y.pay-x.pay;put('diff',mm(diff));
+put('threeText','At 5%, the owner absorbs '+mm(x.ded)+' in deductibles and '+mm(x.over)+' above the limit. '+(diff<0.001?'The storm limit caps both payouts. Raising it could help more here than buying a lower deductible.':'Lowering the deductible to 2% recovers an additional '+mm(diff)+' for this event. Compare that benefit with the premium difference.'));
+}
+document.querySelectorAll('input').forEach(input=>input.oninput=update);
+$('reset').onclick=()=>{document.querySelectorAll('section:not([hidden]) input').forEach(input=>input.value=input.defaultValue);update()};
+update();
+</script>
+</body></html>
