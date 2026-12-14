@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Underwriting intelligence · Evidence library</title>
+<style>
+:root{--ink:#163833;--muted:#516661;--border:#d6dfdb;--bg:#f4f5ef;--teal:#075a50;--gold:#93521c;--hi:#e6f2eb;--white:#fff}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.54 system-ui,-apple-system,sans-serif}header{background:#103e39;color:#fefdf4}main,.head{max-width:1410px;margin:auto;padding:22px 4%}.head{display:flex;align-items:center;justify-content:space-between;gap:20px}.head small{color:#e1bd85}.emblem{display:flex;align-items:center;gap:13px}.emblem svg{flex:none}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(24px,3vw,35px);line-height:1.2}h2{font-size:clamp(23px,3vw,32px);line-height:1.13}h3{font-size:16px;margin-bottom:5px}small,.cap{font-size:11px;font-weight:720;letter-spacing:.105em;text-transform:uppercase;color:var(--muted)}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button,select,input[type=search]{padding:10px 12px;border:1px solid #b8cac3;border-radius:7px;background:white;max-width:100%}button:hover{border-color:var(--teal)}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #d39a47;outline-offset:2px}button.solid{background:var(--teal);color:white;border:1px solid var(--teal)}.head button{color:white;border-color:#94b7ad;background:transparent}a{color:#08695e;text-underline-offset:3px}label{font-size:14px}select{width:100%;margin-top:4px;font-weight:550}input[type=checkbox]{accent-color:var(--teal);width:16px;height:16px;vertical-align:-3px}
+.filters{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:18px;align-items:end}.checks{display:flex;flex-direction:column;gap:4px;padding:5px 0}.checks label{cursor:pointer}.ops{margin-top:9px;color:var(--muted);font-size:14px}.ops summary{cursor:pointer;width:max-content;max-width:100%}.ops div{display:flex;gap:8px 18px;flex-wrap:wrap;margin:8px 0}.ops label{display:block}
+.nav{display:flex;gap:5px;flex-wrap:wrap;margin:17px 0}.nav button{font-size:14px;font-weight:580;border:1px solid var(--border);padding:9px 13px}.nav button[aria-pressed=true]{background:#123f3a;color:white}.nav span{opacity:.8;font-size:12px;margin-left:7px}
+.hero{border:1px solid var(--border);border-left:4px solid var(--teal);border-radius:5px;background:white;display:grid;grid-template-columns:1.32fr 1fr;gap:25px;padding:20px 24px}.hero small{color:var(--gold)}.hero h2{margin:6px 0 8px}.hero .how{border-left:1px solid var(--border);padding-left:22px;align-self:center}.hero p{max-width:75ch}.hero p+p{margin-top:9px}.how strong{display:block;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:19px 0 12px}.tools input{width:350px;flex:1 1 240px;max-width:450px}.tools span{margin-right:auto;color:var(--muted);font-size:14px}.tools button{font-size:14px}.tools .solid{margin-left:auto}.split{display:grid;grid-template-columns:minmax(270px,.8fr) minmax(0,1.65fr);gap:15px;align-items:start}.rail,.detail{background:white;border:1px solid var(--border);border-radius:7px;overflow:hidden}.rail{max-height:660px;overflow-y:auto}.row{display:block;width:100%;border:0;border-bottom:1px solid #e3e8e5;border-radius:0;text-align:left;padding:12px 17px}.row small{display:block;color:var(--muted);letter-spacing:.045em}.row b{font-weight:610}.row:hover{background:#f4f8f6}.row[aria-pressed=true]{background:var(--hi);box-shadow:inset 4px 0 var(--teal);color:#00483d}.row[aria-pressed=true] small{color:var(--teal)}
+.detail{padding:23px 26px}.detail small{color:var(--gold)}.detail h2{margin:5px 0 17px;font-size:28px}.question{font:21px/1.34 Georgia,serif;margin-bottom:18px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair>div{background:#f0f5f2;border-radius:6px;padding:14px}.pair small,.pair b{display:block}.pair b{font-weight:560;margin-top:4px}.part{border-top:1px solid var(--border);padding:16px 0 0;margin-top:16px}.part p+p{margin-top:7px}.part a{font-weight:620}.part p{font-size:14px}.part p strong{font-weight:640}.part summary{cursor:pointer;font-size:14px;font-weight:640}.part summary+p{margin-top:10px}.note{font-size:13px;color:var(--muted);margin:12px 0 0}.empty{padding:25px}.example{margin-top:20px;background:#f1e9d8;padding:17px 22px;border-radius:7px}.example summary{cursor:pointer;font-weight:650}.example p{margin-top:11px}.example select{width:auto;max-width:100%}.example strong{color:#70400d}footer{font-size:13px;color:var(--muted);padding:16px 0}.part a{overflow-wrap:anywhere}
+@media(max-width:900px){.filters{grid-template-columns:1fr 1fr}.checks{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;gap:6px 12px}.split{grid-template-columns:minmax(220px,.8fr) 1.45fr}.pair{grid-template-columns:1fr}.hero{gap:16px}.nav button{font-size:13px;padding:8px}.detail{padding:18px}.nav span{margin-left:4px}}
+@media(max-width:670px){.head,main{padding:16px}.head{gap:8px}.head button{font-size:12px}.emblem svg{display:none}.filters,.hero,.split{grid-template-columns:minmax(0,1fr);gap:10px}.hero{padding:15px}.hero .how{border:0;padding:0}.nav{margin:10px 0}.rail{max-height:202px}.row{padding:9px 13px}.detail h2{font-size:24px}.checks{flex-direction:column}.tools{gap:8px}.tools input{max-width:100%}.tools span{font-size:12px}.checks label{font-size:13px}.tools button{padding:8px;font-size:13px}.example{padding:15px}.head small{font-size:10px}}
+@media print{header button,.ops,.rail,.tools,.nav,.example,.filters{display:none}.split,.hero,.detail{display:block;border:0}.hero .how{border:0;padding:0}body{background:#fff}.head{color:#163833}header{background:white}main,.head,.hero,.detail{padding:9px 0}.part{break-inside:avoid}}
+.mode{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:17px;padding-top:14px;border-top:1px solid var(--border)}.mode button{padding:8px 13px;font-size:14px;background:transparent;border:1px solid transparent;color:var(--muted);font-weight:620}.mode button[aria-pressed=true]{color:var(--teal);background:#fff;border-color:#a9bbb7}.mode span{font-size:14px;color:var(--muted)}.nav{margin:12px 0}.case{border-left:3px solid #a37847;padding:12px 16px;background:#fbf4e8;border-radius:4px;margin-top:18px}.case p+p{margin-top:8px}.case small{display:block;margin-bottom:5px}.detail .question{font-size:20px}.notice{padding:12px 16px;background:#fcf1d9;margin-bottom:14px}.detail{overflow-wrap:anywhere}.rail{max-height:720px}.part .ask{font-size:16px}.guide{margin-top:18px;background:#e7eee9;padding:14px 20px;border-radius:6px;font-size:14px}.guide summary{cursor:pointer;font-weight:650}.guide p{margin-top:9px}.hero h2{font-size:28px}.note:empty{display:none}
+[hidden]{display:none!important}
+@media(max-width:670px){.mode button{font-size:13px;padding:7px}.rail{max-height:198px}.mode span{font-size:13px}.hero h2{font-size:23px}.checks label{min-height:25px}.tools{gap:5px}.tools button{padding:7px}.hero .how{font-size:14px}.nav button{padding:6px}.head .emblem h1{font-size:21px}.head button{padding:8px}.hero{padding:13px}.detail{padding:15px}}
+@media print{.mode,.guide,footer,.note{display:none!important}h1{font-size:21pt}body{font-size:10.5pt}.detail h2{font-size:17pt;margin:3px 0}.hero h2{font-size:16pt}.hero p{font-size:10pt}.part,.case{margin:9px 0 0;padding:8px 0 0}.part p,.case p{font-size:10pt}.head{padding:0}.detail details{display:none}.detail .question{font-size:14pt}.hero .how{margin-top:6px}}
+</style></head>
+<body><header><div class="head"><div class="emblem"><svg width="41" height="46" viewBox="0 0 41 46" aria-hidden="true"><g fill="none" stroke="#efcb92" stroke-width="2"><path d="M3 6h26v31H3zM11 13h26v30H11zM16 20h15M16 26h15M16 32h10"/></g></svg><div><small>Specialty P&amp;C · Field guide 01</small><h1>Underwriting intelligence</h1></div></div><button id="reset">Reset view</button></div></header>
+<main><div class="filters">
+<label><span class="cap">Principal operation</span><select id="sector"></select></label>
+<label><span class="cap">Annual revenue · USD</span><select id="band"><option value="small">Small business · below $10M</option><option value="middle">Middle market · $10M–$1B</option><option value="large">Large · above $1B</option><option value="unknown">Unknown or disputed</option></select></label>
+<div class="checks"><label><input type="checkbox" id="portfolio"> More than 100 locations</label><label><input type="checkbox" id="complex"> Large casualty review at any revenue</label></div></div>
+<details class="ops"><summary id="opsLabel">Add other operations</summary><div id="others"></div></details>
+<div class="mode"><div id="modes"><button data-mode="focus">Start here</button><button data-mode="full">All checks</button><button data-mode="cases">Interview cases</button></div><span id="summary" role="status"></span></div><nav class="nav" aria-label="Lines" id="nav"></nav>
+<section class="hero" id="hero"></section>
+<div class="tools"><input type="search" aria-label="Search criteria across all lines" id="search" placeholder="Search all lines or enter a check ID"><span id="counts" role="status"></span><button id="print">Print current check</button><button id="all">All lines ↓</button><button class="solid" id="export">Export view ↓</button></div>
+<div class="split"><section class="rail" id="rail" aria-label="Review questions"></section><article id="detail" class="detail" aria-live="polite"></article></div>
+<p class="note" id="guidance"></p>
+<details class="guide"><summary>How to use evidence and choose review depth</summary>
+<p><b>Start here</b> gives an initial set of questions for the selected line. First read the records already available. Open <b>All checks</b> for conditional exposures. A listed record is a possible way to answer a question, not a blanket submission requirement. Search covers every line within the selected view and operations.</p>
+<p><b>Scope</b> uses annual consolidated revenue under the project conventions shown above. Over 100 distinct operating locations adds portfolio depth. Large casualty adds deeper casualty review at any revenue. It leaves Property unchanged. For unknown revenue, confirm the reporting period and insured perimeter before assigning a segment.</p>
+<p><b>Evidence</b> must match the entity, date, site and activity. Ask what would change the conclusion. Record an open question when one side is missing. A review, public alert or old image can prompt a question. Verify it before recording an insured loss or an adverse finding. Do not count a vendor copy and its public source twice.</p>
+<p><b>Access</b> varies by source and jurisdiction. Use only permitted records and approved commercial services. Keep individual medical, driver and personnel information out of external queries. Obtain current policy forms, endorsements and local guidance before making a decision.</p>
+<p><b>Mixed businesses</b> can have several activities. Apply only those that the insured actually operates or controls. Common checks appear once across the six new specialties. Hotels use the original guide and retain their own account questions. Overlapping subjects may require one coordinated request.</p></details>
+<footer>U.S. research edition 1.0 · Underwriting reference for human review. All examples are hypothetical. The guide runs offline and makes no live searches. External links open separately. No carrier authority, rating or coverage decision is automated.</footer></main>
+<script>
+const D=__CATALOG__;
+const $=id=>document.getElementById(id),control=$('sector'),size=$('band'),search=$('search'),hotel=D.hotel_reference;
+const sectors={...D.sectors,hotels:'Hotels & resorts'},tags={B:'Account',P:'Property',G:'General liability',W:'Workers’ comp',A:'Commercial auto',X:'Excess'};
+const levels={small:'Small business',middle:'Middle market',large:'Large account',unknown:'Revenue unconfirmed'};
+const extra=new Set();
+let line='P',mode='focus',chosen='',rows=[],shown=[];
+const escapeText=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const note=(s,t)=>'<div class="part"><h3>'+escapeText(s)+'</h3><p class="ask">'+escapeText(t)+'</p></div>';
+const depth=l=>$('portfolio').checked||($('complex').checked&&'GWAX'.includes(l))?'large':size.value;
+const selected=()=>[control.value,...extra];
+const nameOf=r=>sectors[r.sector]||(r.sector==='common'?'Shared checks':'Complex programs');
+const context=r=>D.patterns[sectors[r.sector]?r.sector:control.value][r.line];
+const navLabel=r=>r.scope==='Complex only'?'Complex program':r.scope;
+const hotelFocus=new Set([1,2,3,9,10,14,18,22,25,31,35,36,40,45,46,49,52,54,56,64,74,84,85,95,99,108,128]);
+const hotelGroups='BPPPGGPPGWPBBPWWWWWWAAAAAAA';
+function hotelRecords(){
+ if(mode==='cases')return hotel.interviews.map((x,i)=>({id:'HI-'+String(i+1).padStart(2,'0'),line:hotelGroups[i],title:x.finding,sector:'hotels',scope:x.scope,question:x.ask,first:x.finding,other:x.request,signal:x.finding,action:x.response,contact:x.contact,sources:[],hotelInterview:true}));
+ return hotel.decisions.map(h=>{
+  const n=Number(h.id.slice(1)), d=depth(h.line), t=h[d]||h.small;
+  return {id:h.id,line:h.line,title:h.decision,sector:'hotels',scope:hotelFocus.has(n)?'Start here':'If exposed',question:h.decision,first:t.evidence,other:t.verification,signal:'Review limitation',action:t.uncertainty,small:h.small.firstAction,middle:h.middle.firstAction,large:h.large.firstAction,sources:t.refs,hotelRow:true,when:t.when,boundary:h.boundary};
+ });
+}
+function sources(r){
+ return r.sources.map(k=>{const s=r.hotelRow?hotel.sources[k]:D.sources[k];return {k,title:s.title,url:s.url,role:s.role||s.access,limit:s.limit||s.use+' '+s.limitations}});
+}
+function additional(){
+ const opts=Object.entries(sectors).filter(([s])=>s!==control.value);
+ $('others').innerHTML=opts.map(([k,v])=>'<label><input type="checkbox" value="'+k+'" '+(extra.has(k)?'checked':'')+'> '+escapeText(v)+'</label>').join('');
+ $('opsLabel').textContent=extra.size?'Also review '+[...extra].map(k=>sectors[k]).join(', '):'Add another operation to this account';
+}
+function activeMethod(r){
+ const d=depth(r.line);
+ if(r.hotelInterview)return r.scope;
+ return d==='unknown'?'Confirm the revenue period and operating entities. Address the material exposure without assigning a size band.':r[d];
+}
+function interview(r){return r.case?.owner||r.contact||context(r).owner}
+function draw(reset=true){
+ if(reset)chosen='';
+ const ops=selected(), q=search.value.toLowerCase().trim();
+ const order=[...ops,'complex','common'];
+ const list=D.criteria.filter(r=>ops.includes(r.sector)||(r.sector==='common'&&ops.some(s=>s!=='hotels'))||(r.sector==='complex'&&depth(r.line)==='large'));
+ if(ops.includes('hotels'))list.push(...hotelRecords());
+ const pool=list.filter(r=>mode==='cases'?r.case||r.hotelInterview:mode==='full'||r.scope!=='If exposed');
+ rows=pool.filter(r=>!q||[r.id,r.title,r.question,r.first,r.other,r.signal,r.action,r.small,r.middle,r.large,r.case?.claim,r.case?.wide,r.case?.narrow,interview(r),D.lines[r.line],nameOf(r),...sources(r).flatMap(k=>[k.k,k.title,k.role])].join(' ').toLowerCase().includes(q));
+ rows.sort((a,b)=>order.indexOf(a.sector)-order.indexOf(b.sector));
+ if(!rows.some(r=>r.line===line)&&rows.length&&!q)line=rows[0].line;
+ shown=rows.filter(r=>q||r.line===line);
+ if(!shown.some(r=>r.id===chosen))chosen=shown[0]?.id||'';
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+ $('nav').innerHTML=Object.keys(tags).map(l=>{const n=rows.filter(r=>r.line===l).length;return '<button data-line="'+l+'" aria-pressed="'+String(!q&&line===l)+'" '+(n?'':'disabled')+'>'+tags[l]+'<span>'+n+'</span></button>'}).join('');
+ $('summary').textContent=rows.length+(mode==='cases'?' interview cases':' candidate checks')+(q?' matching search':' across all lines');
+ $('counts').textContent=shown.length+' shown'+(q?'':' · '+tags[line]);
+ $('export').disabled=$('all').disabled=$('print').disabled=!chosen;
+ $('all').textContent=q?'Export matches ↓':'All lines ↓';
+ $('all').hidden=!!q;
+ $('rail').innerHTML=shown.map(r=>'<button class="row" data-id="'+r.id+'" aria-pressed="'+String(chosen===r.id)+'"><small>'+r.id+' &nbsp; '+escapeText(nameOf(r))+'</small><b>'+escapeText(r.title)+'</b></button>').join('')||'<p class="empty">No matching record.</p>';
+ $('rail').scrollTop=0;show();
+}
+function show(){
+ const r=shown.find(x=>x.id===chosen);
+ if(!r){$('detail').textContent='Try another term or open All checks for conditional exposures.';$('hero').innerHTML='<h2>No match in this view</h2>';$('guidance').textContent='';return}
+ const p=context(r),d=depth(r.line);
+ const active=sectors[r.sector]||sectors[control.value];
+ const flag=d===size.value?'':$('portfolio').checked?' · portfolio review':' · large casualty review';
+ $('hero').innerHTML='<div><small>'+levels[size.value]+flag+' / '+escapeText(D.lines[r.line])+'</small><h2>'+escapeText(active)+'</h2><p>'+escapeText(p.reason)+'</p></div><div class="how"><p><strong>Interview</strong>'+escapeText(interview(r))+'</p><p><strong>Trace the exposure by</strong>'+escapeText(p.unit)+'</p></div>';
+ let html='<small>'+r.id+' / '+escapeText(nameOf(r))+' / '+escapeText(navLabel(r))+'</small><h2>'+escapeText(r.title)+'</h2>';
+ if(!r.hotelRow)html+='<p class="question">'+escapeText(r.question)+'</p>';
+ const headings=r.hotelRow?['Primary evidence','How to verify']:r.hotelInterview?['Reported issue','Record to request']:['Start with','Reconcile against'];
+ if(!r.hotelInterview)html+='<div class="pair"><div><small>'+headings[0]+'</small><b>'+escapeText(r.first)+'</b></div><div><small>'+headings[1]+'</small><b>'+escapeText(r.other)+'</b></div></div>';
+ else html+=note('Record to request',r.other);
+ if(!r.hotelInterview)html+=note(d==='large'?'Large or complex review':levels[d]+' review',activeMethod(r));
+ if(r.hotelRow&&d!=='unknown')html+=note('When to apply this check',r.when);
+ if(!r.hotelRow&&!r.hotelInterview)html+='<div class="case"><small>Investigate further if</small><p>'+escapeText(r.signal)+'</p><p><b>Follow up</b> &nbsp;'+escapeText(r.action)+'</p></div>';
+ else html+=note(r.hotelRow?'What remains uncertain':'Response to the finding',r.action);
+ if(r.hotelRow){
+  const guidance={specialist:'Route this question to the relevant specialist.',human:'Record the authorized reviewer and the basis for the decision.',calculation:'Use a validated calculation with documented assumptions and review.', 'out-of-scope':'Leave technical pricing to the authorized pricing process.'};
+  if(guidance[r.boundary])html+=note('Review responsibility',guidance[r.boundary]);
+ }
+ if(r.case)html+='<div class="part"><h3>Interview example</h3><p><b>Initial account</b> &nbsp;'+escapeText(r.case.claim)+'</p><p><b>Narrows the inquiry</b> &nbsp;'+escapeText(r.case.narrow)+'</p><p><b>Expands the inquiry</b> &nbsp;'+escapeText(r.case.wide)+'</p></div>';
+ if(r.sources.length)html+='<div class="part"><h3>Additional sources and limits</h3>'+sources(r).map(s=>'<p>'+(s.url&&s.url.startsWith('https://')?'<a rel="noopener noreferrer" target="_blank" href="'+escapeText(s.url)+'">'+escapeText(s.title)+' ↗</a>':'<b>'+escapeText(s.title)+'</b>')+' · '+escapeText(s.role)+'<br>'+escapeText(s.limit)+'</p>').join('')+'</div>';
+ if(r.sector!=='complex'&&!r.hotelInterview)html+='<details class="part"><summary>Compare all three review depths</summary>'+['small','middle','large'].map(k=>'<p><strong>'+levels[k]+'</strong> &nbsp; '+escapeText(r[k])+'</p>').join('')+'</details>';
+ $('detail').innerHTML=html;
+ $('guidance').textContent=mode==='cases'?'These interview examples illustrate what to verify. They are not findings about an actual insured.':mode==='focus'?'Start with the records already in the submission. Use All checks for additional exposures and follow-up.':'Select relevant checks based on actual operations. Apply the common review once. An unanswered question is not evidence of a loss.';
+ document.querySelectorAll('[data-id]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===chosen)));
+}
+function download(list){
+ const data=[['ID','Operation','Applies to','Line','Scope','Revenue segment','Review depth','Topic','Interview lead','Interview or review question','Start with','Check against','Current action','Signal','Follow-up','Exposure basis','Sources, limits and links','Example','Evidence that narrows the inquiry','Evidence that broadens the inquiry']];
+ for(const r of list){const p=context(r);data.push([r.id,sectors[r.sector]||sectors[control.value],nameOf(r),D.lines[r.line],r.scope,levels[size.value],depth(r.line),r.title,interview(r),r.question,r.first,r.other,activeMethod(r),r.signal,r.action,p.unit,sources(r).map(s=>[s.title,s.role,s.url,s.limit].join(' ')).join(' | '),r.case?.claim||'',r.case?.narrow||'',r.case?.wide||''])}
+ const csv=data.map(row=>row.map(s=>'"'+String(s).replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));a.download=control.value+'-'+mode+'-'+(list===rows?'all':line)+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+}
+control.innerHTML=Object.entries(sectors).map(([k,v])=>'<option value="'+k+'">'+escapeText(v)+'</option>').join('');
+function clearSearch(){search.value='';draw()}
+$('modes').onclick=e=>{const b=e.target.closest('[data-mode]');if(b){mode=b.dataset.mode;clearSearch()}};
+$('nav').onclick=e=>{const b=e.target.closest('[data-line]');if(b){line=b.dataset.line;clearSearch()}};
+$('rail').onclick=e=>{const b=e.target.closest('[data-id]');if(b){chosen=b.dataset.id;show()}};
+control.onchange=()=>{extra.delete(control.value);additional();clearSearch()};
+$('others').onchange=e=>{if(e.target.checked)extra.add(e.target.value);else extra.delete(e.target.value);$('opsLabel').textContent=extra.size?'Also review '+[...extra].map(k=>sectors[k]).join(', '):'Add another operation to this account';draw()};
+[size,$('complex'),$('portfolio')].forEach(b=>b.onchange=()=>draw(false));
+search.oninput=()=>draw();$('print').onclick=()=>window.print();
+$('export').onclick=()=>download(shown);$('all').onclick=()=>download(rows);
+$('reset').onclick=()=>{line='P';mode='focus';size.value='small';control.value='restaurants';extra.clear();$('complex').checked=$('portfolio').checked=false;document.querySelector('.ops').open=false;additional();clearSearch()};
+additional();draw();
+</script></body></html>

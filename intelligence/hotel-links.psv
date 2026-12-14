@@ -1,0 +1,78 @@
+# Original IDs | Disposition | Closest review IDs or - | Boundary
+001|compare|BASE-B02|Keep operating revenue separate from fees and gross managed sales.
+002 003|compare|BASE-B01 BASE-W01|Keep employer and owner distinct.
+004 005|partial|BASE-B01 BASE-G02|Add franchise standards, lender and interest-specific evidence when relevant.
+006 007|partial|HT-P03 BASE-P01|Ask separately about extended stays and cooking inside rooms.
+008|compare|HT-P04|Keep room type and seasonal dates.
+009 011|compare|BASE-B03 BASE-B04|Preserve the date and source of every gap.
+010|compare|BASE-P01|Review unique buildings rather than mailing addresses.
+012 013|compare|BASE-P02|Retain structural details and below-grade exposures.
+014 017 022|compare|HT-P01 BASE-P03|Separate cosmetic work and full system replacement.
+015 016|compare|BASE-P03|Confirm component scope and completion.
+018 020|compare|BASE-P04 HT-P06|Hotel listing alone cannot establish physical condition.
+019|compare|HT-P03|Apply restaurant methods for an actual restaurant exposure.
+021|partial|HT-P05 BASE-P07|Add neighboring exposure review where it matters.
+023 024|compare|HT-P02|Preserve prevention and repair follow-up.
+025 026 027 028|compare|BASE-P05 BASE-P09|Verify valuation basis. Do not estimate replacement cost in the agent.
+029 032|compare|HT-P04|Any lost-sales calculation belongs in tested code.
+030 031 033 034|compare|BASE-P06 HT-P05|Collect evidence for seasonal income and restoration.
+035|compare|BASE-G01 BASE-G04|Match incident location, operator and date.
+036 037|compare|HT-G01|Review actual inspection scope.
+038|compare|HT-G03|Use verified incident evidence.
+039|specialist|HT-G03|Sensitive allegations require separate specialist review. Avoid inference from reviews or neighborhood.
+040 044|compare|HT-G02|Include tenant and event organizer.
+041|partial|RS-G01|Use when food preparation is among the insured operations.
+042 043|specialist|-|Preserve water quality and pest controls in the hotel supplement.
+045|compare|BASE-G02|Use actual endorsements and contract terms.
+046 047 049|compare|BASE-W01 HT-W02|Separate duties, employer, placement and supervision.
+048 050|partial|BASE-W01 BASE-W02|Obtain jurisdiction-specific owner and contractor treatment.
+051 052 053|compare|BASE-W02 HT-W01|Reconcile occupations and workload with the audited period.
+054 055|compare|BASE-W03|Use official experience and ownership records if applicable.
+056|compare|HT-W01|Distinguish checkouts and stayovers.
+057 059 060|compare|HT-W03|Trace job rotation and contractor duties.
+058|partial|RS-W01 HT-W03|Bring in kitchen and banquet tasks where appropriate.
+061|compare|HT-W04|Use shift-specific documentation.
+062|compare|BASE-W06 HT-A01|Link employee and guest exposures.
+063|partial|BASE-W04|Keep training and turnover analysis in the hotel guide.
+064 065|compare|BASE-W04 HT-W02|Retain separate incident and benefit records.
+066|calculation|BASE-W04 BASE-B05|Compare period and denominator before invoking reviewed arithmetic.
+067|compare|BASE-W05|Use documented placements and duration.
+068 069|compare|BASE-W05 BASE-W06|Include severe loss development and staff concentration.
+070|compare|HT-X02 BASE-X01|Distinguish workers compensation, employers liability and excess.
+071|human|BASE-W02|Audit facts can be compared. Keep premium analysis outside the agent.
+072|compare|LC-W01 LC-W02|Use when retained programs apply.
+073|human|BASE-B03|Monitoring commitments belong to the responsible reviewer.
+074 085 086|compare|BASE-A01 HT-A04|Review actual driver, unit, ownership and trip purpose.
+075 076 077|compare|BASE-A02|Retain lease, garaging and substitute unit details.
+078 080|compare|BASE-A04|Verify mileage basis, radius and dispatch.
+079|compare|HT-A01|Consider peak passenger loads.
+081 082 083|specialist|HT-A01 HT-A02|Confirm applicability, legal requirements and operating authority separately.
+084|compare|HT-A02|Compare vendor commitment with exception trips.
+087|compare|HT-A03|Check vehicle custody and garage-related wording.
+088|compare|HT-A04|Verify road use and user type.
+089 090 094|compare|BASE-A03|Authorized staff review driver evidence and exceptions.
+091 092|compare|BASE-A05|Match duty and repair evidence to the vehicle and period.
+093|partial|HT-A01|Retain passenger boarding and luggage controls in the hotel guide.
+095|compare|BASE-A06|Compare crash and claim records without inferring fault.
+096|calculation|BASE-B05 BASE-A06|Deduplicate events and preserve claimants before any calculation.
+097 098|partial|BASE-A02 BASE-A06|Use actual declarations and jurisdiction-specific forms.
+099|compare|HT-X01 BASE-X04|Trace passenger and occurrence definitions.
+100|human|LC-X02|Keep pricing and total-cost judgments outside the agent.
+101|compare|LC-A01 BASE-B03|Reconcile acquisition and renewal dates.
+102 103 104 105 106 107|specialist|-|Separate specialty review. Workbench currently routes five P&C lines.
+108 109|compare|BASE-B04 HT-P02|Show retained, self-paid and reported loss history separately.
+110|compare|LC-G02|Preserve litigation, valuation and claim context.
+111 112|calculation|BASE-B05|Use reviewed loss development and trend logic outside model reasoning.
+113|compare|BASE-P07|Document building match, map date and elevation evidence.
+114 115 116 117|partial|BASE-P08|Original guide carries separate peril checks. Add dedicated hazard evidence for each site.
+118|compare|LC-P01|Keep model inputs, assumptions and exceptions visible.
+119|calculation|LC-P01 LC-P02|Modeling and capacity decisions remain with approved tools and people.
+120 121|partial|HT-P01 BASE-B03|Retain investment thesis, deferred capital and funding review.
+122 123|compare|LC-G01 LC-X04|Identify prior coverage and entity changes.
+124|human|BASE-B01|Management integration and delegation require human review.
+125 126|out-of-scope|-|Technical pricing is outside the Workbench handoff boundary.
+127|compare|BASE-P09 LC-P02|Read actual terms and keep any arithmetic outside the agent.
+128|compare|BASE-X01 BASE-X02 LC-X01|Trace exclusions and attachments separately.
+129|compare|BASE-B03 LC-X04|Check additions and continuity.
+130 131|human|LC-X02 LC-W02|Compare signed obligations. Reserve credit and financing judgment to people.
+132 133 134 135 136 137|human|BASE-B03|Reviewer owns assessment, overrides, action, renewal scope and final disposition.

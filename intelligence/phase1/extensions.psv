@@ -1,0 +1,157 @@
+# ID|Focused review|Signal to investigate|Next step|Additional source keys
+BASE-B01|Verify the legal name on the principal operating agreement.|The contracting entity is absent from the schedule.|Trace that entity’s role before assigning its receipts or assets.|FAMILY
+BASE-B02|Tie one full year of receipts to the accounts.|The application combines fees and managed sales.|Request an external-sales bridge for the same period.
+BASE-B03|Ask what the business added or stopped since inception.|The prior list includes a sold operation.|Identify closing date and retained obligations.
+BASE-B04|Match loss periods to the expiring policy list.|A year or carrier is missing.|Obtain the dated run or record the missing period explicitly.
+BASE-B05|Confirm the exposure period for the main claim type.|Mileage is current while claims span prior years.|Seek historical mileage or leave the rate unknown.
+BASE-P01|Check address, building count and lease interest.|Two values share a mailing address.|Use building identifiers and plans before removing duplicates.|BUR
+BASE-P02|Confirm the structure of the original and added areas.|An attached wing uses different construction.|Obtain the plan showing separation and structural extent.|BUR
+BASE-P03|Check the invoice behind the claimed upgrade.|A permit covers repairs in one area only.|Carry separate system dates until scope is documented.|PERM
+BASE-P04|Read the last inspection and unresolved items.|A repair lacks a dated closeout.|Get the retest or retain an open engineering question.
+BASE-P05|Compare the declared amount with a dated reconstruction basis.|The figure is a sale or tax value.|Seek an asset-level replacement estimate.|VAL COST
+BASE-P06|Test one plausible closure against actual continuing costs.|Only gross revenue is supplied.|Request variable costs, recovery timing and substitute capacity.
+BASE-P07|Locate the occupied building and lowest critical equipment.|The pin falls on an adjacent parcel.|Correct the building match before using the map.
+BASE-P08|Check the most relevant local peril and survey date.|The event record postdates the survey.|Seek repair evidence and revised attributes.|CAT
+BASE-P09|Read the principal deductible and peril limitation together.|The schedule and endorsement use different bases.|Identify the controlling edition and seek clarification.
+BASE-G01|Confirm who maintains the highest-traffic area.|Actual repairs are handled by another party.|Reconcile tenant and landlord duties with the service record.
+BASE-G02|Check the contract for the most consequential outsourced activity.|Only an insurance certificate is available.|Obtain actual endorsements and verify dates and parties.
+BASE-G03|Trace one job or product after delivery.|The insured installs or services what it sells.|Review completed work and contractual duties separately.
+BASE-G04|Compare the last injury report with the loss run.|A series of minor events stayed below retention.|Request an incident register before judging frequency.
+BASE-W01|Confirm the employing entity and work state on a pay record.|A staffing company pays the supervised crew.|Match placement terms and supervision by worker group.|WCNY
+BASE-W02|Ask what the largest payroll class actually does.|A clerical description includes field work.|Obtain a duty split and relevant audit documentation.
+BASE-W03|Check the effective date and entity on the experience worksheet.|The worksheet predates an acquisition.|Obtain confirmation from the applicable bureau.|MOD
+BASE-W04|Compare the latest reported injury with the employer log.|One source counts incidents and another counts claimants.|Reconcile reporting definitions before comparing rates.
+BASE-W05|Ask for one completed modified-duty example.|The listed task is unavailable on night shifts.|Verify real placements and duration by shift.
+BASE-W06|Locate the largest simultaneous staff group.|One vehicle carries most of a crew.|Review shared travel and peak accumulation.
+BASE-A01|Ask who made the last business trip or errand.|Expense reports show driving despite an empty fleet list.|Separate owned, hired and employee vehicle use.
+BASE-A02|Match one working vehicle to title, garage and use.|Title belongs to a related company.|Check the lease and named insured before assuming protection.
+BASE-A03|Match the relief roster to the approved-driver list.|A substitute drove before review.|Obtain a de-identified exception and approval record.|MVR
+BASE-A04|Read the furthest recent trip and actual mileage.|Returns or special trips are absent.|Seek round-trip records for the same period.|CAB
+BASE-A05|Review one overdue repair and the associated duty schedule.|A replacement unit bypassed normal checks.|Confirm service release and substitute authorization.|FATIGUE
+BASE-A06|Match one collision to the loss run and driver log.|Public crash counts differ from reported claims.|Check operator, period and reporting scope without inferring fault.|SMS
+BASE-X01|Match the primary declarations to the excess schedule.|Dates or underlying limits disagree.|Obtain the actual amended schedule.
+BASE-X02|Read one exclusion against the principal operation.|A higher layer narrows a primary definition.|Identify the exact wording difference for coverage review.
+BASE-X03|Check the latest aggregate statement.|Loss notices postdate the statement.|Request a current account of applicable erosion.
+BASE-X04|Trace one severe event to every claimant.|Several claim numbers describe one date and site.|Link records by event while preserving separate costs.
+RS-P01|Match the newest cooking unit to its service record.|The installation followed the last inspection.|Request updated equipment scope and engineering confirmation.|COOK
+RS-P02|Ask for the last completed duct service ticket.|The contractor excludes the shared shaft.|Get the landlord’s maintenance evidence.
+RS-P03|Identify peak stock and the last outage.|The response log ends at the alarm.|Obtain disposition and restart records.
+RS-P04|Confirm ownership of the major kitchen improvement.|Lease responsibility differs from the asset list.|Separate insured and landlord interests.|VAL
+RS-P05|Split counter, delivery and event receipts.|All channels depend on the same kitchen.|Verify alternate production before assuming continued sales.
+RS-G01|Trace one ingredient substitution to service staff.|The menu retained the old ingredient list.|Verify supplier changes and customer communication.|ALERT
+RS-G02|Check the permit holder and last service time.|Late events run under a separate organizer.|Obtain the event contract and actual server roster.
+RS-G03|Check the latest offsite catering agreement.|The restaurant staffed a venue omitted from the application.|Identify food handling and premises duties.
+RS-W01|Ask who handles hot equipment at closing.|Closing duties rotate to new employees.|Review training dates against task assignment.|COOK
+RS-W02|Check delivery timing against wet work.|Stock arrives while the floor is being cleaned.|Review receiving duties and related incident history.
+RS-W03|Check one worker’s roles across a busy shift.|A server also delivers orders.|Separate duties and confirm payroll treatment with the auditor.
+RS-W04|Match the largest recent event to staff invoices.|Extra labor is absent from payroll.|Confirm staffing agreement and supervisor.
+RS-A01|Trace a returned order or customer remake.|Staff carry replacements outside the platform.|Verify vehicle owner and permitted delivery use.
+RS-A02|Check a recent rental against the actual driver.|An employee used a personal booking.|Seek the rental agreement and policy terms.
+RS-A03|Trace the first morning route.|Store staff transport stock before opening.|Identify actual vehicle and duty hours.|FATIGUE
+RS-A04|Look at a recent bank or shopping run.|Reimbursements appear without drivers on file.|Request authorization and business-use evidence.
+RS-X01|Match the same lot across recent orders.|More than one customer group received it.|Trace occurrence definitions before treating losses separately.
+RS-X02|Check the busiest event against the liquor forms.|A caterer or temporary venue is omitted.|Confirm named entities and offsite scope in each layer.
+HA-P01|Compare a current site plan with rent-producing units.|Storage and garages have no separate value.|Confirm ownership and inclusion in replacement amounts.|APT
+HA-P02|Trace a reported leak to the repaired line.|Recurrence appears above the same unit.|Seek riser-level work history and repair scope.
+HA-P03|Locate attached buildings on the survey.|Separate addresses share a single roof.|Confirm physical separation with engineering records.|BUR
+HA-P04|Separate ordinary turnover from units under repair.|A vacant building remains on the normal rent roll.|Get the occupancy and construction timeline.|PERM
+HA-P05|Trace collections on one affected unit.|Scheduled rent omits concessions.|Reconcile rents actually earned during the loss period.|APT
+HA-G01|Review the last stair or rail complaint.|The ticket closed before verification.|Seek reinspection evidence and incident history.
+HA-G02|Check follow-up on one access complaint.|The same issue recurs after service.|Review dated actions without drawing conclusions about residents.
+HA-G03|Trace a recurring moisture report to closeout.|Repairs address finishes alone.|Obtain source correction and independent confirmation.|MOLD
+HA-W01|Read a recent major maintenance order.|Employees carried out a specialist task.|Review actual job duties and training.
+HA-W02|Confirm who employs the onsite manager.|Free housing is absent from remuneration records.|Check governing audit treatment.
+HA-W03|Identify who handled the last weather callout.|The contractor was unavailable.|Verify staff duties and seasonal work records.
+HA-W04|Follow a floating worker’s last assignment.|Several employers appear in the same week.|Match employment and supervision by date.
+HA-A01|Check a weekend parts receipt.|An employee’s pickup made the trip.|Document frequency and actual use.
+HA-A02|Trace the most recent resident ride.|The usual contractor provided no trip sheet.|Verify backup driver and vehicle.
+HA-A03|Confirm the route between detached areas.|A cart crosses a public street.|Check actual route and relevant vehicle definitions.
+HA-A04|Match keys and vehicle records for a loaned truck.|A different affiliate operates it regularly.|Verify title, lease and insured use.
+HA-X01|Read one resident allegation against exclusions.|The condition spans more than one year.|Refer the chronology and applicable wording for review.
+HA-X02|Link a common-area event to the correct owner.|An association and property manager both face allegations.|Trace insured interests and shared limits.
+CN-P01|Check current work in place and stored values.|Material moved before project inception.|Confirm location, risk transfer and coverage dates.|COST
+CN-P02|Read the renovation scope against existing values.|Existing occupied rooms are omitted.|Verify ownership and applicable property forms.
+CN-P03|Ask for current-phase inspection closeout.|The last visit was before the project changed phase.|Request current observations.
+CN-P04|Check the highest-value item at its present address.|A rental is at an undeclared yard.|Confirm lease responsibility and transit limits.
+CN-P05|Identify one component delaying handover.|Replacement requires new approval.|Review actual procurement and commissioning dates.
+CN-G01|Trace the largest trade payment to a contract.|The invoice includes self-performed work.|Clarify trade scope and site responsibility.|TRADE
+CN-G02|Review a warranty callback from a completed job.|A common detail appears in other projects.|Obtain affected job list and defect chronology.
+CN-G03|Check the named contractor’s enrollment letter.|A project is enrolled but the specific trade is missing.|Verify enrollment by party and work period.
+CN-W01|Check a field supervisor’s timecard.|The supervisor also works on tools.|Obtain the duty breakdown and audit treatment.
+CN-W02|Trace an injury to the job phase and crew.|The site review concerns another work phase.|Request task-specific corrective evidence.
+CN-W03|Check the latest labor-only invoice.|The subcontractor supplied no supervision.|Confirm actual duties and responsibility records.|WCNY
+CN-W04|Match a payroll exclusion to the enrollment date.|Hours were removed before enrollment.|Reconcile the gap with the auditor.
+CN-A01|Identify who drives the crew home.|A full shift precedes a long return trip.|Check relief arrangements and schedules.|FATIGUE
+CN-A02|Compare the trailer list with a recent rental.|The actual tow combination changed.|Verify authorization and unit records.
+CN-A03|Match a load ticket to the operating carrier.|The invoicing firm arranged a substitute.|Obtain actual carrier identity and terms.|CAB
+CN-A04|Check where the last equipment move occurred.|A public road links sites.|Review road use and vehicle definitions.
+CN-X01|Check attachment for the most exposed project.|A corporate exclusion references project insurance.|Compare enrollment, dates and excess wording.
+CN-X02|Trace one alleged defect to completed work.|Several owners report the same detail.|Compare related-loss wording and years.
+MF-P01|Confirm the most recent production change.|A new finishing process is absent from the survey.|Obtain updated engineering observations.|RMP
+MF-P02|Compare the tallest storage area with the survey.|Packaging or configuration changed.|Seek current engineering acceptance.
+MF-P03|Ask which machine stops shipment if unavailable.|The listed spare cannot run the same product.|Verify actual replacement and restart lead times.
+MF-P04|Identify the highest-value customer-owned item.|Tooling is absent from owned assets.|Verify contract responsibility and declared values.
+MF-P05|Check one order against available alternate production.|The customer has not qualified the alternate line.|Use the supported recovery schedule.
+MF-G01|Trace a key component to its end use.|The part is sold into an undisclosed critical application.|Request customer specifications and design allocation.
+MF-G02|Follow one shipped batch back to suppliers.|Shipment records cannot identify the affected population.|Obtain a broader distribution trace.
+MF-G03|Check the latest field visit.|A technician modified customer equipment.|Review scope, completed work and service terms.
+MF-W01|Review duties during the last changeover.|Temporary staff joined maintenance work.|Verify supervision and task signoff.|ENERGY
+MF-W02|Match an agency placement to the actual station.|A worker transferred after orientation.|Obtain station-specific instruction records.
+MF-W03|Check the most frequent handling task.|A modified job uses the same physical motion.|Verify actual duty alternatives.
+MF-W04|Identify the largest shift overlap.|Contractors join during shutdown.|Reconcile temporary peaks by employer.
+MF-A01|Review a recent expedited shipment.|Company staff delivered an outsourced order.|Confirm vehicle and actual use.
+MF-A02|Trace an emergency service trip.|A technician took a rental across state lines.|Review rental terms and authorized drivers.
+MF-A03|Check a dock injury against the signed handover.|The shipment changed control during loading.|Identify task, parties and applicable forms.
+MF-A04|Read a high-consequence load manifest.|The load differs from normal commodities.|Verify operator authorization and equipment suitability.|HAZ
+MF-X01|Match a lot to its downstream customers.|The part enters more than one product family.|Check concentration and related-event provisions.
+MF-X02|Compare one installation job with excess wording.|The job includes design duties.|Review professional and liability boundaries.
+RE-P01|Confirm the largest tenant’s actual use.|A retail lease now houses production.|Obtain fit-out scope and current survey.|LEASE PERM
+RE-P02|Check possession against signed leases.|A signed lease has no occupancy date.|Obtain keys, utilities and move-in status.|LEASE
+RE-P03|Identify the plant serving the largest tenant.|The quoted repair time omits commissioning.|Obtain a vendor schedule and alternatives.
+RE-P04|Check one recent tenant allowance.|A fixture appears on two value lists.|Resolve replacement duty and insured interest.|VAL
+RE-P05|Read an anchor tenant’s rent suspension clause.|Access to another part of the property affects rent.|Review contractual dependencies and income basis.|LEASE
+RE-G01|Match a recent incident to the lease map.|The landlord acted inside a demised area.|Get service records and actual allocation.
+RE-G02|Check who controls renovation access.|Contractors share entry with visitors.|Review tenant and contractor responsibilities.
+RE-G03|Verify control of public parking.|A venue uses the lot after closing.|Obtain the event agreement and incident history.
+RE-W01|Match the engineer’s employer to payroll.|Building staff sit on a different company’s register.|Trace management and employment agreements.
+RE-W02|Read a recent specialist repair ticket.|Staff performed part of a contracted job.|Verify duties and supporting qualifications.
+RE-W03|Identify who covers vendor absence.|Direct hires cover overnight cleaning.|Reconcile duties and reporting lines.
+RE-W04|Check one employee’s site visit.|An office employee supervises construction.|Verify field time and job allocation.
+RE-A01|Review reimbursements for one inspection round.|Staff use personal vehicles between buildings.|Confirm authorization and underlying use.
+RE-A02|Identify who takes guests’ keys.|A self-park contract includes event valet.|Check custody and vehicle damage wording.
+RE-A03|Match a shared truck to its registered owner.|The driver works for another company.|Verify permission and operating agreement.
+RE-A04|Check the last overflow shuttle trip.|Another operator supplied a replacement vehicle.|Obtain substitute terms and passenger evidence.
+RE-X01|Confirm a recently bought property’s entity.|Closing predates the excess schedule change.|Verify effective endorsements.
+RE-X02|Trace one serious incident through the main lease.|Several parties seek defense under one program.|Review limits and defense allocation by layer.
+TR-P01|Check the main terminal’s actual uses.|Repairs occur in a listed storage area.|Obtain current occupancy and inspection scope.|BUR
+TR-P02|Request peak parked units on a busy night.|Several fleets use the same yard.|Map the accumulation by owner and coverage.
+TR-P03|Trace one delayed load overnight.|Freight remains after delivery was recorded.|Obtain actual custody and storage evidence.
+TR-P04|Review the last documented temperature excursion.|The record omits disposition of stock.|Verify loss, salvage and contract responsibility.
+TR-P05|Check the most recent dispatch outage.|The fallback uses the same affected provider.|Confirm usable alternatives and time to recover.
+TR-G01|Read one actual carrier agreement.|The broker’s own truck moved the freight.|Separate carrier and arranging duties.
+TR-G02|Confirm custody for a recent dock incident.|The ticket conflicts with the contract timeline.|Seek a time-stamped handover record.
+TR-G03|Identify who operates the passenger waiting area.|A third-party facility manages access.|Verify the facility agreement and incident records.
+TR-W01|Compare one operator settlement with work assignments.|A leased driver appears on multiple rosters.|Request the relevant status and coverage review.|WCNY
+TR-W02|Ask who unloads a typical delivery.|Drivers perform repeated handling work.|Verify duties and injury reporting.|WH
+TR-W03|Trace a collision involving a worker.|The injury appears in two claim systems.|Link the event and preserve distinct payments.
+TR-W04|Check an overnight relief schedule.|Waiting time is missing from duty summaries.|Obtain full trip chronology.|FATIGUE
+TR-A01|Match the principal operator and dispatching name.|The filing belongs to another affiliate.|Verify current authority and service type where applicable.|CAB
+TR-A02|Trace one leased unit and its annual mileage.|Brokered miles are included as operated miles.|Reconcile only miles under actual operation.|CAB
+TR-A03|Check who drove the last relief trip.|The driver has no qualification review on record.|Obtain authorized exception disposition.|MVR
+TR-A04|Match a recorded crash to the event ledger.|A public record has no corresponding claim.|Verify entity and involvement before classifying it.|SMS
+TR-X01|Trace all demands from one crash.|One claimant has no mapped event ID.|Obtain the event-level administrator record.
+TR-X02|Read the main brokerage contract.|The excess description mentions only motor carriage.|Seek the broker and contingent policy forms.
+LC-P01|Locate missing model records.|High-value buildings used default locations.|Obtain the geocoding exception file and rerun scope.|CAT
+LC-P02|Check applicable event definitions.|Different layers use different windows.|Refer alternate grouping assumptions to catastrophe specialists.|CAT
+LC-P03|Verify a backup facility.|Multiple plants claim the same capacity.|Request the concurrent recovery allocation.
+LC-G01|Identify a newly bought operation.|Seller history excludes an acquired division.|Seek predecessor losses for the missing period.
+LC-G02|Review related open suits.|The administrator split a common allegation.|Reconcile underlying events and valuation dates.
+LC-W01|Check a transferred claim.|Payments repeat after migration.|Obtain the transaction bridge and reconcile recoveries.
+LC-W02|Identify the actual reimbursement obligor.|Sponsor assurances lack documentation.|Request signed collateral and support terms.
+LC-W03|Review the relevant state arrangement.|Excess workers compensation and employers liability were combined.|Obtain distinct forms and jurisdictional confirmation.
+LC-A01|Separate units before and after closing.|New vehicles entered historical denominators.|Rebuild matching fleet periods.|CAB
+LC-A02|Match claimants to one crash.|Deductibles were applied inconsistently in extracts.|Obtain the occurrence and claimant reconciliation.
+LC-X01|Identify the first attachment.|Layer schedules disagree about exhaustion.|Obtain current signed wording across layers.
+LC-X02|Identify the funding party.|The agreement leaves defense advances unresolved.|Seek written funding mechanics from the program team.
+LC-X03|Identify all programs sharing a limit.|The latest aggregate excludes another entity’s demand.|Request updated erosion and reinstatement records.
+LC-X04|Check the transition date.|Legacy reports arrived after closing.|Trace notice, effective dates and assumed obligations.

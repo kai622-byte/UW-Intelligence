@@ -1,0 +1,36 @@
+# Industry | Line | Interview lead | Why this matters | Follow the exposure using
+hotels|P|Chief engineer and controller|A new lobby can obscure old systems. One pipe break can remove a whole block from sale during peak demand.|Building, wing, room type, occupied nights and dated closures
+hotels|G|General manager and guest services lead|A third-party amenity or event creates a control question even if room receipts dominate.|Occupied nights, visitor events, amenity hours and operator
+hotels|W|Housekeeping director and staffing coordinator|Outsourcing can move payroll without moving supervision. Check retained tasks and related injuries.|Rooms cleaned by task, hours, employment entity and shift
+hotels|A|Front desk and transport dispatcher|An empty vehicle schedule can coexist with passenger trips and employee errands.|Passenger trips, relief runs, driver role and business miles
+hotels|X|Risk manager and coverage specialist|One event can involve hotel guests, agency staff, a transport operator and multiple liability policies.|Occurrence, claimant, insured, active layer and policy year
+restaurants|P|Kitchen manager and facilities lead|A new appliance, shared duct or refrigeration loss can close multiple revenue channels.|Cooking line, store, daily sales by channel and inventory peak
+restaurants|G|Food safety lead and venue manager|One ingredient or service decision can affect customers beyond the dining room.|Covers, orders, lots, events and actual permit holder
+restaurants|W|Kitchen supervisor and payroll lead|Role changes and short staffing can concentrate injury risk in unfamiliar tasks.|Labor hours by station, role, tenure and shift
+restaurants|A|Dispatch lead and store manager|A delivery platform may leave the restaurant handling peak or exception trips.|Orders by fulfillment mode, business miles and driver role
+restaurants|X|Insurance manager and purchasing lead|A common food source or event contractor can connect otherwise separate claims.|Supplier lot, store, insured, occurrence and aggregate
+habitational|P|Asset manager and maintenance supervisor|Repeating materials and shared services can turn unit repairs into a building-wide problem.|Building, occupied units, riser, vintage and vacancy dates
+habitational|G|Property manager and resident services lead|A closed ticket can hide recurring conditions across adjoining units.|Occupied unit-years, incident dates and verified repairs
+habitational|W|Regional manager and human resources lead|A small payroll may mask shared crews and substantial self-performed work.|Work hours by building, employee group and task
+habitational|A|Maintenance dispatcher|Personal pickups and seasonal equipment can cross between private premises and public roads.|Trips, sites, miles, vehicle owner and use
+habitational|X|Asset manager and coverage specialist|One condition can involve several tenants, insureds, periods and policies.|Condition onset, claimant group, building and program year
+construction|P|Project manager and cost controller|Values, storage interests and existing structures change throughout the job.|Job, work phase, peak value, site and completion date
+construction|G|Contracts manager and superintendent|Contractual responsibility and actual trade performance can diverge after completion.|Project, self-performed cost, subcontract cost and completion year
+construction|W|Field superintendent and payroll auditor|Moving crews across jobs can obscure classification, actual employer and wrap-up participation.|Hours and payroll by trade, state, employer and project
+construction|A|Fleet lead and field superintendent|Crew movement, hired haulage and equipment use may concentrate more exposure than owned units suggest.|Trip miles, vehicle, trailer, passenger count and project
+construction|X|Project insurance lead|A corporate program and project policy may leave different periods or trades uncovered.|Project, enrolled trade, work date, completed period and layer
+manufacturing|P|Plant engineer and production planner|A comparatively inexpensive component can halt several dependent operations.|Production line, lead time, peak stock and dependent revenue
+manufacturing|G|Quality lead and sales engineer|A component with low sales can enter many high-consequence end uses.|Units shipped by lot, end use, territory and customer
+manufacturing|W|Plant supervisor and safety lead|Maintenance, temporary labor and changeovers can create different exposures than steady production.|Hours worked, equipment, task, shift and employment group
+manufacturing|A|Shipping manager and field service lead|Own deliveries and mobile service trips can remain outside outsourced freight totals.|Miles by use, vehicle, lane, load and actual driver
+manufacturing|X|Risk manager and quality lead|One defect can spread through multiple customers, jurisdictions and policy years.|Product series, lot, injury date, claimant and aggregate
+commercial-real-estate|P|Property engineer and leasing manager|A changed tenant or shared plant can materially alter a building’s risk and downtime.|Building, occupied area, tenant use, dependency and rental income
+commercial-real-estate|G|Building manager and contract administrator|Lease allocation can differ from actual control of public spaces.|Visitor activity, incidents, area controlled and lease period
+commercial-real-estate|W|Facilities lead and payroll controller|Outsourcing can leave specialist repairs and relief shifts with the owner or manager.|Staff hours by trade, manager, payroll entity and state
+commercial-real-estate|A|Regional facilities manager|Property visits and tenant services can create business driving without an owned fleet.|Business miles, service calls and passenger trips
+commercial-real-estate|X|Portfolio risk lead|Property-level entities can share a tower whose coverage changes as assets trade.|Named entity, building, closing date, tower and remaining aggregate
+transportation|P|Terminal manager and controller|A terminal event can affect property, stored freight and parked equipment under different forms.|Site, dwell time, parked units, commodity and maximum on hand
+transportation|G|Operations director and contracts lead|Holding out as a broker may differ from actual custody or carrier duties.|Loads by role, handling activity, customer and contract
+transportation|W|Driver manager and claims liaison|A crash or unloading injury can expose mismatches between employment, payroll and claim records.|Hours, duties, driver status, location and injury date
+transportation|A|Safety director and dispatcher|Fleet size alone obscures route mix, leased units, peak mileage and driver changes.|Miles by operation, active unit-months, dispatching entity and crashes
+transportation|X|Claims director and coverage lead|A severe loss can produce several claimants and disputes about which entity’s layer attaches.|Event ID, claimants, responsible entity, attachment and erosion

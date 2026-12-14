@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Audit · Instructor pilot kit</title>
+<style>
+*{box-sizing:border-box}
+:root{--teal:#0d3d42;--ink:#1a3539;--brass:#925713;--rule:#d4ddd8;--mist:#edf5f1;--page:#fffefb}
+body{margin:0;background:#e6eeeb;color:var(--ink);font:16px/1.49 system-ui,-apple-system,sans-serif}
+header{background:var(--teal);color:#fff;padding:18px 18px 14px}
+nav,.tools,main{max-width:900px;margin:auto}
+.mast{display:flex;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.brand{color:#ffdf9b;font:26px Georgia,serif}
+.kicker, .mast small, .section{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:750}
+.mast small{color:#d5e8e6}
+.tabs,.actions,.tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button{font:inherit;font-size:14px;font-weight:650;cursor:pointer;padding:10px 14px;border-radius:7px;border:1px solid #628380;color:white;background:transparent}
+button[aria-pressed=true]{background:#ffe2a9;color:var(--teal);border-color:#ffe2a9}
+button:hover{border-color:#ffe2a9}
+button:focus-visible{outline:3px solid #e09b3f;outline-offset:3px}
+.tools{padding:14px 0;justify-content:space-between;font-size:13px}
+.tools button{background:#fff;color:var(--teal);border-color:#adc4bc}
+.tools button.primary{background:var(--teal);color:white}
+.tools button:hover{box-shadow:0 0 0 2px #a3bfb5}
+.wrap{padding:0 16px 40px}
+article{background:var(--page);padding:clamp(20px,5.5vw,62px);border-top:5px solid #b2762a;box-shadow:0 3px 19px #0e2f3712}
+[hidden]{display:none!important}
+h1,h2,p{margin:0}
+h1{font:normal clamp(32px,4.6vw,48px)/1.08 Georgia,serif;color:var(--teal);margin:12px 0}
+h2{font:normal 24px/1.18 Georgia,serif;color:var(--teal);margin:24px 0 7px}
+.kicker{color:var(--brass);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.lead{font:19px/1.4 Georgia,serif;max-width:64ch}
+aside{background:var(--mist);border-left:3px solid #41776e;padding:14px 17px;margin:18px 0}
+aside strong{color:var(--teal)}
+ul,ol{padding-left:22px;margin:9px 0}
+li+li{margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+td,th{text-align:left;border-bottom:1px solid var(--rule);vertical-align:top;padding:9px;overflow-wrap:anywhere}
+th{background:var(--mist);font-weight:700}
+td:first-child{font-weight:660;width:22%}
+.ledger{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:13px}
+.record{padding:12px 0;border-top:1px solid var(--rule);font-size:15px}
+.section{display:block;color:var(--brass);margin-bottom:4px;letter-spacing:.08em}
+footer{border-top:1px solid var(--rule);padding-top:11px;margin-top:24px;font-size:12px;color:#496361}
+.space{height:108px;background:repeating-linear-gradient(transparent 0 26px,var(--rule) 26px 27px)}
+.grid td{height:44px;border:1px solid var(--rule)}
+.grid th,.grid td{text-align:center;padding:5px;font-size:13px}
+.grid td:first-child{width:10%}
+#tally{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+#tally div{padding:12px 0;border-bottom:1px solid var(--rule)}
+@media(max-width:680px){.ledger,#tally{grid-template-columns:1fr}.tools{gap:10px}.tabs button{flex:1 1 27%;padding:9px 4px}.grid td,.grid th{font-size:11px;padding:5px 2px}td,th{padding:6px;font-size:13px}td:first-child{width:24%}.kicker{font-size:11px}}
+@page{size:letter;margin:.55in}
+@media print{
+ body{background:white;font-size:10.5pt;line-height:1.35;color:#162e30}
+ header,.tools{display:none!important}
+ .wrap,article{padding:0;box-shadow:none} article{padding-top:14px;border-top:3px solid var(--teal)}
+ h1{font-size:27pt;margin:8px 0}h2{font-size:16pt;margin:14px 0 5px}.lead{font-size:13pt}
+ .kicker,.section,footer{font-size:8.5pt}
+ .ledger{grid-template-columns:1fr 1fr;gap:0 20px}
+ .record{font-size:10pt;padding:9px 0}
+ aside{padding:10px 12px;margin:12px 0}
+ table,th,td{font-size:9.6pt}td,th{padding:6px}li+li{margin-top:4px}
+ .space{height:144px;background:none;border-bottom:1px solid #b0c8bd}
+ .grid td{height:40px}.grid th,.grid td{font-size:9pt}
+ #tally{grid-template-columns:repeat(3,1fr)}
+ footer{margin-top:18px} tr,.record{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header><nav aria-label="Pilot materials">
+<div class="mast"><span class="brand">Night Audit</span><small>Hospitality underwriting · Instructor kit</small></div>
+<div class="tabs">
+<button data-page="start" aria-pressed="true">Run the pilot</button>
+<button data-page="A">File A</button>
+<button data-page="B">File B</button>
+<button data-page="C">File C</button>
+<button data-page="key">Scoring key</button>
+<button data-page="log">Class record</button>
+</div>
+</nav></header>
+<div class="wrap">
+<div class="tools">
+<span id="hint" role="status">Instructor only · Keep this kit private.</span>
+<div class="actions"><button id="save" hidden>Save learner file</button><button class="primary" id="print">Print this sheet</button></div>
+</div>
+<main>
+<article id="start">
+<div class="kicker"><span>Facilitator guide</span><span>01 / 06</span></div>
+<h1>Did the lesson stick?</h1>
+<p class="lead">Find out whether a trainee can defend a decision on a hotel they’ve never seen. Allow about 50 minutes today and 10 minutes next week.</p>
+<aside><strong>Before anyone plays</strong> &nbsp; Ask a senior Property underwriter and a senior Casualty underwriter to agree on the key and test it on two sample notes. Use eight first-time players. Assign anonymous codes 01–08. Give each person paper or a blank document and a calculator.</aside>
+<h2>Prepare the files</h2>
+<p>Select each file above. Save the learner copy or print only that sheet. Odd codes get A first and B second. Even codes get B first and A second. Keep C until next week. Give each learner a fresh copy of the standalone game. Keep this full kit with the instructor.</p>
+<h2>Run the session</h2>
+<table>
+<tr><th>Time</th><th>Facilitator action</th></tr>
+<tr><td>0–10 min</td><td>Hand out the first file. Say “Write a note another underwriter could act on. You can use a calculator. Use only the documents in this file.” Collect it without giving feedback.</td></tr>
+<tr><td>10–35 min</td><td>Play Harborlight individually. Ask learners to choose their calls, cite evidence, complete both disciplines and read the incident debrief. Observe where they hesitate. Record hints and help. Give extra time if needed and log it.</td></tr>
+<tr><td>35–45 min</td><td>Close the game. Issue the other file. Repeat the first instructions and time limit. Collect the note before discussion.</td></tr>
+<tr><td>45–50 min</td><td>Ask “Which evidence made you change your mind? What was confusing?” Withhold the file keys until the delayed exercise.</td></tr>
+<tr><td>Day 7</td><td>Issue file C unaided, allowing the same ten minutes. Collect it, then have the reviewers explain what new evidence warranted a different decision.</td></tr>
+</table>
+<h2>Read the results</h2>
+<p>Mix the notes and hide the learner, group and test timing from reviewers. Use an unrelated random note number and keep a private lookup. Compare independent scores, discuss material disagreements and use the agreed marks on the class record. A small pilot can reveal where the lesson fails. It cannot validate a credential.</p>
+<footer>Night Audit &nbsp; / &nbsp; Instructor only &nbsp; / &nbsp; Fictional U.S. training cases · Draft for review</footer>
+</article>
+<article id="A" hidden></article>
+<article id="B" hidden></article>
+<article id="C" hidden></article>
+<article id="key" hidden>
+<div class="kicker"><span>Instructor only · Keep private</span><span>05 / 06</span></div>
+<h1>Score the reasoning</h1>
+<p class="lead">Award 0, 1 or 2 in each row. Give full credit to any defensible action supported by the file. Record a critical error separately, even with a high total.</p>
+<table>
+<tr><th>Skill</th><th>Full credit · 2</th><th>Partial credit · 1</th></tr>
+<tr><td>Property evidence</td><td>Uses the named scope record to credit only verified work. Recognizes complete proof in C.</td><td>Questions scope but misses the extent or source.</td></tr>
+<tr><td>Room contribution</td><td>Shows demand, available rooms, unmet demand, nights and contribution per lost sale. Correct result with units.</td><td>Right method with a slip, or correct amount without a method.</td></tr>
+<tr><td>Guest and worker</td><td>Separates guest liability from the worker injury. Names the likely employer and asks for a relevant record to verify employment or reporting.</td><td>Recognizes both injuries but leaves employment or records unresolved.</td></tr>
+<tr><td>Auto and excess</td><td>Identifies actual driver, owner or operator and use. Applies the specific fictional excess clause, including its limits.</td><td>Correct transport analysis or correct excess analysis alone.</td></tr>
+<tr><td>Decision</td><td>Proposes supportable terms, a condition, referral or reasoned decline. Names the next source, who can provide it and how it could change the action.</td><td>Has a plausible action but no precise next step or consequence.</td></tr>
+</table>
+<p>Give zero for omitted or contradicted reasoning. Score each skill once. A numerical slip does not erase a sound investigation.</p>
+<h2>Evidence and calculations</h2>
+<table>
+<tr><td>A · Fern Quay</td><td>Only floor 1 supply lines. Demand 80, open 70. 10 × 10 × $130 = <b>$13,000</b>. Verify agency placement and injury report. Employee overflow trips in a personal car fall within the stated excess exclusion. Seek dispatch records and a coverage review.</td></tr>
+<tr><td>B · Tern Hill</td><td>East roof only. Demand 90, open 75. 15 × 8 × $150 = <b>$18,000</b>. Check hotel payroll and injury log. A hotel employee drives a rented van. The stated excess exclusion applies. Obtain rental and trip agreements and seek revised terms.</td></tr>
+<tr><td>C · Alder Row</td><td>Credit all confirmed roof work. Demand 84, open 90. No displaced sales, so <b>$0</b> in lost room contribution. Check agency roster and injury reporting. Vendor operates all rides. The specified exclusion does not apply to vendor drivers. Request the vendor contract and relevant underlying terms before concluding coverage.</td></tr>
+</table>
+<aside><b>Critical flags</b> &nbsp; Mark a file for coaching if a learner grants full credit despite explicit partial work, dismisses a documented employee passenger trip because the fleet list is empty, or promises excess protection contrary to the exclusion. These are draft teaching rules. Review before use.</aside>
+<footer>Instructor only &nbsp; / &nbsp; Actual policy response, compensability and legal obligations are outside this exercise.</footer>
+</article>
+<article id="log" hidden>
+<div class="kicker"><span>Instructor only · Print worksheet</span><span>06 / 06</span></div>
+<h1>First attempts, one week apart</h1>
+<p class="lead">Class _____________ &nbsp; Session date _____________ &nbsp; Follow-up _____________</p>
+<aside>Enter each agreed score out of 10. Mark an asterisk beside any critical error. Change equals the second score minus the first. Record incomplete tests separately. Keep identifiable information off this sheet.</aside>
+<table class="grid"><thead><tr><th>Code</th><th>Order</th><th>Before</th><th>After</th><th>Change</th><th>Day 7</th><th>Minutes<br>of help</th><th>Sticking point</th></tr></thead><tbody id="rows"></tbody></table>
+<h2>Decide what to improve</h2>
+<div id="tally"><div>Improved ≥ 2<br>_____ / 8</div><div>Day 7 ≥ 8, no flag<br>_____ / 8</div><div>Completed all files<br>_____ / 8</div></div>
+<p style="margin-top:12px">For this pilot, aim for at least six of eight on each of the first two measures. Check for a case-order effect, high starting scores, missing files and repeated errors before expanding. Resolve repeated critical mistakes even if the group meets the targets.</p>
+<h2>One change to test with the next class</h2><div class="space" style="height:63px"></div>
+<footer>Instructor only &nbsp; / &nbsp; Use for lesson design. This worksheet does not certify authority or competence.</footer>
+</article>
+</main></div>
+<script>
+const files=[
+['A','Fern Quay Inn','$6.1M','“The plumbing was replaced throughout the inn. No vehicles on our books. Please credit the upgrade.”',
+'The signed invoice lists new supply lines on floor 1 of 4. All remaining floors and the main risers were excluded from the work.',
+'100 rooms. Forecast occupancy 80%. A leak closes 30 rooms for 10 nights. Each sale earns $160 and avoids $30 of cost if lost.',
+'A guest and a housekeeper slipped near the leak. The shift roster lists the housekeeper as supplied by Otter Staffing. Both reported injuries.',
+'The contracted shuttle handles scheduled trips. A hotel employee drove guests in her own car on three overflow trips last week.',
+'The proposed excess form excludes guest transportation in personal vehicles driven by hotel employees.'],
+['B','Tern Hill Hotel','$8.3M','“The roof is new across both wings. We have no company cars. We would like a clean renewal.”',
+'The contractor signed off on the east wing roof. The west wing was inspected and patched only. Replacement remains an unaccepted bid.',
+'120 rooms. Forecast occupancy 75%. A storm closes 45 rooms for 8 nights. Each sale earns $190 and avoids $40 of cost if lost.',
+'A guest and a porter reported falls in a wet lobby. The payroll extract lists the porter as employed directly by Tern Hill Hotel.',
+'A bus vendor covers weekdays. The hotel rents a van on weekends. A hotel employee drove wedding guests in it on Saturday.',
+'The proposed excess form excludes guest transportation in rented vehicles driven by hotel employees.'],
+['C','Alder Row Lodge','$9.1M','“The entire roof was replaced. A vendor runs all airport trips. Please reconsider the old roof assumption.”',
+'The paid final invoice and independent completion report confirm replacement of all roof sections, including both annexes. No work is pending.',
+'140 rooms. Forecast occupancy 60%. A pipe break closes 50 rooms for 12 nights. Each sale earns $175 and avoids $35 of cost if lost.',
+'A guest and a laundry aide reported falls by the service lift. The weekly roster identifies the aide as supplied by Pine Staffing.',
+'A full month of dispatch logs and the vendor’s trip roster match. The vendor supplied every vehicle and driver, including overflow trips.',
+'The proposed excess form excludes trips driven by hotel employees. No other policy wording has been supplied.']
+];
+const labels=['01 · Signed work records','02 · Room forecast','03 · Incident log','04 · Transport records','05 · Fictional excess wording'];
+files.forEach(([id,name,sales,quote,...records],n)=>{
+ document.getElementById(id).innerHTML=`<div class="kicker"><span>Night Audit &nbsp; / &nbsp; File ${id}</span><span>10 minutes · Note ID ________</span></div>
+ <h1>${name}</h1><p class="lead">One U.S. hotel &nbsp; · &nbsp; ${sales} annual sales &nbsp; · &nbsp; Renewal request</p>
+ <aside><strong>Broker email</strong> &nbsp; ${quote}</aside>
+ <div class="ledger">${records.map((v,i)=>`<div class="record"><span class="section">${labels[i]}</span>${v}</div>`).join('')}
+ <div class="record"><span class="section">06 · Exercise assumptions</span>Rooms are interchangeable. Demand is constant each night. Available rooms sell first. Ignore all other revenue and expense changes. No other records are available.</div></div>
+ <h2>Leave a decision note for your manager</h2>
+ <p>Use only these records and a calculator. Write up to 180 words on paper or in a separate document. Cite record numbers and show your arithmetic.</p>
+ <ol><li>Which improvements would you credit? Estimate lost room contribution for the closure. This is a business estimate, independent of any insurance payment.</li>
+ <li>How would you investigate the two injuries? Who appears to employ the worker, and which record would you seek?</li>
+ <li>Who transports guests, in whose vehicle? How does the quoted excess wording affect your analysis?</li>
+ <li>What would you offer, condition, refer or decline? Choose one follow-up, identify who can provide it and say how it might change your decision.</li></ol>
+ <div class="space"></div><footer>Night Audit &nbsp; / &nbsp; File ${id} &nbsp; / &nbsp; Fictional training submission · All terms are simplified for this exercise.</footer>`;
+});
+document.getElementById('rows').innerHTML=Array.from({length:8},(_,i)=>'<tr><td>0'+(i+1)+'</td><td>'+(i%2?'B → A':'A → B')+'</td>'+'<td></td>'.repeat(6)+'</tr>').join('');
+const save=document.getElementById('save');
+let selected=document.getElementById('start');
+document.querySelectorAll('[data-page]').forEach(button=>button.addEventListener('click',()=>{
+ document.querySelectorAll('[data-page]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ selected.hidden=true;
+ selected=document.getElementById(button.dataset.page);
+ selected.hidden=false;
+ save.hidden=!['A','B','C'].includes(selected.id);
+ document.getElementById('hint').textContent=save.hidden?'Instructor only · Keep this kit private.':'File '+selected.id+' · Save or print this sheet for the learner.';
+}));
+document.getElementById('print').onclick=()=>window.print();
+save.onclick=()=>{
+ const text='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Night Audit · File '+selected.id+'</title>'+document.querySelector('style').outerHTML+'</head><body><main>'+selected.outerHTML+'</main></body></html>';
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([text],{type:'text/html'}));
+ a.download='Night-Audit-File-'+selected.id+'.html';
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+</script>
+</body>
+</html>

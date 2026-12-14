@@ -1,0 +1,4340 @@
+{
+  "version": "0.1",
+  "sectors": {
+    "hotels": "Hotels & resorts",
+    "restaurants": "Restaurants & catering",
+    "habitational": "Habitational",
+    "construction": "Construction",
+    "manufacturing": "Manufacturing",
+    "commercial-real-estate": "Commercial real estate",
+    "transportation": "Transportation & logistics"
+  },
+  "lines": {
+    "B": "Account foundation",
+    "P": "Property",
+    "G": "General liability",
+    "W": "Workers’ compensation",
+    "A": "Commercial auto",
+    "X": "Excess & umbrella"
+  },
+  "workbench_lines": {
+    "property": "P",
+    "general_liability": "G",
+    "workers_compensation": "W",
+    "commercial_auto": "A",
+    "excess": "X"
+  },
+  "depth": {
+    "small": "Check the material operation first. Expand only if evidence is inconsistent or exposure warrants it.",
+    "middle": "Reconcile operations by site or business unit and inspect material exceptions.",
+    "large": "Reconcile the full population, then validate concentrations, exceptions and acquisitions.",
+    "unknown": "Confirm the period and revenue basis. Keep the account unclassified while investigating material exposures."
+  },
+  "patterns": {
+    "hotels": {
+      "P": {
+        "owner": "Chief engineer and controller",
+        "reason": "A new lobby can obscure old systems. One pipe break can remove a whole block from sale during peak demand.",
+        "unit": "Building, wing, room type, occupied nights and dated closures"
+      },
+      "G": {
+        "owner": "General manager and guest services lead",
+        "reason": "A third-party amenity or event creates a control question even if room receipts dominate.",
+        "unit": "Occupied nights, visitor events, amenity hours and operator"
+      },
+      "W": {
+        "owner": "Housekeeping director and staffing coordinator",
+        "reason": "Outsourcing can move payroll without moving supervision. Check retained tasks and related injuries.",
+        "unit": "Rooms cleaned by task, hours, employment entity and shift"
+      },
+      "A": {
+        "owner": "Front desk and transport dispatcher",
+        "reason": "An empty vehicle schedule can coexist with passenger trips and employee errands.",
+        "unit": "Passenger trips, relief runs, driver role and business miles"
+      },
+      "X": {
+        "owner": "Risk manager and coverage specialist",
+        "reason": "One event can involve hotel guests, agency staff, a transport operator and multiple liability policies.",
+        "unit": "Occurrence, claimant, insured, active layer and policy year"
+      }
+    },
+    "restaurants": {
+      "P": {
+        "owner": "Kitchen manager and facilities lead",
+        "reason": "A new appliance, shared duct or refrigeration loss can close multiple revenue channels.",
+        "unit": "Cooking line, store, daily sales by channel and inventory peak"
+      },
+      "G": {
+        "owner": "Food safety lead and venue manager",
+        "reason": "One ingredient or service decision can affect customers beyond the dining room.",
+        "unit": "Covers, orders, lots, events and actual permit holder"
+      },
+      "W": {
+        "owner": "Kitchen supervisor and payroll lead",
+        "reason": "Role changes and short staffing can concentrate injury risk in unfamiliar tasks.",
+        "unit": "Labor hours by station, role, tenure and shift"
+      },
+      "A": {
+        "owner": "Dispatch lead and store manager",
+        "reason": "A delivery platform may leave the restaurant handling peak or exception trips.",
+        "unit": "Orders by fulfillment mode, business miles and driver role"
+      },
+      "X": {
+        "owner": "Insurance manager and purchasing lead",
+        "reason": "A common food source or event contractor can connect otherwise separate claims.",
+        "unit": "Supplier lot, store, insured, occurrence and aggregate"
+      }
+    },
+    "habitational": {
+      "P": {
+        "owner": "Asset manager and maintenance supervisor",
+        "reason": "Repeating materials and shared services can turn unit repairs into a building-wide problem.",
+        "unit": "Building, occupied units, riser, vintage and vacancy dates"
+      },
+      "G": {
+        "owner": "Property manager and resident services lead",
+        "reason": "A closed ticket can hide recurring conditions across adjoining units.",
+        "unit": "Occupied unit-years, incident dates and verified repairs"
+      },
+      "W": {
+        "owner": "Regional manager and human resources lead",
+        "reason": "A small payroll may mask shared crews and substantial self-performed work.",
+        "unit": "Work hours by building, employee group and task"
+      },
+      "A": {
+        "owner": "Maintenance dispatcher",
+        "reason": "Personal pickups and seasonal equipment can cross between private premises and public roads.",
+        "unit": "Trips, sites, miles, vehicle owner and use"
+      },
+      "X": {
+        "owner": "Asset manager and coverage specialist",
+        "reason": "One condition can involve several tenants, insureds, periods and policies.",
+        "unit": "Condition onset, claimant group, building and program year"
+      }
+    },
+    "construction": {
+      "P": {
+        "owner": "Project manager and cost controller",
+        "reason": "Values, storage interests and existing structures change throughout the job.",
+        "unit": "Job, work phase, peak value, site and completion date"
+      },
+      "G": {
+        "owner": "Contracts manager and superintendent",
+        "reason": "Contractual responsibility and actual trade performance can diverge after completion.",
+        "unit": "Project, self-performed cost, subcontract cost and completion year"
+      },
+      "W": {
+        "owner": "Field superintendent and payroll auditor",
+        "reason": "Moving crews across jobs can obscure classification, actual employer and wrap-up participation.",
+        "unit": "Hours and payroll by trade, state, employer and project"
+      },
+      "A": {
+        "owner": "Fleet lead and field superintendent",
+        "reason": "Crew movement, hired haulage and equipment use may concentrate more exposure than owned units suggest.",
+        "unit": "Trip miles, vehicle, trailer, passenger count and project"
+      },
+      "X": {
+        "owner": "Project insurance lead",
+        "reason": "A corporate program and project policy may leave different periods or trades uncovered.",
+        "unit": "Project, enrolled trade, work date, completed period and layer"
+      }
+    },
+    "manufacturing": {
+      "P": {
+        "owner": "Plant engineer and production planner",
+        "reason": "A comparatively inexpensive component can halt several dependent operations.",
+        "unit": "Production line, lead time, peak stock and dependent revenue"
+      },
+      "G": {
+        "owner": "Quality lead and sales engineer",
+        "reason": "A component with low sales can enter many high-consequence end uses.",
+        "unit": "Units shipped by lot, end use, territory and customer"
+      },
+      "W": {
+        "owner": "Plant supervisor and safety lead",
+        "reason": "Maintenance, temporary labor and changeovers can create different exposures than steady production.",
+        "unit": "Hours worked, equipment, task, shift and employment group"
+      },
+      "A": {
+        "owner": "Shipping manager and field service lead",
+        "reason": "Own deliveries and mobile service trips can remain outside outsourced freight totals.",
+        "unit": "Miles by use, vehicle, lane, load and actual driver"
+      },
+      "X": {
+        "owner": "Risk manager and quality lead",
+        "reason": "One defect can spread through multiple customers, jurisdictions and policy years.",
+        "unit": "Product series, lot, injury date, claimant and aggregate"
+      }
+    },
+    "commercial-real-estate": {
+      "P": {
+        "owner": "Property engineer and leasing manager",
+        "reason": "A changed tenant or shared plant can materially alter a building’s risk and downtime.",
+        "unit": "Building, occupied area, tenant use, dependency and rental income"
+      },
+      "G": {
+        "owner": "Building manager and contract administrator",
+        "reason": "Lease allocation can differ from actual control of public spaces.",
+        "unit": "Visitor activity, incidents, area controlled and lease period"
+      },
+      "W": {
+        "owner": "Facilities lead and payroll controller",
+        "reason": "Outsourcing can leave specialist repairs and relief shifts with the owner or manager.",
+        "unit": "Staff hours by trade, manager, payroll entity and state"
+      },
+      "A": {
+        "owner": "Regional facilities manager",
+        "reason": "Property visits and tenant services can create business driving without an owned fleet.",
+        "unit": "Business miles, service calls and passenger trips"
+      },
+      "X": {
+        "owner": "Portfolio risk lead",
+        "reason": "Property-level entities can share a tower whose coverage changes as assets trade.",
+        "unit": "Named entity, building, closing date, tower and remaining aggregate"
+      }
+    },
+    "transportation": {
+      "P": {
+        "owner": "Terminal manager and controller",
+        "reason": "A terminal event can affect property, stored freight and parked equipment under different forms.",
+        "unit": "Site, dwell time, parked units, commodity and maximum on hand"
+      },
+      "G": {
+        "owner": "Operations director and contracts lead",
+        "reason": "Holding out as a broker may differ from actual custody or carrier duties.",
+        "unit": "Loads by role, handling activity, customer and contract"
+      },
+      "W": {
+        "owner": "Driver manager and claims liaison",
+        "reason": "A crash or unloading injury can expose mismatches between employment, payroll and claim records.",
+        "unit": "Hours, duties, driver status, location and injury date"
+      },
+      "A": {
+        "owner": "Safety director and dispatcher",
+        "reason": "Fleet size alone obscures route mix, leased units, peak mileage and driver changes.",
+        "unit": "Miles by operation, active unit-months, dispatching entity and crashes"
+      },
+      "X": {
+        "owner": "Claims director and coverage lead",
+        "reason": "A severe loss can produce several claimants and disputes about which entity’s layer attaches.",
+        "unit": "Event ID, claimants, responsible entity, attachment and erosion"
+      }
+    }
+  },
+  "criteria": [
+    {
+      "id": "BASE-B01",
+      "sector": "common",
+      "line": "B",
+      "title": "Insured perimeter",
+      "first": "Named insured schedule",
+      "other": "Ownership chart and operating contracts",
+      "question": "Which entity owns assets, runs operations, employs people and signs contracts?",
+      "small": "Use the current record for the operation in question. Which entity owns assets, runs operations, employs people and signs contracts?",
+      "middle": "Reconcile each operating entity and state against covered lines.",
+      "large": "Trace acquisitions, joint ventures, disposals and effective dates to program schedules.",
+      "sources": [
+        "REG"
+      ]
+    },
+    {
+      "id": "BASE-B02",
+      "sector": "common",
+      "line": "B",
+      "title": "Revenue basis",
+      "first": "Signed application and period",
+      "other": "Dated operating statement by business",
+      "question": "Which receipts are owned, managed, intercompany, projected or partial year?",
+      "small": "Use the current record for the operation in question. Which receipts are owned, managed, intercompany, projected or partial year?",
+      "middle": "Bridge segment and location totals to consolidated external revenue.",
+      "large": "Isolate purchase dates, discontinued operations and conflicting consolidation boundaries.",
+      "sources": [
+        "SEC"
+      ]
+    },
+    {
+      "id": "BASE-B03",
+      "sector": "common",
+      "line": "B",
+      "title": "Changes since last term",
+      "first": "Renewal narrative",
+      "other": "Prior schedule and change log",
+      "question": "What opened, closed, moved or changed use since the comparison date?",
+      "small": "Use the current record for the operation in question. What opened, closed, moved or changed use since the comparison date?",
+      "middle": "Match additions and removals by stable ID and verify dates.",
+      "large": "Rebuild comparable acquisition cohorts and predecessor history.",
+      "sources": [
+        "REG"
+      ]
+    },
+    {
+      "id": "BASE-B04",
+      "sector": "common",
+      "line": "B",
+      "title": "Loss history completeness",
+      "first": "Carrier loss runs with valuation dates",
+      "other": "Policy list, incident and retained-loss registers",
+      "question": "Which periods, entities, deductibles or self-paid incidents are missing?",
+      "small": "Use the current record for the operation in question. Which periods, entities, deductibles or self-paid incidents are missing?",
+      "middle": "Reconcile each policy year and administrator, including open and reopened losses.",
+      "large": "Trace legacy programs, retentions and claim transfers without duplicating occurrences.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "BASE-B05",
+      "sector": "common",
+      "line": "B",
+      "title": "Exposure denominator",
+      "first": "Claim register by period",
+      "other": "Same-period payroll, miles, units, visits or values",
+      "question": "Does the exposure cover the same operations and dates as the losses?",
+      "small": "Use the current record for the operation in question. Does the exposure cover the same operations and dates as the losses?",
+      "middle": "Stratify by operation and distinguish claims, events and claimants.",
+      "large": "Compare like cohorts at equivalent valuation maturity and separate changes in reporting.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "BASE-P01",
+      "sector": "common",
+      "line": "P",
+      "title": "Schedule integrity",
+      "first": "Statement of values by location",
+      "other": "Property register, lease and occupancy record",
+      "question": "What address, building or interest has been omitted or duplicated?",
+      "small": "Use the current record for the operation in question. What address, building or interest has been omitted or duplicated?",
+      "middle": "Crosswalk parcel and building IDs, separating multiple buildings at one address.",
+      "large": "Reconcile every addition, disposal, duplicate coordinate and unscheduled dependency.",
+      "sources": [
+        "BLD",
+        "IMG"
+      ]
+    },
+    {
+      "id": "BASE-P02",
+      "sector": "common",
+      "line": "P",
+      "title": "Construction and spread",
+      "first": "Building application",
+      "other": "Engineering survey and plans",
+      "question": "Which additions, roof sections, floors or concealed spaces differ from the description?",
+      "small": "Use the current record for the operation in question. Which additions, roof sections, floors or concealed spaces differ from the description?",
+      "middle": "Group by construction and renovation vintage. Check exceptions against drawings.",
+      "large": "Map shared walls, roof areas and separation across high-value campuses.",
+      "sources": [
+        "BLD",
+        "IMG"
+      ]
+    },
+    {
+      "id": "BASE-P03",
+      "sector": "common",
+      "line": "P",
+      "title": "Utility upgrades",
+      "first": "Declared system ages",
+      "other": "Invoices, permits and completion certificates",
+      "question": "Which electrical, heating and plumbing components were actually replaced?",
+      "small": "Use the current record for the operation in question. Which electrical, heating and plumbing components were actually replaced?",
+      "middle": "Compare scope and open work by building cohort.",
+      "large": "Identify recurring unsupported upgrade years across acquired portfolios.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "BASE-P04",
+      "sector": "common",
+      "line": "P",
+      "title": "Protection in service",
+      "first": "Protection schedule",
+      "other": "Current inspection and closed repair tickets",
+      "question": "Which spaces and deficiencies remain outside the documented test scope?",
+      "small": "Use the current record for the operation in question. Which spaces and deficiencies remain outside the documented test scope?",
+      "middle": "Reconcile inspection dates and open issues by location.",
+      "large": "Identify common vendors, shared supplies and unresolved impairments across sites.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "BASE-P05",
+      "sector": "common",
+      "line": "P",
+      "title": "Replacement basis",
+      "first": "Building and contents values",
+      "other": "Dated replacement appraisal and asset register",
+      "question": "What includes tenant improvements, equipment, debris and code-related costs?",
+      "small": "Use the current record for the operation in question. What includes tenant improvements, equipment, debris and code-related costs?",
+      "middle": "Review unit-cost outliers on a consistent valuation basis and date.",
+      "large": "Trace inflation dates, currencies, appraisal coverage and blanket-limit groupings.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "BASE-P06",
+      "sector": "common",
+      "line": "P",
+      "title": "Business income and restoration",
+      "first": "Income worksheet",
+      "other": "Financial statement and recovery timetable",
+      "question": "Which income, continuing costs and recovery delays appear in the worksheet?",
+      "small": "Use the current record for the operation in question. Which income, continuing costs and recovery delays appear in the worksheet?",
+      "middle": "Compare seasonal peaks, alternate capacity and restoration assumptions by site.",
+      "large": "Map shared suppliers, utilities and correlated downtime across the program.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "BASE-P07",
+      "sector": "common",
+      "line": "P",
+      "title": "Flood and access",
+      "first": "Location coordinates and declared floor levels",
+      "other": "Flood map, survey and dated water history",
+      "question": "Which insured assets, lower levels and access routes share exposure?",
+      "small": "Use the current record for the operation in question. Which insured assets, lower levels and access routes share exposure?",
+      "middle": "Resolve geocoding quality and review exposed basements and equipment by address.",
+      "large": "Group exposed values by catchment and event, separating map uncertainty from loss estimates.",
+      "sources": [
+        "FEMA",
+        "IMG"
+      ]
+    },
+    {
+      "id": "BASE-P08",
+      "sector": "common",
+      "line": "P",
+      "title": "Weather and aggregation",
+      "first": "Location exposure file",
+      "other": "Engineering details, event history and model input report",
+      "question": "How do geocoding, roof condition and secondary characteristics agree?",
+      "small": "Use the current record for the operation in question. How do geocoding, roof condition and secondary characteristics agree?",
+      "middle": "Compare modeled and unmodeled locations and missing attributes by peril.",
+      "large": "Trace wind, quake, wildfire and hail accumulations through event limits and retained layers.",
+      "sources": [
+        "STORM",
+        "QUAKE"
+      ]
+    },
+    {
+      "id": "BASE-P09",
+      "sector": "common",
+      "line": "P",
+      "title": "Limit mechanics",
+      "first": "Property declarations",
+      "other": "Deductible, sublimit and valuation endorsements",
+      "question": "Does each restriction apply per event, building or location?",
+      "small": "Use the current record for the operation in question. Does each restriction apply per event, building or location?",
+      "middle": "Trace one loss across affected locations and shared extensions.",
+      "large": "Reconcile occurrence definitions, waiting periods and reinstatements across layers.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "BASE-G01",
+      "sector": "common",
+      "line": "G",
+      "title": "Control of premises",
+      "first": "Operations statement",
+      "other": "Lease, maintenance allocation and incident register",
+      "question": "Who controlled the area or activity when an incident occurred?",
+      "small": "Use the current record for the operation in question. Who controlled the area or activity when an incident occurred?",
+      "middle": "Compare responsibility and service exceptions by site or contractor.",
+      "large": "Map recurring delegated duties to the entity and contract in force on each loss date.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "BASE-G02",
+      "sector": "common",
+      "line": "G",
+      "title": "Contractual transfer",
+      "first": "Contract register and certificates",
+      "other": "Executed indemnity agreement and actual policy endorsements",
+      "question": "Which party and operation appear in the insurance wording?",
+      "small": "Use the current record for the operation in question. Which party and operation appear in the insurance wording?",
+      "middle": "Review representative contract forms and deviations for each vendor class.",
+      "large": "Inventory renewal gaps, exceptions, completed work and financially weak counterparties.",
+      "sources": [
+        "CERT"
+      ]
+    },
+    {
+      "id": "BASE-G03",
+      "sector": "common",
+      "line": "G",
+      "title": "Products and completed work",
+      "first": "Sales and service descriptions",
+      "other": "Customer contracts, returns and claim narratives",
+      "question": "Which obligations continue after delivery, sale or completion?",
+      "small": "Use the current record for the operation in question. Which obligations continue after delivery, sale or completion?",
+      "middle": "Separate retained duties, outsourced work and geographic reach.",
+      "large": "Group common designs, installation methods and known defect periods across customers.",
+      "sources": [
+        "CPSC"
+      ]
+    },
+    {
+      "id": "BASE-G04",
+      "sector": "common",
+      "line": "G",
+      "title": "Guest or third-party injury patterns",
+      "first": "Liability claims",
+      "other": "Incident register and traffic or customer volumes",
+      "question": "What event type repeats and where are unreported incidents logged?",
+      "small": "Use the current record for the operation in question. What event type repeats and where are unreported incidents logged?",
+      "middle": "Compare frequency and severity against like traffic measures and incident thresholds.",
+      "large": "Link events with multiple claimants, defense costs, large open matters and jurisdiction.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "BASE-W01",
+      "sector": "common",
+      "line": "W",
+      "title": "Employer and states",
+      "first": "Payroll register by entity and state",
+      "other": "Staffing agreements and work assignments",
+      "question": "Who pays, directs and records each worker group, including temporary staff?",
+      "small": "Use the current record for the operation in question. Who pays, directs and records each worker group, including temporary staff?",
+      "middle": "Match employee groups to work states and documented placements.",
+      "large": "Trace multi-state assignments, acquisitions, employee leasing and missing payroll periods.",
+      "sources": [
+        "DOL",
+        "LOG"
+      ]
+    },
+    {
+      "id": "BASE-W02",
+      "sector": "common",
+      "line": "W",
+      "title": "Payroll and classification",
+      "first": "Proposed classifications and remuneration",
+      "other": "Final audit, job descriptions and payroll journal",
+      "question": "Which actual duties differ from the payroll description?",
+      "small": "Use the current record for the operation in question. Which actual duties differ from the payroll description?",
+      "middle": "Investigate changes by class, state, overtime and subcontracted work.",
+      "large": "Reconcile payroll systems, allocation practices and audit changes across entities.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "BASE-W03",
+      "sector": "common",
+      "line": "W",
+      "title": "Experience record",
+      "first": "Current experience worksheet if applicable",
+      "other": "Policy history, ownership events and bureau correspondence",
+      "question": "Which entities and periods underlie the experience shown?",
+      "small": "Use the current record for the operation in question. Which entities and periods underlie the experience shown?",
+      "middle": "Explain excluded operations and changes since the prior worksheet.",
+      "large": "Trace combination questions and missing predecessors to the applicable bureau record.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "BASE-W04",
+      "sector": "common",
+      "line": "W",
+      "title": "Injury record and trends",
+      "first": "Workers compensation loss runs",
+      "other": "De-identified incident log and hours worked",
+      "question": "Which injuries, repeat tasks and lost days differ between records?",
+      "small": "Use the current record for the operation in question. Which injuries, repeat tasks and lost days differ between records?",
+      "middle": "Separate reporting lag, lost time and severity by job group and hours.",
+      "large": "Compare reporting practices and claim development across administrators and states.",
+      "sources": [
+        "OSHA",
+        "LOG"
+      ]
+    },
+    {
+      "id": "BASE-W05",
+      "sector": "common",
+      "line": "W",
+      "title": "Modified duty and oversight",
+      "first": "Return-to-work program",
+      "other": "De-identified placement outcomes and open-claim reviews",
+      "question": "Which modified jobs were actually available on the injured shift?",
+      "small": "Use the current record for the operation in question. Which modified jobs were actually available on the injured shift?",
+      "middle": "Compare time away and placement availability by site and task.",
+      "large": "Track reserve reviews, litigation, claim oversight and long-duration outliers by administrator.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "BASE-W06",
+      "sector": "common",
+      "line": "W",
+      "title": "Workforce concentration",
+      "first": "Peak shift roster",
+      "other": "Building allocations and crew transport logs",
+      "question": "Where can a single event affect several employees?",
+      "small": "Use the current record for the operation in question. Where can a single event affect several employees?",
+      "middle": "Identify shared shifts and vans at concentrated locations.",
+      "large": "Map common events across employers, retention terms and employers liability schedules.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "BASE-A01",
+      "sector": "common",
+      "line": "A",
+      "title": "Actual use without scheduled autos",
+      "first": "Application fleet declaration",
+      "other": "Travel reimbursements, rentals and dispatch logs",
+      "question": "Who drives for work in a personal, borrowed, rented or vendor vehicle?",
+      "small": "Use the current record for the operation in question. Who drives for work in a personal, borrowed, rented or vendor vehicle?",
+      "middle": "Compare use and authorization by branch, including backup service.",
+      "large": "Trace driver, owner, contracting party and use to each underlying policy.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "BASE-A02",
+      "sector": "common",
+      "line": "A",
+      "title": "Vehicle identity and garaging",
+      "first": "Vehicle schedule",
+      "other": "Titles, leases and overnight parking register",
+      "question": "Do owner, unit type, garaging and permitted use agree?",
+      "small": "Use the current record for the operation in question. Do owner, unit type, garaging and permitted use agree?",
+      "middle": "Resolve omitted trailers, substitutes and plate changes by depot.",
+      "large": "Map concentrations, affiliate leasing and unmapped physical damage terms.",
+      "sources": [
+        "RECALL"
+      ]
+    },
+    {
+      "id": "BASE-A03",
+      "sector": "common",
+      "line": "A",
+      "title": "Driver eligibility and supervision",
+      "first": "Authorized driver register",
+      "other": "Restricted-access screening summaries and shift rosters",
+      "question": "Which occasional, new or relief drivers were actually screened for the work?",
+      "small": "Use the current record for the operation in question. Which occasional, new or relief drivers were actually screened for the work?",
+      "middle": "Sample exceptions and documented coaching by role and branch.",
+      "large": "Trace override approvals, acquired rosters and response to repeated unsafe events.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "BASE-A04",
+      "sector": "common",
+      "line": "A",
+      "title": "Route and mileage",
+      "first": "Declared radius, use and annual distance",
+      "other": "Dispatch records, odometer history and trip invoices",
+      "question": "Which peak or occasional trips differ from normal operations?",
+      "small": "Use the current record for the operation in question. Which peak or occasional trips differ from normal operations?",
+      "middle": "Separate passenger, delivery, loaded and empty mileage by route.",
+      "large": "Reconcile interstate and intrastate activity, data gaps and operating entities.",
+      "sources": [
+        "SAFER",
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "BASE-A05",
+      "sector": "common",
+      "line": "A",
+      "title": "Vehicle maintenance and fatigue",
+      "first": "Maintenance and scheduling policy",
+      "other": "Service tickets, recall closeout and duty logs",
+      "question": "What was overdue, substituted or rescheduled during a busy period?",
+      "small": "Use the current record for the operation in question. What was overdue, substituted or rescheduled during a busy period?",
+      "middle": "Review repair turnaround and shift exceptions by fleet group.",
+      "large": "Test whether standards reached acquired fleets, rentals and relief drivers.",
+      "sources": [
+        "RECALL",
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "BASE-A06",
+      "sector": "common",
+      "line": "A",
+      "title": "Crash record and coverage",
+      "first": "Auto loss runs and coverage forms",
+      "other": "Crash log, use at date and fleet history",
+      "question": "Which collisions, claimants and uses match the scheduled program?",
+      "small": "Use the current record for the operation in question. Which collisions, claimants and uses match the scheduled program?",
+      "middle": "Compare event frequency per documented mile and separate large losses.",
+      "large": "Trace one crash through all claimants, open reserves, defense and underlying layers.",
+      "sources": [
+        "SAFER"
+      ]
+    },
+    {
+      "id": "BASE-X01",
+      "sector": "common",
+      "line": "X",
+      "title": "Underlying schedule",
+      "first": "Excess schedule of underlying insurance",
+      "other": "Current declarations and endorsements for each primary line",
+      "question": "Do named entities, periods, limits and covered uses align?",
+      "small": "Use the current record for the operation in question. Do named entities, periods, limits and covered uses align?",
+      "middle": "Compare required and actual limits by entity and line including employers liability.",
+      "large": "Map each underlying policy to every attachment, gap and quota share across towers.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "BASE-X02",
+      "sector": "common",
+      "line": "X",
+      "title": "Wording and exclusions",
+      "first": "Excess insuring agreement",
+      "other": "Underlying forms and exclusions by edition",
+      "question": "Which operations or locations have different restrictions across layers?",
+      "small": "Use the current record for the operation in question. Which operations or locations have different restrictions across layers?",
+      "middle": "Trace a realistic severe event through exclusions and definitions.",
+      "large": "Compare follow-form exceptions, defense treatment, notice and exhaustion terms at each layer.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "BASE-X03",
+      "sector": "common",
+      "line": "X",
+      "title": "Erosion and retention",
+      "first": "Aggregate and retention terms",
+      "other": "Administrator loss ledger and aggregate notices",
+      "question": "Which payments erode the amount still available?",
+      "small": "Use the current record for the operation in question. Which payments erode the amount still available?",
+      "middle": "Identify shared aggregates and remaining limits by policy period.",
+      "large": "Trace cross-entity exhaustion, reinstatements and funding responsibility under stress.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "BASE-X04",
+      "sector": "common",
+      "line": "X",
+      "title": "Common occurrence",
+      "first": "Severe loss narrative",
+      "other": "Claimant and event detail plus occurrence wording",
+      "question": "How many people, events and policy periods are involved?",
+      "small": "Use the current record for the operation in question. How many people, events and policy periods are involved?",
+      "middle": "Link related claims while preserving claimant-level cost.",
+      "large": "Compare alternate event groupings and unresolved allocation across lines without assuming recovery.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "HT-P01",
+      "sector": "hotels",
+      "line": "P",
+      "title": "Partial renovation",
+      "first": "Broker renovation year",
+      "other": "Itemized contractor closeout and capital ledger",
+      "question": "Did work cover all roofs and supply lines or only finishes and one wing?",
+      "small": "Use the current record for the operation in question. Did work cover all roofs and supply lines or only finishes and one wing?",
+      "middle": "Separate system age by wing and match repeated leaks to unreplaced components.",
+      "large": "Compare promised and completed property improvement plans across acquisition cohorts.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "HT-P02",
+      "sector": "hotels",
+      "line": "P",
+      "title": "Retained water losses",
+      "first": "Carrier property history",
+      "other": "Room outages, work orders and self-funded repairs",
+      "question": "Which closures never reached an insurer?",
+      "small": "Use the current record for the operation in question. Which closures never reached an insurer?",
+      "middle": "Tie leak clusters to stack, age and freeze events.",
+      "large": "Identify portfolio-wide pipe suppliers and unfunded work by owner.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "HT-P03",
+      "sector": "hotels",
+      "line": "P",
+      "title": "Kitchen and laundry",
+      "first": "Amenity description",
+      "other": "Equipment list and service reports",
+      "question": "Who operates the laundry and each cooking line?",
+      "small": "Use the current record for the operation in question. Who operates the laundry and each cooking line?",
+      "middle": "Reconcile shared exhaust and outsourced laundry at full-service sites.",
+      "large": "Test dependence on central laundries and common maintenance contracts.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "HT-P04",
+      "sector": "hotels",
+      "line": "P",
+      "title": "Room contribution",
+      "first": "Room count and business income worksheet",
+      "other": "Dated occupancy forecast, closures and avoided costs",
+      "question": "How many sold room nights could shift to rooms still open?",
+      "small": "Use the current record for the operation in question. How many sold room nights could shift to rooms still open?",
+      "middle": "Separate seasonal demand, room type and event displacement.",
+      "large": "Trace concurrent closures and inter-hotel transfers without double counting revenue.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "HT-P05",
+      "sector": "hotels",
+      "line": "P",
+      "title": "Resort dependency",
+      "first": "Building schedule",
+      "other": "Utility plans and convention calendar",
+      "question": "Which satellite buildings depend on a central plant or meeting space?",
+      "small": "Use the current record for the operation in question. Which satellite buildings depend on a central plant or meeting space?",
+      "middle": "Map dependency by event season and restoration timetable.",
+      "large": "Trace resort-wide interruption and shared offsite utility restrictions.",
+      "sources": [
+        "FEMA"
+      ]
+    },
+    {
+      "id": "HT-P06",
+      "sector": "hotels",
+      "line": "P",
+      "title": "Hotel fire record",
+      "first": "Reported sprinkler and alarm scope",
+      "other": "Dated inspections, repair closeout and lodging registry",
+      "question": "Which sleeping areas and annexes appear on the inspection and listing?",
+      "small": "Use the current record for the operation in question. Which sleeping areas and annexes appear on the inspection and listing?",
+      "middle": "Match building IDs to open repair exceptions and renovation dates.",
+      "large": "Compare coverage of surveys and unresolved impairments across brands and acquired hotels.",
+      "sources": [
+        "HOTEL",
+        "BLD"
+      ]
+    },
+    {
+      "id": "HT-G01",
+      "sector": "hotels",
+      "line": "G",
+      "title": "Guest facilities",
+      "first": "Amenity list",
+      "other": "Pool inspection and guest incident log",
+      "question": "Who controls pools, balconies, fitness spaces and guest access?",
+      "small": "Use the current record for the operation in question. Who controls pools, balconies, fitness spaces and guest access?",
+      "middle": "Compare incidents per occupied night and confirm amenity operating dates.",
+      "large": "Trace recurring incidents across managers and shared vendors.",
+      "sources": [
+        "REVIEW"
+      ]
+    },
+    {
+      "id": "HT-G02",
+      "sector": "hotels",
+      "line": "G",
+      "title": "Nightlife and events",
+      "first": "Room-only operations statement",
+      "other": "Banquet contracts, liquor records and event calendar",
+      "question": "Who supplies alcohol, crowd management and late-night events?",
+      "small": "Use the current record for the operation in question. Who supplies alcohol, crowd management and late-night events?",
+      "middle": "Separate hotel, tenant and promoter duties by venue.",
+      "large": "Match recurring promoter agreements and hospitality exclusions to actual operators.",
+      "sources": [
+        "LIQUOR"
+      ]
+    },
+    {
+      "id": "HT-G03",
+      "sector": "hotels",
+      "line": "G",
+      "title": "Room access and complaints",
+      "first": "Security and escalation policy",
+      "other": "De-identified complaints and corrective-action register",
+      "question": "How are access complaints and serious guest allegations documented and escalated?",
+      "small": "Use the current record for the operation in question. How are access complaints and serious guest allegations documented and escalated?",
+      "middle": "Compare follow-up practice by manager and shift.",
+      "large": "Trace unresolved patterns and changes of operator without inferring a crime from reviews.",
+      "sources": [
+        "REVIEW"
+      ]
+    },
+    {
+      "id": "HT-W01",
+      "sector": "hotels",
+      "line": "W",
+      "title": "Room attendant workload",
+      "first": "Staffing plan",
+      "other": "Rooms cleaned by shift and de-identified injury log",
+      "question": "How do checkout, stayover and heavy-linen assignments differ?",
+      "small": "Use the current record for the operation in question. How do checkout, stayover and heavy-linen assignments differ?",
+      "middle": "Compare injuries by hours and room type across managers.",
+      "large": "Trace ergonomic program rollout and workload changes after acquisitions.",
+      "sources": [
+        "OSHA"
+      ]
+    },
+    {
+      "id": "HT-W02",
+      "sector": "hotels",
+      "line": "W",
+      "title": "Agency housekeepers",
+      "first": "Payroll and agency roster",
+      "other": "Staffing agreement and supervisor log",
+      "question": "Who directed the worker and recorded the reported injury?",
+      "small": "Use the current record for the operation in question. Who directed the worker and recorded the reported injury?",
+      "middle": "Reconcile invoices, shift assignments and agency hours by hotel.",
+      "large": "Check common staffing firms and experience continuity across entities.",
+      "sources": [
+        "LOG"
+      ]
+    },
+    {
+      "id": "HT-W03",
+      "sector": "hotels",
+      "line": "W",
+      "title": "Laundry and maintenance",
+      "first": "Job list",
+      "other": "Maintenance tickets and actual task rotations",
+      "question": "Which staff handle heavy carts, chemicals and repairs?",
+      "small": "Use the current record for the operation in question. Which staff handle heavy carts, chemicals and repairs?",
+      "middle": "Separate cross-trained jobs from contracted work by site.",
+      "large": "Trace patterns at central plants and renovation crews across the chain.",
+      "sources": [
+        "OSHA"
+      ]
+    },
+    {
+      "id": "HT-W04",
+      "sector": "hotels",
+      "line": "W",
+      "title": "Overnight staffing",
+      "first": "Front desk hours",
+      "other": "Night roster and incident escalation records",
+      "question": "Who works alone or covers other departments overnight?",
+      "small": "Use the current record for the operation in question. Who works alone or covers other departments overnight?",
+      "middle": "Match night injuries to relief coverage and guest-facing roles.",
+      "large": "Compare franchise standards with documented implementation by manager.",
+      "sources": [
+        "OSHA"
+      ]
+    },
+    {
+      "id": "HT-A01",
+      "sector": "hotels",
+      "line": "A",
+      "title": "Airport shuttle",
+      "first": "No-fleet declaration",
+      "other": "Dispatch and overflow trip logs",
+      "question": "Who drove the last overflow passengers and whose vehicle was used?",
+      "small": "Use the current record for the operation in question. Who drove the last overflow passengers and whose vehicle was used?",
+      "middle": "Review peak loads, relief drivers and rental use by airport.",
+      "large": "Match affiliate operators, airport agreements and full passenger exposure to underlying schedules.",
+      "sources": [
+        "SAFER",
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "HT-A02",
+      "sector": "hotels",
+      "line": "A",
+      "title": "Outsourced passenger trips",
+      "first": "Shuttle service agreement",
+      "other": "Vendor trip sheets and current insurance forms",
+      "question": "Who takes trips the contracted operator cannot cover?",
+      "small": "Use the current record for the operation in question. Who takes trips the contracted operator cannot cover?",
+      "middle": "Match operating entity and subcontractors to route records.",
+      "large": "Trace passenger operations and expiring terms across vendors and acquisitions.",
+      "sources": [
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "HT-A03",
+      "sector": "hotels",
+      "line": "A",
+      "title": "Valet and guest autos",
+      "first": "Parking operation description",
+      "other": "Valet agreement, ticket history and vehicle damage log",
+      "question": "Who takes custody of guest vehicles and where are they moved?",
+      "small": "Use the current record for the operation in question. Who takes custody of guest vehicles and where are they moved?",
+      "middle": "Separate valet contractors from hotel employees and offsite garages.",
+      "large": "Compare custody restrictions and garage-related coverage across venues.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "HT-A04",
+      "sector": "hotels",
+      "line": "A",
+      "title": "Errands and resort vehicles",
+      "first": "Employee driving policy",
+      "other": "Mileage claims, cart registry and delivery log",
+      "question": "Which staff use personal cars or carts on public roads?",
+      "small": "Use the current record for the operation in question. Which staff use personal cars or carts on public roads?",
+      "middle": "Reconcile use and training by resort and department.",
+      "large": "Trace gaps in vehicle definitions and affiliate ownership across programs.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "HT-X01",
+      "sector": "hotels",
+      "line": "X",
+      "title": "Passenger severity",
+      "first": "Shuttle underlying schedule",
+      "other": "Excess passenger wording and crash claimant detail",
+      "question": "Which operator and passengers appear in both records?",
+      "small": "Use the current record for the operation in question. Which operator and passengers appear in both records?",
+      "middle": "Separate hired and employee-driven trips across hotels.",
+      "large": "Trace a single full shuttle incident through every layer and claimant record.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "HT-X02",
+      "sector": "hotels",
+      "line": "X",
+      "title": "Guest and worker event",
+      "first": "Guest claim narrative",
+      "other": "Staff injury file and employers liability schedule",
+      "question": "Did one incident involve a guest and an agency employee?",
+      "small": "Use the current record for the operation in question. Did one incident involve a guest and an agency employee?",
+      "middle": "Match both files to the operator and agreement in force.",
+      "large": "Trace occurrence and insured definitions across employers liability and guest claims.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "RS-P01",
+      "sector": "restaurants",
+      "line": "P",
+      "title": "Cooking equipment scope",
+      "first": "Declared menu and equipment",
+      "other": "Dated line inventory and suppression service report",
+      "question": "Which fryers, grills or solid-fuel appliances changed after the last survey?",
+      "small": "Use the current record for the operation in question. Which fryers, grills or solid-fuel appliances changed after the last survey?",
+      "middle": "Compare menu format, service scope and unresolved impairments by store.",
+      "large": "Trace a replicated kitchen conversion and its inspection status across franchisees.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "RS-P02",
+      "sector": "restaurants",
+      "line": "P",
+      "title": "Grease and exhaust",
+      "first": "Cleaning contract",
+      "other": "Completed duct reports and landlord allocation",
+      "question": "Who maintains shared ducts beyond the tenant space?",
+      "small": "Use the current record for the operation in question. Who maintains shared ducts beyond the tenant space?",
+      "middle": "Sample missed visits and scope exceptions by exhaust configuration.",
+      "large": "Map common contractors and vertically shared ducts across multi-tenant sites.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "RS-P03",
+      "sector": "restaurants",
+      "line": "P",
+      "title": "Refrigeration dependency",
+      "first": "Stock values and spoilage schedule",
+      "other": "Peak inventory and outage alarm history",
+      "question": "What stock depends on each refrigeration unit and backup supply?",
+      "small": "Use the current record for the operation in question. What stock depends on each refrigeration unit and backup supply?",
+      "middle": "Compare seasonal inventory with capacity and spoilage limits by site.",
+      "large": "Map commissary interruption to dependent stores and bottleneck suppliers.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "RS-P04",
+      "sector": "restaurants",
+      "line": "P",
+      "title": "Tenant improvements",
+      "first": "Lease insurance clause",
+      "other": "Build-out invoices and property schedule",
+      "question": "Whose values include hoods, permanent fixtures and leased equipment?",
+      "small": "Use the current record for the operation in question. Whose values include hoods, permanent fixtures and leased equipment?",
+      "middle": "Match improvements to remodel dates and lease responsibilities.",
+      "large": "Identify repeated omissions or duplicate landlord values by lease template.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "RS-P05",
+      "sector": "restaurants",
+      "line": "P",
+      "title": "Lost service channels",
+      "first": "Income worksheet",
+      "other": "Sales by channel and downtime diary",
+      "question": "Which dine-in, takeout and catering sales can continue during a closure?",
+      "small": "Use the current record for the operation in question. Which dine-in, takeout and catering sales can continue during a closure?",
+      "middle": "Compare meal periods and diverted orders by location.",
+      "large": "Trace correlated closures from shared kitchens, power or ordering systems.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "RS-G01",
+      "sector": "restaurants",
+      "line": "G",
+      "title": "Food and allergens",
+      "first": "Menu and allergy procedure",
+      "other": "Ingredient changes, health inspections and complaint register",
+      "question": "How are substitutions and allergen requests tracked through service?",
+      "small": "Use the current record for the operation in question. How are substitutions and allergen requests tracked through service?",
+      "middle": "Match incidents to ingredient lots and training at affected stores.",
+      "large": "Trace central sourcing and shared lots across brands and customer groups.",
+      "sources": [
+        "FOOD",
+        "FDA"
+      ]
+    },
+    {
+      "id": "RS-G02",
+      "sector": "restaurants",
+      "line": "G",
+      "title": "Alcohol and late hours",
+      "first": "Alcohol application",
+      "other": "Closing receipts, license and incident log",
+      "question": "Who serves alcohol at private events and after normal hours?",
+      "small": "Use the current record for the operation in question. Who serves alcohol at private events and after normal hours?",
+      "middle": "Compare service hours and liquor receipts by format and permit holder.",
+      "large": "Trace licensees, operators and separate liquor policies across entities.",
+      "sources": [
+        "LIQUOR",
+        "REVIEW"
+      ]
+    },
+    {
+      "id": "RS-G03",
+      "sector": "restaurants",
+      "line": "G",
+      "title": "Offsite catering",
+      "first": "Premises-only description",
+      "other": "Catering invoices, event contracts and delivery records",
+      "question": "Who sets up, serves and controls food at offsite functions?",
+      "small": "Use the current record for the operation in question. Who sets up, serves and controls food at offsite functions?",
+      "middle": "Separate contracted servers and rented venues by event size.",
+      "large": "Match recurring event partners to additional insured and off-premises wording.",
+      "sources": [
+        "FOOD"
+      ]
+    },
+    {
+      "id": "RS-W01",
+      "sector": "restaurants",
+      "line": "W",
+      "title": "Burn and cut injuries",
+      "first": "Kitchen staffing list",
+      "other": "De-identified injury log and task assignments",
+      "question": "Which staff prepare food, drain fryers and close the kitchen?",
+      "small": "Use the current record for the operation in question. Which staff prepare food, drain fryers and close the kitchen?",
+      "middle": "Compare burns and cuts by station, shift and hours worked.",
+      "large": "Trace repeat injury tasks through common equipment and training programs.",
+      "sources": [
+        "KITCHEN",
+        "OSHA"
+      ]
+    },
+    {
+      "id": "RS-W02",
+      "sector": "restaurants",
+      "line": "W",
+      "title": "Wet work and loads",
+      "first": "Cleaning schedule",
+      "other": "Slip reports and receiving logs",
+      "question": "Who unloads stock and cleans during service?",
+      "small": "Use the current record for the operation in question. Who unloads stock and cleans during service?",
+      "middle": "Compare delivery windows and injuries by restaurant layout.",
+      "large": "Review contractor changes and injury recurrence across operating groups.",
+      "sources": [
+        "KITCHEN"
+      ]
+    },
+    {
+      "id": "RS-W03",
+      "sector": "restaurants",
+      "line": "W",
+      "title": "Tips and job duties",
+      "first": "Payroll by duty",
+      "other": "Audit, timeclock and role-switch records",
+      "question": "Which servers also prep, cater or drive during the same shift?",
+      "small": "Use the current record for the operation in question. Which servers also prep, cater or drive during the same shift?",
+      "middle": "Reconcile tipped and untipped duties with audit by state.",
+      "large": "Map payroll systems and classification exceptions across brands.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "RS-W04",
+      "sector": "restaurants",
+      "line": "W",
+      "title": "Temporary crews",
+      "first": "Event payroll",
+      "other": "Staffing invoices and supervisor logs",
+      "question": "Which extra workers cover peak events and who directs them?",
+      "small": "Use the current record for the operation in question. Which extra workers cover peak events and who directs them?",
+      "middle": "Match temporary hours to event injury reporting.",
+      "large": "Trace staffing entities, host supervision and retained claims through acquisitions.",
+      "sources": [
+        "LOG"
+      ]
+    },
+    {
+      "id": "RS-A01",
+      "sector": "restaurants",
+      "line": "A",
+      "title": "App versus staff delivery",
+      "first": "Platform agreement",
+      "other": "Order export, mileage payments and closing roster",
+      "question": "Who delivers overflow, remakes or late orders?",
+      "small": "Use the current record for the operation in question. Who delivers overflow, remakes or late orders?",
+      "middle": "Match employee trips to actual orders and vehicle use by shift.",
+      "large": "Trace mixed fulfillment models and contract exclusions across markets.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "RS-A02",
+      "sector": "restaurants",
+      "line": "A",
+      "title": "Catering vans",
+      "first": "Fleet list",
+      "other": "Rental agreements and event manifests",
+      "question": "Who drives rented units used for offsite events?",
+      "small": "Use the current record for the operation in question. Who drives rented units used for offsite events?",
+      "middle": "Compare peak vehicle size, authorization and overnight garaging.",
+      "large": "Trace seasonal rental agreements and substitute drivers across legal entities.",
+      "sources": [
+        "RECALL"
+      ]
+    },
+    {
+      "id": "RS-A03",
+      "sector": "restaurants",
+      "line": "A",
+      "title": "Commissary routes",
+      "first": "Store delivery schedule",
+      "other": "Load tickets, route history and maintenance log",
+      "question": "Which drivers move food and equipment before opening?",
+      "small": "Use the current record for the operation in question. Which drivers move food and equipment before opening?",
+      "middle": "Review early shifts, stops and backing incidents by route.",
+      "large": "Map shared distributions, outsourced carriers and long-radius exceptions.",
+      "sources": [
+        "SAFER"
+      ]
+    },
+    {
+      "id": "RS-A04",
+      "sector": "restaurants",
+      "line": "A",
+      "title": "Cash and supply errands",
+      "first": "No-business-driving policy",
+      "other": "Reimbursement ledger and purchasing receipts",
+      "question": "How are emergency stock runs and bank deposits made?",
+      "small": "Use the current record for the operation in question. How are emergency stock runs and bank deposits made?",
+      "middle": "Sample exceptions by manager and branch.",
+      "large": "Trace personal vehicle use and underlying terms across franchise groups.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "RS-X01",
+      "sector": "restaurants",
+      "line": "X",
+      "title": "Shared ingredient event",
+      "first": "Products and excess wording",
+      "other": "Supplier lots and multi-store claim dates",
+      "question": "Can a single ingredient connect claims at several stores?",
+      "small": "Use the current record for the operation in question. Can a single ingredient connect claims at several stores?",
+      "middle": "Compare batch wording with incident dates and primary aggregates.",
+      "large": "Trace exhaustion and related-event definitions across multiple brands and years.",
+      "sources": [
+        "FDA"
+      ]
+    },
+    {
+      "id": "RS-X02",
+      "sector": "restaurants",
+      "line": "X",
+      "title": "Liquor and offsite gaps",
+      "first": "Underlying schedule",
+      "other": "Liquor, catering and excess endorsements",
+      "question": "Are the actual server and offsite operation described in each layer?",
+      "small": "Use the current record for the operation in question. Are the actual server and offsite operation described in each layer?",
+      "middle": "Map stand-alone policies and event-specific restrictions by venue.",
+      "large": "Trace assumed contractual liabilities and exclusions across the tower.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "HA-P01",
+      "sector": "habitational",
+      "line": "P",
+      "title": "Building and unit counts",
+      "first": "Apartment statement of values",
+      "other": "Rent roll, site plan and occupancy records",
+      "question": "Which buildings, detached garages and non-rentable units sit outside the roll?",
+      "small": "Use the current record for the operation in question. Which buildings, detached garages and non-rentable units sit outside the roll?",
+      "middle": "Match garden, mid-rise and mixed occupancies to building IDs.",
+      "large": "Reconcile acquired apartment schedules, renovations and phased openings by campus.",
+      "sources": [
+        "BLD",
+        "HPD"
+      ]
+    },
+    {
+      "id": "HA-P02",
+      "sector": "habitational",
+      "line": "P",
+      "title": "Water spread",
+      "first": "Plumbing update statement",
+      "other": "Stack-level work orders and mitigation invoices",
+      "question": "Which risers, valves and unit branches remain original?",
+      "small": "Use the current record for the operation in question. Which risers, valves and unit branches remain original?",
+      "middle": "Map water events by vertical stack, date and repair phase.",
+      "large": "Trace repeated pipe materials and remediation funding across portfolios.",
+      "sources": [
+        "HPD"
+      ]
+    },
+    {
+      "id": "HA-P03",
+      "sector": "habitational",
+      "line": "P",
+      "title": "Common construction",
+      "first": "Declared building separation",
+      "other": "Plans, roof sections and inspection report",
+      "question": "Which wings share attic space, utilities or connected structures?",
+      "small": "Use the current record for the operation in question. Which wings share attic space, utilities or connected structures?",
+      "middle": "Review exceptions by design and vintage.",
+      "large": "Map potential spread across related buildings and shared limits.",
+      "sources": [
+        "BLD",
+        "IMG"
+      ]
+    },
+    {
+      "id": "HA-P04",
+      "sector": "habitational",
+      "line": "P",
+      "title": "Vacancy and rehabilitation",
+      "first": "Occupancy representation",
+      "other": "Down-unit ledger, permits and construction draws",
+      "question": "Which units are vacant for work rather than normal turnover?",
+      "small": "Use the current record for the operation in question. Which units are vacant for work rather than normal turnover?",
+      "middle": "Separate occupied renovations, vacant buildings and repositioning plans.",
+      "large": "Trace overlapping projects and coverage transitions by acquisition vintage.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "HA-P05",
+      "sector": "habitational",
+      "line": "P",
+      "title": "Rental value",
+      "first": "Reported annual rents",
+      "other": "Collected rent, concession history and restoration plan",
+      "question": "How long do repairs and re-leasing take for a damaged unit?",
+      "small": "Use the current record for the operation in question. How long do repairs and re-leasing take for a damaged unit?",
+      "middle": "Compare occupancy, concessions and downtime by unit type.",
+      "large": "Trace simultaneous displacement and common utility delays across properties.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "HA-G01",
+      "sector": "habitational",
+      "line": "G",
+      "title": "Common-area injuries",
+      "first": "Maintenance policy",
+      "other": "Resident reports, inspection results and closeout orders",
+      "question": "Which stairs, railings or walkways have an unresolved repair history?",
+      "small": "Use the current record for the operation in question. Which stairs, railings or walkways have an unresolved repair history?",
+      "middle": "Compare incidents per occupied unit and outstanding tickets by manager.",
+      "large": "Identify recurring design issues and shared contractors across complexes.",
+      "sources": [
+        "HPD",
+        "HUD"
+      ]
+    },
+    {
+      "id": "HA-G02",
+      "sector": "habitational",
+      "line": "G",
+      "title": "Access and serious incidents",
+      "first": "Access-control description",
+      "other": "Service tickets, incident log and response timeline",
+      "question": "What did management know and when did it respond to reported failures?",
+      "small": "Use the current record for the operation in question. What did management know and when did it respond to reported failures?",
+      "middle": "Review escalation practices by building and shift.",
+      "large": "Trace repeat complaints and vendor changes using verified site events only.",
+      "sources": [
+        "HPD"
+      ]
+    },
+    {
+      "id": "HA-G03",
+      "sector": "habitational",
+      "line": "G",
+      "title": "Habitability complaints",
+      "first": "Owner representation",
+      "other": "Dated moisture complaints and remediation verification",
+      "question": "Which complaints recur after a ticket is marked closed?",
+      "small": "Use the current record for the operation in question. Which complaints recur after a ticket is marked closed?",
+      "middle": "Match affected units to repairs, occupancy and reinspection.",
+      "large": "Trace common remediation programs, litigation dates and condition exclusions.",
+      "sources": [
+        "HPD",
+        "HUD"
+      ]
+    },
+    {
+      "id": "HA-W01",
+      "sector": "habitational",
+      "line": "W",
+      "title": "Maintenance technicians",
+      "first": "Payroll occupations",
+      "other": "Work orders and subcontract invoices",
+      "question": "Do employees perform roof, electrical or major repairs that were described as outsourced?",
+      "small": "Use the current record for the operation in question. Do employees perform roof, electrical or major repairs that were described as outsourced?",
+      "middle": "Compare tasks by property size and staffing model.",
+      "large": "Map self-performed renovation crews to states, employers and claim periods.",
+      "sources": [
+        "OSHA"
+      ]
+    },
+    {
+      "id": "HA-W02",
+      "sector": "habitational",
+      "line": "W",
+      "title": "Resident managers",
+      "first": "Employee roster",
+      "other": "Employment contracts and remuneration audit",
+      "question": "Who provides after-hours management and how is housing recorded?",
+      "small": "Use the current record for the operation in question. Who provides after-hours management and how is housing recorded?",
+      "middle": "Reconcile compensation components and duties by jurisdiction.",
+      "large": "Trace manager transfers and payroll practices through acquisitions.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "HA-W03",
+      "sector": "habitational",
+      "line": "W",
+      "title": "Grounds and winter work",
+      "first": "Seasonal work plan",
+      "other": "Snow logs and incident records",
+      "question": "Who responds to storms and handles equipment or heavy loads?",
+      "small": "Use the current record for the operation in question. Who responds to storms and handles equipment or heavy loads?",
+      "middle": "Compare seasonal hours and injuries with outsourced service periods.",
+      "large": "Map synchronized callouts and contractor substitutions across regions.",
+      "sources": [
+        "OSHA"
+      ]
+    },
+    {
+      "id": "HA-W04",
+      "sector": "habitational",
+      "line": "W",
+      "title": "Leased and float staff",
+      "first": "Management agreement",
+      "other": "Temporary placement logs and building assignments",
+      "question": "Who supervises staff moving across properties?",
+      "small": "Use the current record for the operation in question. Who supervises staff moving across properties?",
+      "middle": "Reconcile agency hours and incident reporting by building.",
+      "large": "Trace shared-service employers and experience transitions across owner entities.",
+      "sources": [
+        "LOG"
+      ]
+    },
+    {
+      "id": "HA-A01",
+      "sector": "habitational",
+      "line": "A",
+      "title": "Maintenance errands",
+      "first": "No-vehicle statement",
+      "other": "Purchase reimbursements and on-call log",
+      "question": "Who uses a personal truck for parts or overnight calls?",
+      "small": "Use the current record for the operation in question. Who uses a personal truck for parts or overnight calls?",
+      "middle": "Compare mileage and authorized users across technician teams.",
+      "large": "Trace business-use wording and shared employee pools by entity.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "HA-A02",
+      "sector": "habitational",
+      "line": "A",
+      "title": "Resident transport",
+      "first": "Amenities listing",
+      "other": "Trip log and vehicle agreement",
+      "question": "Who drives resident shuttles and covers substitute trips?",
+      "small": "Use the current record for the operation in question. Who drives resident shuttles and covers substitute trips?",
+      "middle": "Compare scheduled and informal rides by complex.",
+      "large": "Trace vehicle access, passenger use and operators through vendor changes.",
+      "sources": [
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "HA-A03",
+      "sector": "habitational",
+      "line": "A",
+      "title": "Grounds vehicles",
+      "first": "Equipment inventory",
+      "other": "Road crossing log and garaging location",
+      "question": "Which carts, plows or utility units travel off premises?",
+      "small": "Use the current record for the operation in question. Which carts, plows or utility units travel off premises?",
+      "middle": "Review seasonal uses and unit classification by site.",
+      "large": "Map common equipment leases and auto exclusions across states.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "HA-A04",
+      "sector": "habitational",
+      "line": "A",
+      "title": "Inter-property fleet",
+      "first": "Assigned vehicle list",
+      "other": "Key log and dispatch history",
+      "question": "Who borrows a vehicle between sites and where is it parked?",
+      "small": "Use the current record for the operation in question. Who borrows a vehicle between sites and where is it parked?",
+      "middle": "Compare relief drivers, overnight storage and miles by territory.",
+      "large": "Trace pooled units and ownership among property management affiliates.",
+      "sources": [
+        "RECALL"
+      ]
+    },
+    {
+      "id": "HA-X01",
+      "sector": "habitational",
+      "line": "X",
+      "title": "Repeated resident allegations",
+      "first": "Liability exclusions",
+      "other": "Excess forms and dated allegation ledger",
+      "question": "Which premises and allegations appear in each form?",
+      "small": "Use the current record for the operation in question. Which premises and allegations appear in each form?",
+      "middle": "Compare location schedules and restrictions by manager.",
+      "large": "Trace multi-unit allegations, prior periods and aggregate exhaustion across layers.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "HA-X02",
+      "sector": "habitational",
+      "line": "X",
+      "title": "Shared premises event",
+      "first": "Building incident register",
+      "other": "Claimant roster and master liability program",
+      "question": "Which legal entities share common areas and one event?",
+      "small": "Use the current record for the operation in question. Which legal entities share common areas and one event?",
+      "middle": "Map a severe common-area incident to the applicable primary schedules.",
+      "large": "Trace shared limits and additional insured claims across ownership structures.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "CN-P01",
+      "sector": "construction",
+      "line": "P",
+      "title": "Course of construction",
+      "first": "Project schedule and budget",
+      "other": "Builders risk declarations and draw reports",
+      "question": "What property is in place, in transit or awaiting installation?",
+      "small": "Use the current record for the operation in question. What property is in place, in transit or awaiting installation?",
+      "middle": "Match work phases, completed values and storage sites by project.",
+      "large": "Trace project-specific and master program overlap, handover and delayed completions.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "CN-P02",
+      "sector": "construction",
+      "line": "P",
+      "title": "Existing structure",
+      "first": "Renovation bid",
+      "other": "Owner policy, scope drawings and condition survey",
+      "question": "Which values are existing work versus new improvements?",
+      "small": "Use the current record for the operation in question. Which values are existing work versus new improvements?",
+      "middle": "Separate occupied alterations from ground-up jobs and phased handovers.",
+      "large": "Reconcile multiple owner interests and unscheduled existing property across jobs.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "CN-P03",
+      "sector": "construction",
+      "line": "P",
+      "title": "Temporary exposures",
+      "first": "Site protection narrative",
+      "other": "Dated site logs and inspection closeouts",
+      "question": "What weather protection, hot-work oversight and water checks were documented in the current phase?",
+      "small": "Use the current record for the operation in question. What weather protection, hot-work oversight and water checks were documented in the current phase?",
+      "middle": "Compare inspections and deficiencies by trade and project phase.",
+      "large": "Identify trades or supervision gaps recurring across simultaneous projects.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "CN-P04",
+      "sector": "construction",
+      "line": "P",
+      "title": "Mobile plant and materials",
+      "first": "Owned equipment schedule",
+      "other": "Lease list, material receipts and jobsite allocations",
+      "question": "Where are rented tools and stored material located at peak values?",
+      "small": "Use the current record for the operation in question. Where are rented tools and stored material located at peak values?",
+      "middle": "Trace shared yards, material movements and named storage locations.",
+      "large": "Map catastrophe concentrations and inland marine boundaries across temporary sites.",
+      "sources": [
+        "FEMA"
+      ]
+    },
+    {
+      "id": "CN-P05",
+      "sector": "construction",
+      "line": "P",
+      "title": "Delay dependency",
+      "first": "Completion forecast",
+      "other": "Critical path, purchase orders and delivery updates",
+      "question": "Which components could delay opening after covered damage?",
+      "small": "Use the current record for the operation in question. Which components could delay opening after covered damage?",
+      "middle": "Review time contingencies and substitute capacity for long-lead items.",
+      "large": "Trace common suppliers, delay periods and contractual milestones across projects.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "CN-G01",
+      "sector": "construction",
+      "line": "G",
+      "title": "Trade and subcontract scope",
+      "first": "Declared operations",
+      "other": "Executed subcontracts and cost-code ledger",
+      "question": "Which high-hazard or residential work is self-performed?",
+      "small": "Use the current record for the operation in question. Which high-hazard or residential work is self-performed?",
+      "middle": "Compare trade and subcontract shares with closeout documents by project.",
+      "large": "Trace exception contracts, lower-tier trades and indemnity wording across affiliates.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "CN-G02",
+      "sector": "construction",
+      "line": "G",
+      "title": "Completed operations",
+      "first": "Project history",
+      "other": "Warranty callbacks and defect litigation timeline",
+      "question": "Which completed jobs still generate repair or defect allegations?",
+      "small": "Use the current record for the operation in question. Which completed jobs still generate repair or defect allegations?",
+      "middle": "Separate work type, completion date and venue by defect pattern.",
+      "large": "Trace repeating designs, coverage years and predecessor contractors.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "CN-G03",
+      "sector": "construction",
+      "line": "G",
+      "title": "Wrap-up enrollment",
+      "first": "Project program summary",
+      "other": "Individual enrollment confirmation and exclusions",
+      "question": "Which trades and offsite operations remain outside the project program?",
+      "small": "Use the current record for the operation in question. Which trades and offsite operations remain outside the project program?",
+      "middle": "Match covered and excluded contractors to job costs and dates.",
+      "large": "Reconcile rolling programs, completed work periods and corporate coverage gaps.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "CN-W01",
+      "sector": "construction",
+      "line": "W",
+      "title": "Actual trade duties",
+      "first": "Payroll classifications",
+      "other": "Timecards and job cost records",
+      "question": "Who splits time between supervision, field work and driving?",
+      "small": "Use the current record for the operation in question. Who splits time between supervision, field work and driving?",
+      "middle": "Compare crew duties and audit adjustments by trade and state.",
+      "large": "Trace worker transfers and payroll continuity across joint ventures.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "CN-W02",
+      "sector": "construction",
+      "line": "W",
+      "title": "Severe site injuries",
+      "first": "Safety narrative",
+      "other": "Incident log and dated site observations",
+      "question": "What work was underway when a fall or equipment injury occurred?",
+      "small": "Use the current record for the operation in question. What work was underway when a fall or equipment injury occurred?",
+      "middle": "Separate incidents by project stage, trade and labor hours.",
+      "large": "Trace common subcontractors and repeated corrective-action failures across sites.",
+      "sources": [
+        "BUILD",
+        "OSHA"
+      ]
+    },
+    {
+      "id": "CN-W03",
+      "sector": "construction",
+      "line": "W",
+      "title": "Labor suppliers",
+      "first": "Subcontract ledger",
+      "other": "Labor invoices and field supervision roster",
+      "question": "Which crews are supplied as labor only and who directs them?",
+      "small": "Use the current record for the operation in question. Which crews are supplied as labor only and who directs them?",
+      "middle": "Reconcile worker groups to payroll and project program enrollment.",
+      "large": "Trace cross-state staffing, missing audits and inconsistent employer records.",
+      "sources": [
+        "LOG"
+      ]
+    },
+    {
+      "id": "CN-W04",
+      "sector": "construction",
+      "line": "W",
+      "title": "Project exclusions",
+      "first": "Project payroll reports",
+      "other": "Wrap-up certificates and final audits",
+      "question": "Which payroll was removed from the corporate program and why?",
+      "small": "Use the current record for the operation in question. Which payroll was removed from the corporate program and why?",
+      "middle": "Check entry and exit dates against timecards and excluded duties.",
+      "large": "Bridge payroll and losses across controlled insurance programs and corporate coverage.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "CN-A01",
+      "sector": "construction",
+      "line": "A",
+      "title": "Crew transport",
+      "first": "Scheduled fleet",
+      "other": "Crew rosters, dispatch and van seating records",
+      "question": "How do workers reach remote sites and who drives after long shifts?",
+      "small": "Use the current record for the operation in question. How do workers reach remote sites and who drives after long shifts?",
+      "middle": "Compare passenger loads and shift timing by route.",
+      "large": "Map simultaneous worker and passenger exposure to auto and employers liability schedules.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "CN-A02",
+      "sector": "construction",
+      "line": "A",
+      "title": "Towed equipment",
+      "first": "Truck list",
+      "other": "Trailer register, rental agreements and load documentation",
+      "question": "What is towed, by which vehicle and under whose custody?",
+      "small": "Use the current record for the operation in question. What is towed, by which vehicle and under whose custody?",
+      "middle": "Match frequent substitutions and jobsite deliveries to authorized drivers.",
+      "large": "Trace hired units, trailers and physical damage gaps across affiliated fleets.",
+      "sources": [
+        "RECALL"
+      ]
+    },
+    {
+      "id": "CN-A03",
+      "sector": "construction",
+      "line": "A",
+      "title": "Dirt and material haulage",
+      "first": "Hauling contract",
+      "other": "Load tickets and carrier records",
+      "question": "Who actually moves material on public roads?",
+      "small": "Use the current record for the operation in question. Who actually moves material on public roads?",
+      "middle": "Compare owned, hired and lower-tier carriers by job.",
+      "large": "Reconcile authority and insurance evidence with dispatch across jurisdictions.",
+      "sources": [
+        "SAFER",
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "CN-A04",
+      "sector": "construction",
+      "line": "A",
+      "title": "Site vehicle interface",
+      "first": "Vehicle use declaration",
+      "other": "Equipment allocation and incident narratives",
+      "question": "When does mobile equipment move between sites on public roads?",
+      "small": "Use the current record for the operation in question. When does mobile equipment move between sites on public roads?",
+      "middle": "Separate on-site, loading and public road events by unit.",
+      "large": "Review vehicle definitions and responsibility through leases and subcontract chains.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "CN-X01",
+      "sector": "construction",
+      "line": "X",
+      "title": "Wrap and corporate tower",
+      "first": "Excess underlying schedule",
+      "other": "Project exclusions and enrollment periods",
+      "question": "Which site, trade and completed-work period are scheduled?",
+      "small": "Use the current record for the operation in question. Which site, trade and completed-work period are scheduled?",
+      "middle": "Trace a single project loss through project and corporate forms.",
+      "large": "Map shared and project aggregates and any difference in exhaustion wording.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "CN-X02",
+      "sector": "construction",
+      "line": "X",
+      "title": "Repeated construction defect",
+      "first": "Claim chronology",
+      "other": "Completed operations terms and additional insured endorsements",
+      "question": "Which projects share an alleged defect or trade?",
+      "small": "Use the current record for the operation in question. Which projects share an alleged defect or trade?",
+      "middle": "Compare related-claim wording across years and projects.",
+      "large": "Trace aggregation alternatives, defense expense and allocation across affected layers.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "MF-P01",
+      "sector": "manufacturing",
+      "line": "P",
+      "title": "Process and materials",
+      "first": "Occupancy description",
+      "other": "Process diagrams, material inventory and survey",
+      "question": "Which processes, finishing operations or materials are missing from the application?",
+      "small": "Use the current record for the operation in question. Which processes, finishing operations or materials are missing from the application?",
+      "middle": "Match lines and storage arrangements to engineering visits by plant.",
+      "large": "Trace shared process changes and open engineering issues across acquisitions.",
+      "sources": [
+        "EPA",
+        "BLD"
+      ]
+    },
+    {
+      "id": "MF-P02",
+      "sector": "manufacturing",
+      "line": "P",
+      "title": "Storage configuration",
+      "first": "Declared stock and protection",
+      "other": "Rack plan and current engineering report",
+      "question": "Does observed packaging and storage match the documented protection review?",
+      "small": "Use the current record for the operation in question. Does observed packaging and storage match the documented protection review?",
+      "middle": "Compare seasonal peaks, rack changes and legacy warehouses.",
+      "large": "Map stock concentration and unresolved protection exceptions by facility.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "MF-P03",
+      "sector": "manufacturing",
+      "line": "P",
+      "title": "Production bottleneck",
+      "first": "Equipment values",
+      "other": "Maintenance records and vendor replacement estimate",
+      "question": "Which machine or utility has no qualified substitute?",
+      "small": "Use the current record for the operation in question. Which machine or utility has no qualified substitute?",
+      "middle": "Verify spares, installation and commissioning times by production line.",
+      "large": "Trace dependencies between plants, tooling owners and sole-source suppliers.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "MF-P04",
+      "sector": "manufacturing",
+      "line": "P",
+      "title": "Customer property",
+      "first": "Contents schedule",
+      "other": "Bailment contracts and inventory ledger",
+      "question": "What tooling, consigned stock or work in progress belongs to others?",
+      "small": "Use the current record for the operation in question. What tooling, consigned stock or work in progress belongs to others?",
+      "middle": "Reconcile peak values and interests by warehouse and contract.",
+      "large": "Map shared tooling and offsite inventory through affiliated logistics providers.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "MF-P05",
+      "sector": "manufacturing",
+      "line": "P",
+      "title": "Interruption and make-up capacity",
+      "first": "Income and recovery model",
+      "other": "Order backlog and alternate plant qualification",
+      "question": "Which lost production can actually be made up after downtime?",
+      "small": "Use the current record for the operation in question. Which lost production can actually be made up after downtime?",
+      "middle": "Compare nominal spare capacity with approved product lines and freight constraints.",
+      "large": "Trace shared utility, supplier and customer qualification delays through the network.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "MF-G01",
+      "sector": "manufacturing",
+      "line": "G",
+      "title": "Product end use",
+      "first": "Sales classification",
+      "other": "Product catalogue and customer specifications",
+      "question": "Where is the component installed and who controls its design?",
+      "small": "Use the current record for the operation in question. Where is the component installed and who controls its design?",
+      "middle": "Separate critical end uses, territories and installation obligations by product.",
+      "large": "Trace concentration in common components across products, OEMs and subsidiaries.",
+      "sources": [
+        "CPSC"
+      ]
+    },
+    {
+      "id": "MF-G02",
+      "sector": "manufacturing",
+      "line": "G",
+      "title": "Batch traceability",
+      "first": "Quality assurance summary",
+      "other": "Lot genealogy, complaints and recall history",
+      "question": "Can the business identify customers receiving an affected lot?",
+      "small": "Use the current record for the operation in question. Can the business identify customers receiving an affected lot?",
+      "middle": "Compare trace exercises and corrective action by plant and supplier.",
+      "large": "Map recurring component defects to affected lots and downstream users.",
+      "sources": [
+        "CPSC"
+      ]
+    },
+    {
+      "id": "MF-G03",
+      "sector": "manufacturing",
+      "line": "G",
+      "title": "Service and installation",
+      "first": "Manufacturing-only statement",
+      "other": "Field service contracts and warranty records",
+      "question": "Which employees install, modify or maintain products at customer sites?",
+      "small": "Use the current record for the operation in question. Which employees install, modify or maintain products at customer sites?",
+      "middle": "Reconcile completed work and subcontractors by service territory.",
+      "large": "Trace legacy warranties, acquired designs and continuing service responsibilities.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "MF-W01",
+      "sector": "manufacturing",
+      "line": "W",
+      "title": "Maintenance and changeover",
+      "first": "Production payroll",
+      "other": "Maintenance duty sheets and injury descriptions",
+      "question": "Which staff clear interruptions or change tooling in addition to normal production?",
+      "small": "Use the current record for the operation in question. Which staff clear interruptions or change tooling in addition to normal production?",
+      "middle": "Compare task injuries and hours by machine, shift and training status.",
+      "large": "Trace repeat severe task patterns and equipment changes across sites.",
+      "sources": [
+        "MACHINE",
+        "OSHA"
+      ]
+    },
+    {
+      "id": "MF-W02",
+      "sector": "manufacturing",
+      "line": "W",
+      "title": "Temporary production labor",
+      "first": "Employee roster",
+      "other": "Agency invoices and shift supervisor assignments",
+      "question": "Who trains, directs and reports injuries for temporary workers?",
+      "small": "Use the current record for the operation in question. Who trains, directs and reports injuries for temporary workers?",
+      "middle": "Compare agency assignments and tenure with incidents by department.",
+      "large": "Reconcile temporary programs, payroll and claim administration across plants.",
+      "sources": [
+        "LOG"
+      ]
+    },
+    {
+      "id": "MF-W03",
+      "sector": "manufacturing",
+      "line": "W",
+      "title": "Handling and repetitive work",
+      "first": "Job descriptions",
+      "other": "Material flows and de-identified restrictions log",
+      "question": "Which tasks repeat or involve handling heavy parts?",
+      "small": "Use the current record for the operation in question. Which tasks repeat or involve handling heavy parts?",
+      "middle": "Compare severity and modified duty outcomes by job and hours.",
+      "large": "Trace production-rate changes and ergonomic redesign across similar lines.",
+      "sources": [
+        "OSHA"
+      ]
+    },
+    {
+      "id": "MF-W04",
+      "sector": "manufacturing",
+      "line": "W",
+      "title": "Shift concentration",
+      "first": "Staffing totals",
+      "other": "Timeclock and contractor attendance",
+      "question": "Who is present during changeovers and overtime peaks?",
+      "small": "Use the current record for the operation in question. Who is present during changeovers and overtime peaks?",
+      "middle": "Review simultaneous employee concentrations by building and shift.",
+      "large": "Map one severe site event across staffing companies and employers liability limits.",
+      "sources": [
+        "OSHA"
+      ]
+    },
+    {
+      "id": "MF-A01",
+      "sector": "manufacturing",
+      "line": "A",
+      "title": "Outbound delivery",
+      "first": "Freight outsourcing statement",
+      "other": "Bills of lading and dispatch tickets",
+      "question": "Which loads go by own truck despite contracted freight?",
+      "small": "Use the current record for the operation in question. Which loads go by own truck despite contracted freight?",
+      "middle": "Separate outbound, return and interplant mileage.",
+      "large": "Trace actual carriers and affiliate operations across distribution centers.",
+      "sources": [
+        "SAFER",
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "MF-A02",
+      "sector": "manufacturing",
+      "line": "A",
+      "title": "Field service vehicles",
+      "first": "Scheduled vans",
+      "other": "Technician assignments and home garaging log",
+      "question": "Who takes service vehicles home or uses a rental?",
+      "small": "Use the current record for the operation in question. Who takes service vehicles home or uses a rental?",
+      "middle": "Compare territories and emergency callouts with declared use.",
+      "large": "Map pooled technicians, acquired fleets and out-of-state garaging.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "MF-A03",
+      "sector": "manufacturing",
+      "line": "A",
+      "title": "Loading responsibility",
+      "first": "Shipping terms",
+      "other": "Dock incidents and signed delivery tickets",
+      "question": "Who controls loading, unloading and equipment movement at delivery?",
+      "small": "Use the current record for the operation in question. Who controls loading, unloading and equipment movement at delivery?",
+      "middle": "Compare claims classified as premises, auto or employee injury.",
+      "large": "Trace disputed loading duties and insurance wording across shared docks.",
+      "sources": [
+        "DOCK"
+      ]
+    },
+    {
+      "id": "MF-A04",
+      "sector": "manufacturing",
+      "line": "A",
+      "title": "Special cargo and drivers",
+      "first": "Transport declaration",
+      "other": "Shipping manifests and qualified-driver register",
+      "question": "Which loads or vehicle types require a different driver assignment?",
+      "small": "Use the current record for the operation in question. Which loads or vehicle types require a different driver assignment?",
+      "middle": "Match vehicle, route and driver qualifications to peak dispatches.",
+      "large": "Reconcile outsourced specialized routes and emergency substitutions by carrier.",
+      "sources": [
+        "SAFER"
+      ]
+    },
+    {
+      "id": "MF-X01",
+      "sector": "manufacturing",
+      "line": "X",
+      "title": "Component accumulation",
+      "first": "Products aggregate",
+      "other": "Lot register, primary wording and excess forms",
+      "question": "Which products could share a single alleged failure?",
+      "small": "Use the current record for the operation in question. Which products could share a single alleged failure?",
+      "middle": "Trace a loss across multiple users and contractual indemnities.",
+      "large": "Map related occurrences, aggregate erosion and exclusions across layers and years.",
+      "sources": [
+        "CPSC"
+      ]
+    },
+    {
+      "id": "MF-X02",
+      "sector": "manufacturing",
+      "line": "X",
+      "title": "Service and pollution boundaries",
+      "first": "Underlying schedule",
+      "other": "Field services, pollution and excess exclusions",
+      "question": "Which operations face different exclusions in successive forms?",
+      "small": "Use the current record for the operation in question. Which operations face different exclusions in successive forms?",
+      "middle": "Compare incidental design, installation and environmental wording by facility.",
+      "large": "Trace one severe event across entities and separate specialty policies.",
+      "sources": [
+        "EPA"
+      ]
+    },
+    {
+      "id": "RE-P01",
+      "sector": "commercial-real-estate",
+      "line": "P",
+      "title": "Tenant use drift",
+      "first": "Declared occupancy",
+      "other": "Rent roll, permitted use and tenant fit-out records",
+      "question": "What does each tenant actually do in the leased area?",
+      "small": "Use the current record for the operation in question. What does each tenant actually do in the leased area?",
+      "middle": "Identify new food, storage and processing tenants by floor and building.",
+      "large": "Trace recurring unreported changes and mixed-use concentrations across managers.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "RE-P02",
+      "sector": "commercial-real-estate",
+      "line": "P",
+      "title": "Vacancy and redevelopment",
+      "first": "Reported occupancy",
+      "other": "Rent collection, move-outs, permits and work logs",
+      "question": "Which signed leases have yet to start physical occupancy?",
+      "small": "Use the current record for the operation in question. Which signed leases have yet to start physical occupancy?",
+      "middle": "Separate dark tenants, fit-outs and vacant floors by duration.",
+      "large": "Trace simultaneous redevelopment and policy-condition exceptions by portfolio.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "RE-P03",
+      "sector": "commercial-real-estate",
+      "line": "P",
+      "title": "Plant and vertical services",
+      "first": "Building survey",
+      "other": "Service contracts and outage reports",
+      "question": "Which tenants rely on the same chiller, switchgear or elevator bank?",
+      "small": "Use the current record for the operation in question. Which tenants rely on the same chiller, switchgear or elevator bank?",
+      "middle": "Map affected floors and substantiated replacement lead times.",
+      "large": "Trace common plants, district utilities and shared failures across complexes.",
+      "sources": [
+        "FEMA"
+      ]
+    },
+    {
+      "id": "RE-P04",
+      "sector": "commercial-real-estate",
+      "line": "P",
+      "title": "Improvements and interests",
+      "first": "Appraisal and schedule",
+      "other": "Lease exhibits and recent tenant allowances",
+      "question": "Who must replace tenant build-outs and equipment after damage?",
+      "small": "Use the current record for the operation in question. Who must replace tenant build-outs and equipment after damage?",
+      "middle": "Reconcile ownership by lease form and floor.",
+      "large": "Identify duplicated values, blanket interests and lender schedules across legal entities.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "RE-P05",
+      "sector": "commercial-real-estate",
+      "line": "P",
+      "title": "Rental income dependencies",
+      "first": "Rental value worksheet",
+      "other": "Anchor leases, rent abatement and tenant roster",
+      "question": "What rent stops after damage to an anchor or shared access?",
+      "small": "Use the current record for the operation in question. What rent stops after damage to an anchor or shared access?",
+      "middle": "Review restoration periods, co-tenancy provisions and tenant relocation options.",
+      "large": "Map common anchor dependencies and sublimits across portfolios.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "RE-G01",
+      "sector": "commercial-real-estate",
+      "line": "G",
+      "title": "Landlord and tenant duties",
+      "first": "Lease allocation",
+      "other": "Common-area contracts and service logs",
+      "question": "Who actually maintained the area where a visitor was injured?",
+      "small": "Use the current record for the operation in question. Who actually maintained the area where a visitor was injured?",
+      "middle": "Compare lease variations, vendors and recurring incidents by occupancy.",
+      "large": "Map delegated duties and additional insured exceptions across management contracts.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "RE-G02",
+      "sector": "commercial-real-estate",
+      "line": "G",
+      "title": "Vacant space and contractors",
+      "first": "Management narrative",
+      "other": "Tenant work permits and visitor incident reports",
+      "question": "Who controls access during tenant construction or a vacancy?",
+      "small": "Use the current record for the operation in question. Who controls access during tenant construction or a vacancy?",
+      "middle": "Match incidents to contractor scope and occupancy transition dates.",
+      "large": "Trace simultaneous fit-outs and common contractors across multiple buildings.",
+      "sources": [
+        "BLD"
+      ]
+    },
+    {
+      "id": "RE-G03",
+      "sector": "commercial-real-estate",
+      "line": "G",
+      "title": "Parking and public spaces",
+      "first": "Premises schedule",
+      "other": "Parking agreements, walkway records and incident log",
+      "question": "Which public events or garages fall outside normal management?",
+      "small": "Use the current record for the operation in question. Which public events or garages fall outside normal management?",
+      "middle": "Compare pedestrian incidents with tenant mix and service hours.",
+      "large": "Trace common operators and premises omissions across ownership entities.",
+      "sources": [
+        "IMG"
+      ]
+    },
+    {
+      "id": "RE-W01",
+      "sector": "commercial-real-estate",
+      "line": "W",
+      "title": "Management versus ownership",
+      "first": "Employee declaration",
+      "other": "Property management and payroll agreements",
+      "question": "Which entity supplies building engineers, porters and managers?",
+      "small": "Use the current record for the operation in question. Which entity supplies building engineers, porters and managers?",
+      "middle": "Reconcile property-level assignments to payroll employer and state.",
+      "large": "Trace centralized employment and changes after management transitions.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "RE-W02",
+      "sector": "commercial-real-estate",
+      "line": "W",
+      "title": "Facilities trades",
+      "first": "Maintenance job titles",
+      "other": "Task orders and contractor scopes",
+      "question": "Which repairs are self-performed at height or in plant rooms?",
+      "small": "Use the current record for the operation in question. Which repairs are self-performed at height or in plant rooms?",
+      "middle": "Compare duties, training records and injuries by building type.",
+      "large": "Map specialist teams across buildings and recurring classification differences.",
+      "sources": [
+        "OSHA"
+      ]
+    },
+    {
+      "id": "RE-W03",
+      "sector": "commercial-real-estate",
+      "line": "W",
+      "title": "Security and cleaning",
+      "first": "Vendor list",
+      "other": "Shift assignment, relief and payroll records",
+      "question": "Who covers absences in contracted roles?",
+      "small": "Use the current record for the operation in question. Who covers absences in contracted roles?",
+      "middle": "Reconcile night work and incident reporting by employer.",
+      "large": "Trace agency and direct-hire changes across management portfolios.",
+      "sources": [
+        "LOG"
+      ]
+    },
+    {
+      "id": "RE-W04",
+      "sector": "commercial-real-estate",
+      "line": "W",
+      "title": "Tenant coordination work",
+      "first": "Leasing staff description",
+      "other": "Site visits and project coordination logs",
+      "question": "Who enters active fit-outs or supervises contractors?",
+      "small": "Use the current record for the operation in question. Who enters active fit-outs or supervises contractors?",
+      "middle": "Compare field hours and duties against office classifications.",
+      "large": "Trace regional teams, states of work and repeated injury patterns.",
+      "sources": [
+        "BUILD"
+      ]
+    },
+    {
+      "id": "RE-A01",
+      "sector": "commercial-real-estate",
+      "line": "A",
+      "title": "Property inspection travel",
+      "first": "No-fleet application",
+      "other": "Expense records and inspection schedules",
+      "question": "How do staff travel between managed properties?",
+      "small": "Use the current record for the operation in question. How do staff travel between managed properties?",
+      "middle": "Match reimbursement and authorized use by market.",
+      "large": "Trace non-owned exposure across managers and shared-service firms.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "RE-A02",
+      "sector": "commercial-real-estate",
+      "line": "A",
+      "title": "Parking custody",
+      "first": "Garage use declaration",
+      "other": "Valet contract and custody records",
+      "question": "Who moves tenant vehicles and takes responsibility for damage?",
+      "small": "Use the current record for the operation in question. Who moves tenant vehicles and takes responsibility for damage?",
+      "middle": "Separate self-park, valet and offsite transfers by garage.",
+      "large": "Review garage-related policies and underlying exclusions by operator.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "RE-A03",
+      "sector": "commercial-real-estate",
+      "line": "A",
+      "title": "Maintenance fleet",
+      "first": "Scheduled units",
+      "other": "Key access register and service logs",
+      "question": "Which affiliates share service trucks or rented lifts?",
+      "small": "Use the current record for the operation in question. Which affiliates share service trucks or rented lifts?",
+      "middle": "Reconcile driver eligibility and public road use across sites.",
+      "large": "Trace joint fleet arrangements, garaging and coverage by owning entity.",
+      "sources": [
+        "RECALL"
+      ]
+    },
+    {
+      "id": "RE-A04",
+      "sector": "commercial-real-estate",
+      "line": "A",
+      "title": "Tenant shuttles",
+      "first": "Tenant amenity brochure",
+      "other": "Vendor routes and backup trip sheets",
+      "question": "Who moves employees and visitors between transit and buildings?",
+      "small": "Use the current record for the operation in question. Who moves employees and visitors between transit and buildings?",
+      "middle": "Review substitute vehicles and passenger loads by route.",
+      "large": "Map transit contracts and underlying coverage across campus operators.",
+      "sources": [
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "RE-X01",
+      "sector": "commercial-real-estate",
+      "line": "X",
+      "title": "Ownership and shared limits",
+      "first": "Excess named entities",
+      "other": "Acquisition ledger and primary schedules",
+      "question": "Which special-purpose owners and managers are listed at each layer?",
+      "small": "Use the current record for the operation in question. Which special-purpose owners and managers are listed at each layer?",
+      "middle": "Reconcile closing dates and additional interests by property.",
+      "large": "Trace shared aggregate erosion and gaps after asset sales or refinancing.",
+      "sources": [
+        "REG"
+      ]
+    },
+    {
+      "id": "RE-X02",
+      "sector": "commercial-real-estate",
+      "line": "X",
+      "title": "Major premises incident",
+      "first": "Severe incident report",
+      "other": "Lease indemnities and tower endorsements",
+      "question": "Which parties could face claims from the same incident?",
+      "small": "Use the current record for the operation in question. Which parties could face claims from the same incident?",
+      "middle": "Trace one multi-tenant event through concurrent contractual obligations.",
+      "large": "Compare defense, exhaustion and occupancy restrictions across all implicated towers.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "TR-P01",
+      "sector": "transportation",
+      "line": "P",
+      "title": "Terminal and repair shop",
+      "first": "Facility schedule",
+      "other": "Site survey, tenant use and shop work orders",
+      "question": "Which terminals contain repair, fueling or charging operations?",
+      "small": "Use the current record for the operation in question. Which terminals contain repair, fueling or charging operations?",
+      "middle": "Compare parts storage and repair activities with documented site protection.",
+      "large": "Trace shared maintenance locations and fleet service dependencies across carriers.",
+      "sources": [
+        "BLD",
+        "EPA"
+      ]
+    },
+    {
+      "id": "TR-P02",
+      "sector": "transportation",
+      "line": "P",
+      "title": "Yard and parked unit concentration",
+      "first": "Property and auto schedules",
+      "other": "Peak overnight yard inventory and location map",
+      "question": "Which buildings, vehicles and trailers accumulate at the same address?",
+      "small": "Use the current record for the operation in question. Which buildings, vehicles and trailers accumulate at the same address?",
+      "middle": "Separate building, auto physical damage and cargo values by overnight peak.",
+      "large": "Map simultaneous storm exposures without counting parked units twice.",
+      "sources": [
+        "FEMA",
+        "IMG"
+      ]
+    },
+    {
+      "id": "TR-P03",
+      "sector": "transportation",
+      "line": "P",
+      "title": "Cross-dock stock",
+      "first": "Contents values",
+      "other": "Warehouse receipts and custody agreements",
+      "question": "When does freight wait in storage rather than remain in transit?",
+      "small": "Use the current record for the operation in question. When does freight wait in storage rather than remain in transit?",
+      "middle": "Compare dwell times and seasonal maximums to cargo and warehouse terms.",
+      "large": "Trace accumulations and custody transitions across hubs and third-party depots.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "TR-P04",
+      "sector": "transportation",
+      "line": "P",
+      "title": "Cold chain",
+      "first": "Refrigerated storage schedule",
+      "other": "Temperature excursion and outage records",
+      "question": "What relies on central power or a single refrigeration unit?",
+      "small": "Use the current record for the operation in question. What relies on central power or a single refrigeration unit?",
+      "middle": "Review repair times, monitoring and documented backup tests by terminal.",
+      "large": "Map refrigeration dependencies and contingent losses across customers.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "TR-P05",
+      "sector": "transportation",
+      "line": "P",
+      "title": "Dispatch dependency",
+      "first": "Income statement",
+      "other": "Contingency tests and alternate terminal plans",
+      "question": "What work stops if dispatch or one terminal is unavailable?",
+      "small": "Use the current record for the operation in question. What work stops if dispatch or one terminal is unavailable?",
+      "middle": "Identify viable alternate routes, staff and capacity by lane.",
+      "large": "Trace network rerouting and customer penalties separately from lost income.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "TR-G01",
+      "sector": "transportation",
+      "line": "G",
+      "title": "Carrier versus broker",
+      "first": "Operations description",
+      "other": "Transport contracts and actual bills of lading",
+      "question": "Who selected the carrier and who performed the trip?",
+      "small": "Use the current record for the operation in question. Who selected the carrier and who performed the trip?",
+      "middle": "Separate brokered, directly hauled and subcontracted loads by revenue stream.",
+      "large": "Trace contractual responsibility across related brokers, carriers and intermediaries.",
+      "sources": [
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "TR-G02",
+      "sector": "transportation",
+      "line": "G",
+      "title": "Loading and custody",
+      "first": "Service contract",
+      "other": "Dock incident record and signed delivery receipt",
+      "question": "Who controlled the dock and cargo when damage occurred?",
+      "small": "Use the current record for the operation in question. Who controlled the dock and cargo when damage occurred?",
+      "middle": "Separate third-party injury, cargo, premises and auto allegations by operation.",
+      "large": "Map repeated handling duties and exclusions across warehouse and carrier contracts.",
+      "sources": [
+        "DOCK"
+      ]
+    },
+    {
+      "id": "TR-G03",
+      "sector": "transportation",
+      "line": "G",
+      "title": "Passenger facilities",
+      "first": "Premises list",
+      "other": "Terminal service contracts and rider complaints",
+      "question": "Who manages boarding areas and transfers outside the vehicle?",
+      "small": "Use the current record for the operation in question. Who manages boarding areas and transfers outside the vehicle?",
+      "middle": "Review public access and outsourced station operations by route.",
+      "large": "Trace concession and station authority agreements across networks.",
+      "sources": [
+        "REVIEW"
+      ]
+    },
+    {
+      "id": "TR-W01",
+      "sector": "transportation",
+      "line": "W",
+      "title": "Owner-operators and leases",
+      "first": "Driver payroll",
+      "other": "Operating leases, settlements and duty roster",
+      "question": "Which drivers are employed, contracted or provided by another entity?",
+      "small": "Use the current record for the operation in question. Which drivers are employed, contracted or provided by another entity?",
+      "middle": "Reconcile driver status evidence and state assignments with payroll audits.",
+      "large": "Trace affiliated leasing, contested classifications and program changes by jurisdiction.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "TR-W02",
+      "sector": "transportation",
+      "line": "W",
+      "title": "Dock and warehouse crews",
+      "first": "Class payroll",
+      "other": "Shift timecards and handling injury log",
+      "question": "Which drivers also unload, tarp or handle freight?",
+      "small": "Use the current record for the operation in question. Which drivers also unload, tarp or handle freight?",
+      "middle": "Compare injuries by duty and hours across dock operations.",
+      "large": "Trace outsourced handling and modified duty performance across hubs.",
+      "sources": [
+        "DOCK"
+      ]
+    },
+    {
+      "id": "TR-W03",
+      "sector": "transportation",
+      "line": "W",
+      "title": "Driver injury severity",
+      "first": "Workers compensation loss runs",
+      "other": "Crash ledger and de-identified lost-time data",
+      "question": "Which collisions also generated an employee injury?",
+      "small": "Use the current record for the operation in question. Which collisions also generated an employee injury?",
+      "middle": "Link crash and injury records without deleting distinct claimant costs.",
+      "large": "Trace severe event reporting across employers, administrators and retention layers.",
+      "sources": [
+        "OSHA"
+      ]
+    },
+    {
+      "id": "TR-W04",
+      "sector": "transportation",
+      "line": "W",
+      "title": "Fatigue and relief",
+      "first": "Scheduling guidelines",
+      "other": "Dispatch exceptions and duty summaries",
+      "question": "How do overnight runs, waiting and second duties affect actual shifts?",
+      "small": "Use the current record for the operation in question. How do overnight runs, waiting and second duties affect actual shifts?",
+      "middle": "Compare overtime, relief availability and incidents by terminal and lane.",
+      "large": "Trace systemwide scheduling changes and injury outcomes across acquired units.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "TR-A01",
+      "sector": "transportation",
+      "line": "A",
+      "title": "Operating identity",
+      "first": "Named insured and declared authority",
+      "other": "Dispatch agreements and current operating record",
+      "question": "Which legal carrier and operating identifier are attached to the work?",
+      "small": "Use the current record for the operation in question. Which legal carrier and operating identifier are attached to the work?",
+      "middle": "Distinguish affiliates, brokers and recently changed authorities by operation.",
+      "large": "Map registrations, predecessor fleet changes and policy periods across entities.",
+      "sources": [
+        "SAFER",
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "TR-A02",
+      "sector": "transportation",
+      "line": "A",
+      "title": "Fleet and exposure base",
+      "first": "Power unit and trailer schedule",
+      "other": "Lease register, mileage filings and actual trip records",
+      "question": "Which units and miles are owned, leased, brokered or seasonal?",
+      "small": "Use the current record for the operation in question. Which units and miles are owned, leased, brokered or seasonal?",
+      "middle": "Reconcile units, routes, loaded and empty miles by terminal.",
+      "large": "Bridge acquisitions and disposals to comparable fleet and crash exposure years.",
+      "sources": [
+        "SAFER"
+      ]
+    },
+    {
+      "id": "TR-A03",
+      "sector": "transportation",
+      "line": "A",
+      "title": "Drivers and route control",
+      "first": "Driver qualification summary",
+      "other": "Trip assignments, hours and corrective-action records",
+      "question": "Who covers overnight, relief and unfamiliar route assignments?",
+      "small": "Use the current record for the operation in question. Who covers overnight, relief and unfamiliar route assignments?",
+      "middle": "Compare qualification exceptions and follow-through by lane and equipment.",
+      "large": "Trace supervision standards and recurring exceptions across operating authorities.",
+      "sources": [
+        "DRIVE"
+      ]
+    },
+    {
+      "id": "TR-A04",
+      "sector": "transportation",
+      "line": "A",
+      "title": "Crash and maintenance trends",
+      "first": "Carrier loss runs",
+      "other": "Crash register, roadside history and repair records",
+      "question": "Which events match by date, unit and operator and what remains open?",
+      "small": "Use the current record for the operation in question. Which events match by date, unit and operator and what remains open?",
+      "middle": "Separate involvement from fault and compare severity using aligned miles.",
+      "large": "Trace prior carriers and multiple claimants, separating mechanical findings from causation.",
+      "sources": [
+        "SAFER",
+        "RECALL"
+      ]
+    },
+    {
+      "id": "TR-X01",
+      "sector": "transportation",
+      "line": "X",
+      "title": "Multi-claimant collision",
+      "first": "Primary auto schedule",
+      "other": "Claimant ledger and excess exhaustion provisions",
+      "question": "How many claimants arose from the same collision and which operator was involved?",
+      "small": "Use the current record for the operation in question. How many claimants arose from the same collision and which operator was involved?",
+      "middle": "Trace defense treatment, liability limits and retained amounts by carrier.",
+      "large": "Test layer continuity for severe events and simultaneous demands across related fleets.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "TR-X02",
+      "sector": "transportation",
+      "line": "X",
+      "title": "Broker and carrier gaps",
+      "first": "Excess declarations",
+      "other": "Broker liability, motor carrier and contingent forms",
+      "question": "Which activities, leased drivers and loads appear in the actual wording?",
+      "small": "Use the current record for the operation in question. Which activities, leased drivers and loads appear in the actual wording?",
+      "middle": "Compare brokered, subcontracted and directly hauled operations by endorsement.",
+      "large": "Trace changes in insured status, contingent wording and exclusions across every layer.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "LC-P01",
+      "sector": "complex",
+      "line": "P",
+      "title": "Event accumulation and capacity",
+      "first": "Modeled event report by location",
+      "other": "Model input exception file and scheduled limit wording",
+      "question": "What values were omitted, poorly geocoded or modeled under defaults?",
+      "small": "Use the current record for the operation in question. What values were omitted, poorly geocoded or modeled under defaults?",
+      "middle": "Isolate unresolved locations and top accumulations.",
+      "large": "Reconcile modeled and unmodeled values, geography, event assumptions and limits to current schedules.",
+      "sources": [
+        "FEMA",
+        "QUAKE"
+      ]
+    },
+    {
+      "id": "LC-P02",
+      "sector": "complex",
+      "line": "P",
+      "title": "Shared limits and event windows",
+      "first": "Layer diagram and catastrophe sublimits",
+      "other": "Signed occurrence wording and location-level deductibles",
+      "question": "Which locations and hours can draw on the same limit?",
+      "small": "Use the current record for the operation in question. Which locations and hours can draw on the same limit?",
+      "middle": "Check exposed clusters against shared sublimits.",
+      "large": "Trace a correlated event across underlying and excess property layers with explicit ordering of deductibles.",
+      "sources": [
+        "STORM"
+      ]
+    },
+    {
+      "id": "LC-P03",
+      "sector": "complex",
+      "line": "P",
+      "title": "Restoration across acquisitions",
+      "first": "Corporate continuity model",
+      "other": "Site trials and supplier recovery records",
+      "question": "Can multiple damaged facilities actually use the same recovery resource?",
+      "small": "Use the current record for the operation in question. Can multiple damaged facilities actually use the same recovery resource?",
+      "middle": "Identify dependencies that compete for a single backup.",
+      "large": "Reconcile intercompany dependencies, site recovery assumptions and constrained alternatives across cohorts.",
+      "sources": [
+        "BI"
+      ]
+    },
+    {
+      "id": "LC-G01",
+      "sector": "complex",
+      "line": "G",
+      "title": "Predecessor casualty experience",
+      "first": "Consolidated loss history",
+      "other": "Deal register, prior policies and seller runs",
+      "question": "Which operations existed before the current owner began reporting?",
+      "small": "Use the current record for the operation in question. Which operations existed before the current owner began reporting?",
+      "middle": "Identify gaps and retained liabilities by purchase date.",
+      "large": "Build an entity-by-year perimeter for each acquisition and flag missing seller exposure and loss history.",
+      "sources": [
+        "SEC"
+      ]
+    },
+    {
+      "id": "LC-G02",
+      "sector": "complex",
+      "line": "G",
+      "title": "Complex litigation inventory",
+      "first": "Open large-loss narratives",
+      "other": "Dated defense and administrator summaries",
+      "question": "Which claims share venue, counsel, product or allegation?",
+      "small": "Use the current record for the operation in question. Which claims share venue, counsel, product or allegation?",
+      "middle": "Separate litigation status from claim severity and payment history.",
+      "large": "Reconcile common causes, development dates, defense treatment and policy periods across administrators.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "LC-W01",
+      "sector": "complex",
+      "line": "W",
+      "title": "Retained claims administration",
+      "first": "Administrator reconciliation",
+      "other": "Paid, case reserve and recovery extracts by claim",
+      "question": "Which open claims changed administrator or reporting basis?",
+      "small": "Use the current record for the operation in question. Which open claims changed administrator or reporting basis?",
+      "middle": "Reconcile selected transferred claims to source payments.",
+      "large": "Bridge historical valuations and open inventories by state, entity and administrator without double counting transfers.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "LC-W02",
+      "sector": "complex",
+      "line": "W",
+      "title": "Large deductible responsibility",
+      "first": "Reimbursement schedule",
+      "other": "Signed collateral agreement and named debtor list",
+      "question": "Which entity owes amounts inside the deductible after an acquisition?",
+      "small": "Use the current record for the operation in question. Which entity owes amounts inside the deductible after an acquisition?",
+      "middle": "Compare the operating company and named reimbursement party.",
+      "large": "Trace payer changes, surviving obligations, collateral release conditions and unsupported sponsor assumptions.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "LC-W03",
+      "sector": "complex",
+      "line": "W",
+      "title": "Excess workers compensation boundary",
+      "first": "Self-insured program statement",
+      "other": "Applicable authorizations, excess workers compensation and employers liability forms",
+      "question": "Which workers and states sit in each arrangement?",
+      "small": "Use the current record for the operation in question. Which workers and states sit in each arrangement?",
+      "middle": "Separate statutory, employers liability and excess workers compensation documents.",
+      "large": "Reconcile specific and aggregate attachments by jurisdiction and flag reliance on an unrelated umbrella schedule.",
+      "sources": [
+        "DOL"
+      ]
+    },
+    {
+      "id": "LC-A01",
+      "sector": "complex",
+      "line": "A",
+      "title": "Fleet acquisition continuity",
+      "first": "Current fleet schedule",
+      "other": "Deal closing register and prior fleet, mileage and loss extracts",
+      "question": "When did units and driving exposure enter the reporting group?",
+      "small": "Use the current record for the operation in question. When did units and driving exposure enter the reporting group?",
+      "middle": "Link additions and removals to comparable mileage periods.",
+      "large": "Bridge predecessor carriers, acquired routes and newly centralized dispatch by operating entity.",
+      "sources": [
+        "SAFER",
+        "MOTUS"
+      ]
+    },
+    {
+      "id": "LC-A02",
+      "sector": "complex",
+      "line": "A",
+      "title": "Severe crash reconstruction",
+      "first": "Claim-level liability extract",
+      "other": "Collision ledger, subrogation entries and claimant files",
+      "question": "Which records describe one collision, which payments belong to each claimant and which are recoveries?",
+      "small": "Use the current record for the operation in question. Which records describe one collision, which payments belong to each claimant and which are recoveries?",
+      "middle": "Reconcile event and claimant IDs, gross and retained values.",
+      "large": "Rebuild event-level costs across administrators and layers, preserving claimants and distinguishing missing from zero.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "LC-X01",
+      "sector": "complex",
+      "line": "X",
+      "title": "Layer-by-layer attachment",
+      "first": "Signed participation schedule",
+      "other": "Underlying requirements, exhaustion clauses and attachment terms",
+      "question": "Does each layer attach as illustrated and to the same named insureds?",
+      "small": "Use the current record for the operation in question. Does each layer attach as illustrated and to the same named insureds?",
+      "middle": "Compare policy-by-policy attachments with the program chart.",
+      "large": "Reconcile participation shares, uncovered intervals, defense costs and actual erosion at each attachment.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "LC-X02",
+      "sector": "complex",
+      "line": "X",
+      "title": "Retained risk funding",
+      "first": "Retention schedule by entity",
+      "other": "Administrator agreement, reimbursement agreements and collateral evidence",
+      "question": "Who funds defense, retained loss and collateral before excess attaches?",
+      "small": "Use the current record for the operation in question. Who funds defense, retained loss and collateral before excess attaches?",
+      "middle": "Identify the named obligor and timing of cash calls.",
+      "large": "Trace multiple simultaneous events and separate enforceable support from sponsor statements.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "LC-X03",
+      "sector": "complex",
+      "line": "X",
+      "title": "Aggregate sharing and reinstatement",
+      "first": "Annual aggregate ledger",
+      "other": "Prior notices, impairment reports and reinstatement wording",
+      "question": "What other programs can reduce the limits available to this account?",
+      "small": "Use the current record for the operation in question. What other programs can reduce the limits available to this account?",
+      "middle": "Map shared aggregates by occurrence, location and project.",
+      "large": "Trace vertical and horizontal allocation issues, prior erosion and exhaustion disputes across years.",
+      "sources": [
+        "NONE"
+      ]
+    },
+    {
+      "id": "LC-X04",
+      "sector": "complex",
+      "line": "X",
+      "title": "Handover and legacy obligations",
+      "first": "Purchase agreement insurance provisions",
+      "other": "Runoff, retroactive dates, prior notice and scheduled entity endorsements",
+      "question": "Which operations retain historical cover or reporting duties at closing?",
+      "small": "Use the current record for the operation in question. Which operations retain historical cover or reporting duties at closing?",
+      "middle": "Reconcile claims-made and occurrence forms to dated transitions.",
+      "large": "Trace known incidents, continuity dates and assumed liabilities through surviving and discontinued towers.",
+      "sources": [
+        "NONE"
+      ]
+    }
+  ],
+  "sources": {
+    "NONE": {
+      "title": "File evidence only",
+      "role": "Private",
+      "limit": "Compare the documents named in the review. A public search cannot establish this answer. Record the owner of missing evidence.",
+      "url": "-"
+    },
+    "REG": {
+      "title": "Secretary of State business registry",
+      "role": "State example",
+      "limit": "Use the matching state’s registry to check filed entity names and status. California illustrates the limits. Confirm operational control and coverage from executed agreements.",
+      "url": "https://www.sos.ca.gov/business-programs/business-entities/cbs-field-status-definitions"
+    },
+    "SEC": {
+      "title": "SEC EDGAR",
+      "role": "Public records",
+      "limit": "Use dated filings to cross-check reported segments and acquisitions of filers. Confirm the insured perimeter separately. Many private groups have no relevant filing.",
+      "url": "https://www.sec.gov/search-filings"
+    },
+    "BLD": {
+      "title": "Local building department",
+      "role": "Local example",
+      "limit": "NYC illustrates permit, job and occupancy records. Select the correct jurisdiction. Verify completion, construction and current use from closeout or inspection evidence.",
+      "url": "https://www.nyc.gov/site/buildings/dob/find-building-data.page"
+    },
+    "IMG": {
+      "title": "Dated aerial or street imagery",
+      "role": "Human review",
+      "limit": "Compare visible footprint, access or yard configuration and record imagery date and location. A mosaic can span dates. Verify interiors, occupancy, title and repairs separately. No image analysis assumed in Workbench.",
+      "url": "https://support.google.com/earth/answer/6327779?hl=en"
+    },
+    "BI": {
+      "title": "NAIC business interruption overview",
+      "role": "Background",
+      "limit": "Terminology for revenue interruption. Use actual forms, financials and restoration evidence to establish a case. A business loss estimate alone cannot establish a payment.",
+      "url": "https://content.naic.org/insurance-topics/business-interruption-and-business-owner-policy"
+    },
+    "FEMA": {
+      "title": "FEMA Flood Map Service Center",
+      "role": "Public maps",
+      "limit": "Match the building to effective mapping and date. Check elevations, equipment position and access independently. An area classification cannot resolve site loss potential.",
+      "url": "https://msc.fema.gov/portal/home"
+    },
+    "STORM": {
+      "title": "NOAA Storm Events Database",
+      "role": "Public history",
+      "limit": "Use location and period to investigate a reported weather event. The event record alone cannot establish damage at an address or future frequency.",
+      "url": "https://www.ncei.noaa.gov/access/storm-events-database/"
+    },
+    "QUAKE": {
+      "title": "USGS National Seismic Hazard Model",
+      "role": "Regional context",
+      "limit": "Compare hazard context and site coordinates. Obtain engineering data and site-specific modeling for vulnerability and financial impact.",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/national-seismic-hazard-model"
+    },
+    "CERT": {
+      "title": "Certificate of liability insurance example",
+      "role": "Form example",
+      "limit": "Read the disclaimer. Use policy provisions and endorsements to test limits and additional insured status. Check current form, edition and jurisdiction.",
+      "url": "https://www.dfs.ny.gov/system/files/documents/2021/02/acord_25_2016-03.pdf"
+    },
+    "CPSC": {
+      "title": "CPSC recalls and warnings",
+      "role": "Public alerts",
+      "limit": "Match consumer product, dates, model and role in supply chain. Do not infer all products, defect liability or count of insured claims from a recall.",
+      "url": "https://www.cpsc.gov/Recalls"
+    },
+    "DOL": {
+      "title": "US DOL state workers’ compensation contacts",
+      "role": "Directory",
+      "limit": "Identify the applicable state authority. Obtain the governing bureau records, audits and agreements for the period. The directory cannot establish employee status, coverage or a classification.",
+      "url": "https://www.dol.gov/agencies/owcp/wc"
+    },
+    "LOG": {
+      "title": "OSHA recordkeeping for covered employees",
+      "role": "Regulatory context",
+      "limit": "Verify day-to-day supervision and who maintained applicable records. Keep recordkeeping responsibility, compensability and insured employer distinct. Check state variations.",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.31"
+    },
+    "OSHA": {
+      "title": "OSHA establishment search",
+      "role": "Public inspections",
+      "limit": "Match establishment, address, inspection date and case status. This is inspection history. A search with no result cannot establish injury frequency or control quality. Use de-identified employer records separately.",
+      "url": "https://www.osha.gov/ords/imis/establishment.html"
+    },
+    "DRIVE": {
+      "title": "OSHA work-related driving",
+      "role": "Background",
+      "limit": "Use as an interview guide for authorization and oversight. Obtain actual dispatch, duty and corrective-action records. No individual driver lookup.",
+      "url": "https://www.osha.gov/motor-vehicle-safety/drivers"
+    },
+    "RECALL": {
+      "title": "NHTSA recalls",
+      "role": "Public reference",
+      "limit": "Use model-level information as a lead. Authorized fleet staff can verify individual units and supply repair receipts. Never send identifiers from the file in an agent search.",
+      "url": "https://www.nhtsa.gov/recalls"
+    },
+    "SAFER": {
+      "title": "FMCSA SAFER Company Snapshot",
+      "role": "Public carrier record",
+      "limit": "Only where applicable. Match carrier identity, operation, date, units and mileage period. Use reported crash involvement as a lead. Resolve fault, claims and coverage separately.",
+      "url": "https://safer.fmcsa.dot.gov/Companysnapshot.aspx"
+    },
+    "MOTUS": {
+      "title": "FMCSA Motus operating authority guidance",
+      "role": "Public carrier record",
+      "limit": "Where applicable, verify current authority using the FMCSA public search described here. Match entity and activity. Obtain trip contracts and insurance forms separately. Never infer authority requirements from industry alone.",
+      "url": "https://www.fmcsa.dot.gov/faq/how-can-i-check-status-my-operating-authority-mcffmx-number-registration-andor-application-and"
+    },
+    "HOTEL": {
+      "title": "USFA hotel list",
+      "role": "Public listing",
+      "limit": "Check hotel identity and listed status for federal travel. Obtain dated local inspections and actual equipment scope. Listing cannot establish amenity safety or whole-building protection.",
+      "url": "https://apps.usfa.fema.gov/hotel"
+    },
+    "REVIEW": {
+      "title": "Booking pages, Yelp or guest reviews",
+      "role": "Lead only",
+      "limit": "Date and match a reported service or complaint. Seek incident or operations records. A review supplies no verified loss, frequency, allegation of wrongdoing or adverse rating factor. Respect source terms.",
+      "url": "-"
+    },
+    "FOOD": {
+      "title": "Local food inspection history",
+      "role": "Local example",
+      "limit": "NYC illustrates inspection access. Match operator and inspection dates. Verify reopening, corrective action and scope locally. Obtain alcohol licensing separately.",
+      "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01057"
+    },
+    "FDA": {
+      "title": "FDA Food Code",
+      "role": "Background",
+      "limit": "Use topics for food service questions. Verify local adoption and actual practices. Guidance alone cannot establish site compliance or the origin of an illness.",
+      "url": "https://www.fda.gov/food/fda-food-code/food-code-2022"
+    },
+    "KITCHEN": {
+      "title": "OSHA restaurant service tasks",
+      "role": "Background",
+      "limit": "Use task examples for training and staffing questions, with the published audience in mind. Validate actual operations through observation and injury records.",
+      "url": "https://www.osha.gov/etools/young-workers-restaurant-safety/serving/"
+    },
+    "HPD": {
+      "title": "Housing department records",
+      "role": "Local example",
+      "limit": "NYC illustrates housing complaints and violations. Identify the relevant local agency, building, condition, status and correction. Distinguish complaint from verified violation.",
+      "url": "https://www.nyc.gov/site/hpd/about/hpd-online.page"
+    },
+    "HUD": {
+      "title": "HUD NSPIRE standards",
+      "role": "Program context",
+      "limit": "Use inspection topics where relevant. Check applicability to the housing program. Do not treat the standards as findings about an individual site.",
+      "url": "https://www.hud.gov/program_offices/public_indian_housing/reac/nspire/standards"
+    },
+    "BUILD": {
+      "title": "OSHA construction Focus Four",
+      "role": "Background",
+      "limit": "Use the task categories as interview prompts. Confirm actual trades, dated work and corrective evidence. Training materials cannot establish contractor compliance.",
+      "url": "https://www.osha.gov/training/outreach/construction/focus-four"
+    },
+    "EPA": {
+      "title": "EPA ECHO compliance screener",
+      "role": "Public records",
+      "limit": "Match facility and responsible operator. Review reporting periods and the underlying records. A screening result alone cannot establish contamination, causation or coverage.",
+      "url": "https://echo.epa.gov/facilities/compliance-screener"
+    },
+    "MACHINE": {
+      "title": "OSHA machine guarding",
+      "role": "Background",
+      "limit": "Use as context for equipment and task questions. Obtain current engineering observations and training documentation for each operation.",
+      "url": "https://www.osha.gov/etools/machine-guarding/introduction/general-requirements"
+    },
+    "DOCK": {
+      "title": "OSHA trucking and loading",
+      "role": "Background",
+      "limit": "Identify loading tasks to investigate. Establish actual responsibility and events from contracts and incident evidence.",
+      "url": "https://www.osha.gov/trucking-industry/loading-unloading"
+    },
+    "LIQUOR": {
+      "title": "Alcohol license lookup",
+      "role": "State example",
+      "limit": "California illustrates lookup by license or business. Check the relevant state and locality, permit holder, conditions and date. Confirm who actually serves from event and operating records.",
+      "url": "https://www.abc.ca.gov/licensing/license-lookup/"
+    }
+  },
+  "hotel_map": {
+    "H001": {
+      "mode": "compare",
+      "related": [
+        "BASE-B02"
+      ],
+      "note": "Keep operating revenue separate from fees and gross managed sales.",
+      "title": "Revenue and insured operations",
+      "workbook_row": 6
+    },
+    "H002": {
+      "mode": "compare",
+      "related": [
+        "BASE-B01",
+        "BASE-W01"
+      ],
+      "note": "Keep employer and owner distinct.",
+      "title": "Legal identity and ownership",
+      "workbook_row": 7
+    },
+    "H003": {
+      "mode": "compare",
+      "related": [
+        "BASE-B01",
+        "BASE-W01"
+      ],
+      "note": "Keep employer and owner distinct.",
+      "title": "Operator and actual employer",
+      "workbook_row": 8
+    },
+    "H004": {
+      "mode": "partial",
+      "related": [
+        "BASE-B01",
+        "BASE-G02"
+      ],
+      "note": "Add franchise standards, lender and interest-specific evidence when relevant.",
+      "title": "Franchise and operating standards",
+      "workbook_row": 9
+    },
+    "H005": {
+      "mode": "partial",
+      "related": [
+        "BASE-B01",
+        "BASE-G02"
+      ],
+      "note": "Add franchise standards, lender and interest-specific evidence when relevant.",
+      "title": "Lenders, tenants and additional interests",
+      "workbook_row": 10
+    },
+    "H006": {
+      "mode": "partial",
+      "related": [
+        "HT-P03",
+        "BASE-P01"
+      ],
+      "note": "Ask separately about extended stays and cooking inside rooms.",
+      "title": "Hotel type and market use",
+      "workbook_row": 11
+    },
+    "H007": {
+      "mode": "partial",
+      "related": [
+        "HT-P03",
+        "BASE-P01"
+      ],
+      "note": "Ask separately about extended stays and cooking inside rooms.",
+      "title": "Extended stay and in-room cooking",
+      "workbook_row": 12
+    },
+    "H008": {
+      "mode": "compare",
+      "related": [
+        "HT-P04"
+      ],
+      "note": "Keep room type and seasonal dates.",
+      "title": "Room counts, closures and seasonal use",
+      "workbook_row": 13
+    },
+    "H009": {
+      "mode": "compare",
+      "related": [
+        "BASE-B03",
+        "BASE-B04"
+      ],
+      "note": "Preserve the date and source of every gap.",
+      "title": "Coverage and account history",
+      "workbook_row": 14
+    },
+    "H011": {
+      "mode": "compare",
+      "related": [
+        "BASE-B03",
+        "BASE-B04"
+      ],
+      "note": "Preserve the date and source of every gap.",
+      "title": "Evidence gaps and data dates",
+      "workbook_row": 16
+    },
+    "H010": {
+      "mode": "compare",
+      "related": [
+        "BASE-P01"
+      ],
+      "note": "Review unique buildings rather than mailing addresses.",
+      "title": "Location and building schedule",
+      "workbook_row": 15
+    },
+    "H012": {
+      "mode": "compare",
+      "related": [
+        "BASE-P02"
+      ],
+      "note": "Retain structural details and below-grade exposures.",
+      "title": "Age, area, stories and basements",
+      "workbook_row": 17
+    },
+    "H013": {
+      "mode": "compare",
+      "related": [
+        "BASE-P02"
+      ],
+      "note": "Retain structural details and below-grade exposures.",
+      "title": "Structural frame, floors and cladding",
+      "workbook_row": 18
+    },
+    "H014": {
+      "mode": "compare",
+      "related": [
+        "HT-P01",
+        "BASE-P03"
+      ],
+      "note": "Separate cosmetic work and full system replacement.",
+      "title": "Roof age, covering and replacement scope",
+      "workbook_row": 19
+    },
+    "H017": {
+      "mode": "compare",
+      "related": [
+        "HT-P01",
+        "BASE-P03"
+      ],
+      "note": "Separate cosmetic work and full system replacement.",
+      "title": "Renovation versus infrastructure work",
+      "workbook_row": 22
+    },
+    "H022": {
+      "mode": "compare",
+      "related": [
+        "HT-P01",
+        "BASE-P03"
+      ],
+      "note": "Separate cosmetic work and full system replacement.",
+      "title": "Plumbing age, materials and scope",
+      "workbook_row": 27
+    },
+    "H015": {
+      "mode": "compare",
+      "related": [
+        "BASE-P03"
+      ],
+      "note": "Confirm component scope and completion.",
+      "title": "Electrical systems",
+      "workbook_row": 20
+    },
+    "H016": {
+      "mode": "compare",
+      "related": [
+        "BASE-P03"
+      ],
+      "note": "Confirm component scope and completion.",
+      "title": "Heating, cooling and critical equipment",
+      "workbook_row": 21
+    },
+    "H018": {
+      "mode": "compare",
+      "related": [
+        "BASE-P04",
+        "HT-P06"
+      ],
+      "note": "Hotel listing alone cannot establish physical condition.",
+      "title": "Fire protection and current condition",
+      "workbook_row": 23
+    },
+    "H020": {
+      "mode": "compare",
+      "related": [
+        "BASE-P04",
+        "HT-P06"
+      ],
+      "note": "Hotel listing alone cannot establish physical condition.",
+      "title": "Life safety, inspections and emergency planning",
+      "workbook_row": 25
+    },
+    "H019": {
+      "mode": "compare",
+      "related": [
+        "HT-P03"
+      ],
+      "note": "Apply restaurant methods for an actual restaurant exposure.",
+      "title": "Cooking, kitchens and laundry",
+      "workbook_row": 24
+    },
+    "H021": {
+      "mode": "partial",
+      "related": [
+        "HT-P05",
+        "BASE-P07"
+      ],
+      "note": "Add neighboring exposure review where it matters.",
+      "title": "Adjacent exposures, utilities and access",
+      "workbook_row": 26
+    },
+    "H023": {
+      "mode": "compare",
+      "related": [
+        "HT-P02"
+      ],
+      "note": "Preserve prevention and repair follow-up.",
+      "title": "Escape of water and freeze history",
+      "workbook_row": 28
+    },
+    "H024": {
+      "mode": "compare",
+      "related": [
+        "HT-P02"
+      ],
+      "note": "Preserve prevention and repair follow-up.",
+      "title": "Prevention and response in practice",
+      "workbook_row": 29
+    },
+    "H025": {
+      "mode": "compare",
+      "related": [
+        "BASE-P05",
+        "BASE-P09"
+      ],
+      "note": "Verify valuation basis. Do not estimate replacement cost in the agent.",
+      "title": "Building replacement cost",
+      "workbook_row": 30
+    },
+    "H026": {
+      "mode": "compare",
+      "related": [
+        "BASE-P05",
+        "BASE-P09"
+      ],
+      "note": "Verify valuation basis. Do not estimate replacement cost in the agent.",
+      "title": "Contents and furniture",
+      "workbook_row": 31
+    },
+    "H027": {
+      "mode": "compare",
+      "related": [
+        "BASE-P05",
+        "BASE-P09"
+      ],
+      "note": "Verify valuation basis. Do not estimate replacement cost in the agent.",
+      "title": "Code, debris and reconstruction costs",
+      "workbook_row": 32
+    },
+    "H028": {
+      "mode": "compare",
+      "related": [
+        "BASE-P05",
+        "BASE-P09"
+      ],
+      "note": "Verify valuation basis. Do not estimate replacement cost in the agent.",
+      "title": "Total insured value and limit basis",
+      "workbook_row": 33
+    },
+    "H029": {
+      "mode": "compare",
+      "related": [
+        "HT-P04"
+      ],
+      "note": "Any lost-sales calculation belongs in tested code.",
+      "title": "Room revenue, occupancy and rate",
+      "workbook_row": 34
+    },
+    "H032": {
+      "mode": "compare",
+      "related": [
+        "HT-P04"
+      ],
+      "note": "Any lost-sales calculation belongs in tested code.",
+      "title": "Partial closure and seasonality",
+      "workbook_row": 37
+    },
+    "H030": {
+      "mode": "compare",
+      "related": [
+        "BASE-P06",
+        "HT-P05"
+      ],
+      "note": "Collect evidence for seasonal income and restoration.",
+      "title": "Other revenue and event dependence",
+      "workbook_row": 35
+    },
+    "H031": {
+      "mode": "compare",
+      "related": [
+        "BASE-P06",
+        "HT-P05"
+      ],
+      "note": "Collect evidence for seasonal income and restoration.",
+      "title": "Business income and extra expense",
+      "workbook_row": 36
+    },
+    "H033": {
+      "mode": "compare",
+      "related": [
+        "BASE-P06",
+        "HT-P05"
+      ],
+      "note": "Collect evidence for seasonal income and restoration.",
+      "title": "Restoration and recovery period",
+      "workbook_row": 38
+    },
+    "H034": {
+      "mode": "compare",
+      "related": [
+        "BASE-P06",
+        "HT-P05"
+      ],
+      "note": "Collect evidence for seasonal income and restoration.",
+      "title": "Utilities, access and dependent properties",
+      "workbook_row": 39
+    },
+    "H035": {
+      "mode": "compare",
+      "related": [
+        "BASE-G01",
+        "BASE-G04"
+      ],
+      "note": "Match incident location, operator and date.",
+      "title": "Slips, falls and guest-room injuries",
+      "workbook_row": 40
+    },
+    "H036": {
+      "mode": "compare",
+      "related": [
+        "HT-G01"
+      ],
+      "note": "Review actual inspection scope.",
+      "title": "Pools, spas and recreation",
+      "workbook_row": 41
+    },
+    "H037": {
+      "mode": "compare",
+      "related": [
+        "HT-G01"
+      ],
+      "note": "Review actual inspection scope.",
+      "title": "Elevators, balconies and structures",
+      "workbook_row": 42
+    },
+    "H038": {
+      "mode": "compare",
+      "related": [
+        "HT-G03"
+      ],
+      "note": "Use verified incident evidence.",
+      "title": "Premises incidents and serious allegations",
+      "workbook_row": 43
+    },
+    "H039": {
+      "mode": "specialist",
+      "related": [
+        "HT-G03"
+      ],
+      "note": "Sensitive allegations require separate specialist review. Avoid inference from reviews or neighborhood.",
+      "title": "Trafficking prevention and litigation",
+      "workbook_row": 44
+    },
+    "H040": {
+      "mode": "compare",
+      "related": [
+        "HT-G02"
+      ],
+      "note": "Include tenant and event organizer.",
+      "title": "Alcohol and nightlife",
+      "workbook_row": 45
+    },
+    "H044": {
+      "mode": "compare",
+      "related": [
+        "HT-G02"
+      ],
+      "note": "Include tenant and event organizer.",
+      "title": "Meetings, events and entertainment",
+      "workbook_row": 49
+    },
+    "H041": {
+      "mode": "partial",
+      "related": [
+        "RS-G01"
+      ],
+      "note": "Use when food preparation is among the insured operations.",
+      "title": "Food safety and foodborne illness",
+      "workbook_row": 46
+    },
+    "H042": {
+      "mode": "specialist",
+      "related": [],
+      "note": "Preserve water quality and pest controls in the hotel supplement.",
+      "title": "Legionella and water quality",
+      "workbook_row": 47
+    },
+    "H043": {
+      "mode": "specialist",
+      "related": [],
+      "note": "Preserve water quality and pest controls in the hotel supplement.",
+      "title": "Pest and bedbug complaints",
+      "workbook_row": 48
+    },
+    "H045": {
+      "mode": "compare",
+      "related": [
+        "BASE-G02"
+      ],
+      "note": "Use actual endorsements and contract terms.",
+      "title": "Contractual risk transfer",
+      "workbook_row": 50
+    },
+    "H046": {
+      "mode": "compare",
+      "related": [
+        "BASE-W01",
+        "HT-W02"
+      ],
+      "note": "Separate duties, employer, placement and supervision.",
+      "title": "Legal employer and payroll entities",
+      "workbook_row": 51
+    },
+    "H047": {
+      "mode": "compare",
+      "related": [
+        "BASE-W01",
+        "HT-W02"
+      ],
+      "note": "Separate duties, employer, placement and supervision.",
+      "title": "States of employment",
+      "workbook_row": 52
+    },
+    "H049": {
+      "mode": "compare",
+      "related": [
+        "BASE-W01",
+        "HT-W02"
+      ],
+      "note": "Separate duties, employer, placement and supervision.",
+      "title": "Temporary and leased labor",
+      "workbook_row": 54
+    },
+    "H048": {
+      "mode": "partial",
+      "related": [
+        "BASE-W01",
+        "BASE-W02"
+      ],
+      "note": "Obtain jurisdiction-specific owner and contractor treatment.",
+      "title": "Owners, officers and family labor",
+      "workbook_row": 53
+    },
+    "H050": {
+      "mode": "partial",
+      "related": [
+        "BASE-W01",
+        "BASE-W02"
+      ],
+      "note": "Obtain jurisdiction-specific owner and contractor treatment.",
+      "title": "Contractors and outsourced departments",
+      "workbook_row": 55
+    },
+    "H051": {
+      "mode": "compare",
+      "related": [
+        "BASE-W02",
+        "HT-W01"
+      ],
+      "note": "Reconcile occupations and workload with the audited period.",
+      "title": "Classifications and separate operations",
+      "workbook_row": 56
+    },
+    "H052": {
+      "mode": "compare",
+      "related": [
+        "BASE-W02",
+        "HT-W01"
+      ],
+      "note": "Reconcile occupations and workload with the audited period.",
+      "title": "Payroll and remuneration",
+      "workbook_row": 57
+    },
+    "H053": {
+      "mode": "compare",
+      "related": [
+        "BASE-W02",
+        "HT-W01"
+      ],
+      "note": "Reconcile occupations and workload with the audited period.",
+      "title": "Exposure changes and staffing sufficiency",
+      "workbook_row": 58
+    },
+    "H054": {
+      "mode": "compare",
+      "related": [
+        "BASE-W03"
+      ],
+      "note": "Use official experience and ownership records if applicable.",
+      "title": "Experience modification",
+      "workbook_row": 59
+    },
+    "H055": {
+      "mode": "compare",
+      "related": [
+        "BASE-W03"
+      ],
+      "note": "Use official experience and ownership records if applicable.",
+      "title": "Ownership and prior experience",
+      "workbook_row": 60
+    },
+    "H056": {
+      "mode": "compare",
+      "related": [
+        "HT-W01"
+      ],
+      "note": "Distinguish checkouts and stayovers.",
+      "title": "Housekeeping workload and ergonomics",
+      "workbook_row": 61
+    },
+    "H057": {
+      "mode": "compare",
+      "related": [
+        "HT-W03"
+      ],
+      "note": "Trace job rotation and contractor duties.",
+      "title": "Laundry and linen handling",
+      "workbook_row": 62
+    },
+    "H059": {
+      "mode": "compare",
+      "related": [
+        "HT-W03"
+      ],
+      "note": "Trace job rotation and contractor duties.",
+      "title": "Facilities, grounds and renovation",
+      "workbook_row": 64
+    },
+    "H060": {
+      "mode": "compare",
+      "related": [
+        "HT-W03"
+      ],
+      "note": "Trace job rotation and contractor duties.",
+      "title": "Wet floors, sharps and chemical contact",
+      "workbook_row": 65
+    },
+    "H058": {
+      "mode": "partial",
+      "related": [
+        "RS-W01",
+        "HT-W03"
+      ],
+      "note": "Bring in kitchen and banquet tasks where appropriate.",
+      "title": "Food, beverage and banquets",
+      "workbook_row": 63
+    },
+    "H061": {
+      "mode": "compare",
+      "related": [
+        "HT-W04"
+      ],
+      "note": "Use shift-specific documentation.",
+      "title": "Overnight, lone and guest-facing staff",
+      "workbook_row": 66
+    },
+    "H062": {
+      "mode": "compare",
+      "related": [
+        "BASE-W06",
+        "HT-A01"
+      ],
+      "note": "Link employee and guest exposures.",
+      "title": "Driving and employee transportation",
+      "workbook_row": 67
+    },
+    "H063": {
+      "mode": "partial",
+      "related": [
+        "BASE-W04"
+      ],
+      "note": "Keep training and turnover analysis in the hotel guide.",
+      "title": "Hiring, training and turnover",
+      "workbook_row": 68
+    },
+    "H064": {
+      "mode": "compare",
+      "related": [
+        "BASE-W04",
+        "HT-W02"
+      ],
+      "note": "Retain separate incident and benefit records.",
+      "title": "OSHA logs and reporting responsibility",
+      "workbook_row": 69
+    },
+    "H065": {
+      "mode": "compare",
+      "related": [
+        "BASE-W04",
+        "HT-W02"
+      ],
+      "note": "Retain separate incident and benefit records.",
+      "title": "Claim quality and development",
+      "workbook_row": 70
+    },
+    "H066": {
+      "mode": "calculation",
+      "related": [
+        "BASE-W04",
+        "BASE-B05"
+      ],
+      "note": "Compare period and denominator before invoking reviewed arithmetic.",
+      "title": "Frequency, severity and denominators",
+      "workbook_row": 71
+    },
+    "H067": {
+      "mode": "compare",
+      "related": [
+        "BASE-W05"
+      ],
+      "note": "Use documented placements and duration.",
+      "title": "Lost time and recovery",
+      "workbook_row": 72
+    },
+    "H068": {
+      "mode": "compare",
+      "related": [
+        "BASE-W05",
+        "BASE-W06"
+      ],
+      "note": "Include severe loss development and staff concentration.",
+      "title": "Severe claims and litigation",
+      "workbook_row": 73
+    },
+    "H069": {
+      "mode": "compare",
+      "related": [
+        "BASE-W05",
+        "BASE-W06"
+      ],
+      "note": "Include severe loss development and staff concentration.",
+      "title": "Employee concentration and catastrophe",
+      "workbook_row": 74
+    },
+    "H070": {
+      "mode": "compare",
+      "related": [
+        "HT-X02",
+        "BASE-X01"
+      ],
+      "note": "Distinguish workers compensation, employers liability and excess.",
+      "title": "Employers liability and excess",
+      "workbook_row": 75
+    },
+    "H071": {
+      "mode": "human",
+      "related": [
+        "BASE-W02"
+      ],
+      "note": "Audit facts can be compared. Keep premium analysis outside the agent.",
+      "title": "Premium and final audit",
+      "workbook_row": 76
+    },
+    "H072": {
+      "mode": "compare",
+      "related": [
+        "LC-W01",
+        "LC-W02"
+      ],
+      "note": "Use when retained programs apply.",
+      "title": "Retentions and administrator quality",
+      "workbook_row": 77
+    },
+    "H073": {
+      "mode": "human",
+      "related": [
+        "BASE-B03"
+      ],
+      "note": "Monitoring commitments belong to the responsible reviewer.",
+      "title": "Ongoing monitoring",
+      "workbook_row": 78
+    },
+    "H074": {
+      "mode": "compare",
+      "related": [
+        "BASE-A01",
+        "HT-A04"
+      ],
+      "note": "Review actual driver, unit, ownership and trip purpose.",
+      "title": "Driving exposure with or without a fleet",
+      "workbook_row": 79
+    },
+    "H085": {
+      "mode": "compare",
+      "related": [
+        "BASE-A01",
+        "HT-A04"
+      ],
+      "note": "Review actual driver, unit, ownership and trip purpose.",
+      "title": "Employee-owned vehicles",
+      "workbook_row": 90
+    },
+    "H086": {
+      "mode": "compare",
+      "related": [
+        "BASE-A01",
+        "HT-A04"
+      ],
+      "note": "Review actual driver, unit, ownership and trip purpose.",
+      "title": "Hired and rental vehicles",
+      "workbook_row": 91
+    },
+    "H075": {
+      "mode": "compare",
+      "related": [
+        "BASE-A02"
+      ],
+      "note": "Retain lease, garaging and substitute unit details.",
+      "title": "Ownership, title and named insured",
+      "workbook_row": 80
+    },
+    "H076": {
+      "mode": "compare",
+      "related": [
+        "BASE-A02"
+      ],
+      "note": "Retain lease, garaging and substitute unit details.",
+      "title": "Vehicle schedule and configuration",
+      "workbook_row": 81
+    },
+    "H077": {
+      "mode": "compare",
+      "related": [
+        "BASE-A02"
+      ],
+      "note": "Retain lease, garaging and substitute unit details.",
+      "title": "Overnight garaging and physical concentration",
+      "workbook_row": 82
+    },
+    "H078": {
+      "mode": "compare",
+      "related": [
+        "BASE-A04"
+      ],
+      "note": "Verify mileage basis, radius and dispatch.",
+      "title": "Annual mileage, radius and vehicle use",
+      "workbook_row": 83
+    },
+    "H080": {
+      "mode": "compare",
+      "related": [
+        "BASE-A04"
+      ],
+      "note": "Verify mileage basis, radius and dispatch.",
+      "title": "Route, schedule and operating conditions",
+      "workbook_row": 85
+    },
+    "H079": {
+      "mode": "compare",
+      "related": [
+        "HT-A01"
+      ],
+      "note": "Consider peak passenger loads.",
+      "title": "Passenger demand and peak loads",
+      "workbook_row": 84
+    },
+    "H081": {
+      "mode": "specialist",
+      "related": [
+        "HT-A01",
+        "HT-A02"
+      ],
+      "note": "Confirm applicability, legal requirements and operating authority separately.",
+      "title": "Payment and interstate character",
+      "workbook_row": 86
+    },
+    "H082": {
+      "mode": "specialist",
+      "related": [
+        "HT-A01",
+        "HT-A02"
+      ],
+      "note": "Confirm applicability, legal requirements and operating authority separately.",
+      "title": "Operating authority and regulatory scope",
+      "workbook_row": 87
+    },
+    "H083": {
+      "mode": "specialist",
+      "related": [
+        "HT-A01",
+        "HT-A02"
+      ],
+      "note": "Confirm applicability, legal requirements and operating authority separately.",
+      "title": "Financial responsibility and contract limits",
+      "workbook_row": 88
+    },
+    "H084": {
+      "mode": "compare",
+      "related": [
+        "HT-A02"
+      ],
+      "note": "Compare vendor commitment with exception trips.",
+      "title": "Outsourced passenger services",
+      "workbook_row": 89
+    },
+    "H087": {
+      "mode": "compare",
+      "related": [
+        "HT-A03"
+      ],
+      "note": "Check vehicle custody and garage-related wording.",
+      "title": "Valet and garagekeepers",
+      "workbook_row": 92
+    },
+    "H088": {
+      "mode": "compare",
+      "related": [
+        "HT-A04"
+      ],
+      "note": "Verify road use and user type.",
+      "title": "Resort carts, trailers and guest rentals",
+      "workbook_row": 93
+    },
+    "H089": {
+      "mode": "compare",
+      "related": [
+        "BASE-A03"
+      ],
+      "note": "Authorized staff review driver evidence and exceptions.",
+      "title": "Driver selection and licensing",
+      "workbook_row": 94
+    },
+    "H090": {
+      "mode": "compare",
+      "related": [
+        "BASE-A03"
+      ],
+      "note": "Authorized staff review driver evidence and exceptions.",
+      "title": "Driver proficiency and supervision",
+      "workbook_row": 95
+    },
+    "H094": {
+      "mode": "compare",
+      "related": [
+        "BASE-A03"
+      ],
+      "note": "Authorized staff review driver evidence and exceptions.",
+      "title": "Telematics and corrective action",
+      "workbook_row": 99
+    },
+    "H091": {
+      "mode": "compare",
+      "related": [
+        "BASE-A05"
+      ],
+      "note": "Match duty and repair evidence to the vehicle and period.",
+      "title": "Fatigue, distraction and dual roles",
+      "workbook_row": 96
+    },
+    "H092": {
+      "mode": "compare",
+      "related": [
+        "BASE-A05"
+      ],
+      "note": "Match duty and repair evidence to the vehicle and period.",
+      "title": "Vehicle condition, recalls and substitutes",
+      "workbook_row": 97
+    },
+    "H093": {
+      "mode": "partial",
+      "related": [
+        "HT-A01"
+      ],
+      "note": "Retain passenger boarding and luggage controls in the hotel guide.",
+      "title": "Boarding, luggage and collision prevention",
+      "workbook_row": 98
+    },
+    "H095": {
+      "mode": "compare",
+      "related": [
+        "BASE-A06"
+      ],
+      "note": "Compare crash and claim records without inferring fault.",
+      "title": "Commercial auto loss history",
+      "workbook_row": 100
+    },
+    "H096": {
+      "mode": "calculation",
+      "related": [
+        "BASE-B05",
+        "BASE-A06"
+      ],
+      "note": "Deduplicate events and preserve claimants before any calculation.",
+      "title": "Crash frequency and severity",
+      "workbook_row": 101
+    },
+    "H097": {
+      "mode": "partial",
+      "related": [
+        "BASE-A02",
+        "BASE-A06"
+      ],
+      "note": "Use actual declarations and jurisdiction-specific forms.",
+      "title": "Coverage by use and insured",
+      "workbook_row": 102
+    },
+    "H098": {
+      "mode": "partial",
+      "related": [
+        "BASE-A02",
+        "BASE-A06"
+      ],
+      "note": "Use actual declarations and jurisdiction-specific forms.",
+      "title": "Physical damage and local coverages",
+      "workbook_row": 103
+    },
+    "H099": {
+      "mode": "compare",
+      "related": [
+        "HT-X01",
+        "BASE-X04"
+      ],
+      "note": "Trace passenger and occurrence definitions.",
+      "title": "Umbrella, limits and one severe accident",
+      "workbook_row": 104
+    },
+    "H100": {
+      "mode": "human",
+      "related": [
+        "LC-X02"
+      ],
+      "note": "Keep pricing and total-cost judgments outside the agent.",
+      "title": "Pricing, deductibles and retained cost",
+      "workbook_row": 105
+    },
+    "H101": {
+      "mode": "compare",
+      "related": [
+        "LC-A01",
+        "BASE-B03"
+      ],
+      "note": "Reconcile acquisition and renewal dates.",
+      "title": "Acquisitions, monitoring and renewal",
+      "workbook_row": 106
+    },
+    "H102": {
+      "mode": "specialist",
+      "related": [],
+      "note": "Separate specialty review. Workbench currently routes five P&C lines.",
+      "title": "Cyber and reservations dependency",
+      "workbook_row": 107
+    },
+    "H103": {
+      "mode": "specialist",
+      "related": [],
+      "note": "Separate specialty review. Workbench currently routes five P&C lines.",
+      "title": "Crime and employee dishonesty",
+      "workbook_row": 108
+    },
+    "H104": {
+      "mode": "specialist",
+      "related": [],
+      "note": "Separate specialty review. Workbench currently routes five P&C lines.",
+      "title": "Employment practices",
+      "workbook_row": 109
+    },
+    "H105": {
+      "mode": "specialist",
+      "related": [],
+      "note": "Separate specialty review. Workbench currently routes five P&C lines.",
+      "title": "Directors and officers",
+      "workbook_row": 110
+    },
+    "H106": {
+      "mode": "specialist",
+      "related": [],
+      "note": "Separate specialty review. Workbench currently routes five P&C lines.",
+      "title": "Environmental liability",
+      "workbook_row": 111
+    },
+    "H107": {
+      "mode": "specialist",
+      "related": [],
+      "note": "Separate specialty review. Workbench currently routes five P&C lines.",
+      "title": "Construction and builders risk",
+      "workbook_row": 112
+    },
+    "H108": {
+      "mode": "compare",
+      "related": [
+        "BASE-B04",
+        "HT-P02"
+      ],
+      "note": "Show retained, self-paid and reported loss history separately.",
+      "title": "Loss history and valuation date",
+      "workbook_row": 113
+    },
+    "H109": {
+      "mode": "compare",
+      "related": [
+        "BASE-B04",
+        "HT-P02"
+      ],
+      "note": "Show retained, self-paid and reported loss history separately.",
+      "title": "Uninsured and retained losses",
+      "workbook_row": 114
+    },
+    "H110": {
+      "mode": "compare",
+      "related": [
+        "LC-G02"
+      ],
+      "note": "Preserve litigation, valuation and claim context.",
+      "title": "Large, open and litigated losses",
+      "workbook_row": 115
+    },
+    "H111": {
+      "mode": "calculation",
+      "related": [
+        "BASE-B05"
+      ],
+      "note": "Use reviewed loss development and trend logic outside model reasoning.",
+      "title": "Frequency and severity",
+      "workbook_row": 116
+    },
+    "H112": {
+      "mode": "calculation",
+      "related": [
+        "BASE-B05"
+      ],
+      "note": "Use reviewed loss development and trend logic outside model reasoning.",
+      "title": "Ultimate and prospective cost",
+      "workbook_row": 117
+    },
+    "H113": {
+      "mode": "compare",
+      "related": [
+        "BASE-P07"
+      ],
+      "note": "Document building match, map date and elevation evidence.",
+      "title": "Flood and first-floor exposure",
+      "workbook_row": 118
+    },
+    "H114": {
+      "mode": "partial",
+      "related": [
+        "BASE-P08"
+      ],
+      "note": "Original guide carries separate peril checks. Add dedicated hazard evidence for each site.",
+      "title": "Wind and coastal surge",
+      "workbook_row": 119
+    },
+    "H115": {
+      "mode": "partial",
+      "related": [
+        "BASE-P08"
+      ],
+      "note": "Original guide carries separate peril checks. Add dedicated hazard evidence for each site.",
+      "title": "Hail, convective storm and freeze",
+      "workbook_row": 120
+    },
+    "H116": {
+      "mode": "partial",
+      "related": [
+        "BASE-P08"
+      ],
+      "note": "Original guide carries separate peril checks. Add dedicated hazard evidence for each site.",
+      "title": "Earthquake and ground conditions",
+      "workbook_row": 121
+    },
+    "H117": {
+      "mode": "partial",
+      "related": [
+        "BASE-P08"
+      ],
+      "note": "Original guide carries separate peril checks. Add dedicated hazard evidence for each site.",
+      "title": "Wildfire and smoke",
+      "workbook_row": 122
+    },
+    "H118": {
+      "mode": "compare",
+      "related": [
+        "LC-P01"
+      ],
+      "note": "Keep model inputs, assumptions and exceptions visible.",
+      "title": "Portfolio data and model quality",
+      "workbook_row": 123
+    },
+    "H119": {
+      "mode": "calculation",
+      "related": [
+        "LC-P01",
+        "LC-P02"
+      ],
+      "note": "Modeling and capacity decisions remain with approved tools and people.",
+      "title": "Expected loss, tail and capacity",
+      "workbook_row": 124
+    },
+    "H120": {
+      "mode": "partial",
+      "related": [
+        "HT-P01",
+        "BASE-B03"
+      ],
+      "note": "Retain investment thesis, deferred capital and funding review.",
+      "title": "Investment thesis, leverage and exit",
+      "workbook_row": 125
+    },
+    "H121": {
+      "mode": "partial",
+      "related": [
+        "HT-P01",
+        "BASE-B03"
+      ],
+      "note": "Retain investment thesis, deferred capital and funding review.",
+      "title": "Capital spending and deferred maintenance",
+      "workbook_row": 126
+    },
+    "H122": {
+      "mode": "compare",
+      "related": [
+        "LC-G01",
+        "LC-X04"
+      ],
+      "note": "Identify prior coverage and entity changes.",
+      "title": "Acquisition cohorts and predecessor experience",
+      "workbook_row": 127
+    },
+    "H123": {
+      "mode": "compare",
+      "related": [
+        "LC-G01",
+        "LC-X04"
+      ],
+      "note": "Identify prior coverage and entity changes.",
+      "title": "Transaction and coverage continuity",
+      "workbook_row": 128
+    },
+    "H124": {
+      "mode": "human",
+      "related": [
+        "BASE-B01"
+      ],
+      "note": "Management integration and delegation require human review.",
+      "title": "Integration and delegated authority",
+      "workbook_row": 129
+    },
+    "H125": {
+      "mode": "out-of-scope",
+      "related": [],
+      "note": "Technical pricing is outside the Workbench handoff boundary.",
+      "title": "Property technical premium",
+      "workbook_row": 130
+    },
+    "H126": {
+      "mode": "out-of-scope",
+      "related": [],
+      "note": "Technical pricing is outside the Workbench handoff boundary.",
+      "title": "Casualty technical premium",
+      "workbook_row": 131
+    },
+    "H127": {
+      "mode": "compare",
+      "related": [
+        "BASE-P09",
+        "LC-P02"
+      ],
+      "note": "Read actual terms and keep any arithmetic outside the agent.",
+      "title": "Property limits, deductible and sublimits",
+      "workbook_row": 132
+    },
+    "H128": {
+      "mode": "compare",
+      "related": [
+        "BASE-X01",
+        "BASE-X02",
+        "LC-X01"
+      ],
+      "note": "Trace exclusions and attachments separately.",
+      "title": "Liability, umbrella and exclusions",
+      "workbook_row": 133
+    },
+    "H129": {
+      "mode": "compare",
+      "related": [
+        "BASE-B03",
+        "LC-X04"
+      ],
+      "note": "Check additions and continuity.",
+      "title": "New locations and construction changes",
+      "workbook_row": 134
+    },
+    "H130": {
+      "mode": "human",
+      "related": [
+        "LC-X02",
+        "LC-W02"
+      ],
+      "note": "Compare signed obligations. Reserve credit and financing judgment to people.",
+      "title": "Risk financing and total cost",
+      "workbook_row": 135
+    },
+    "H131": {
+      "mode": "human",
+      "related": [
+        "LC-X02",
+        "LC-W02"
+      ],
+      "note": "Compare signed obligations. Reserve credit and financing judgment to people.",
+      "title": "Obligor and collateral",
+      "workbook_row": 136
+    },
+    "H132": {
+      "mode": "human",
+      "related": [
+        "BASE-B03"
+      ],
+      "note": "Reviewer owns assessment, overrides, action, renewal scope and final disposition.",
+      "title": "Underwriting assessment and overrides",
+      "workbook_row": 137
+    },
+    "H133": {
+      "mode": "human",
+      "related": [
+        "BASE-B03"
+      ],
+      "note": "Reviewer owns assessment, overrides, action, renewal scope and final disposition.",
+      "title": "Favorable and adverse evidence",
+      "workbook_row": 138
+    },
+    "H134": {
+      "mode": "human",
+      "related": [
+        "BASE-B03"
+      ],
+      "note": "Reviewer owns assessment, overrides, action, renewal scope and final disposition.",
+      "title": "Quote, refer, condition or decline",
+      "workbook_row": 139
+    },
+    "H135": {
+      "mode": "human",
+      "related": [
+        "BASE-B03"
+      ],
+      "note": "Reviewer owns assessment, overrides, action, renewal scope and final disposition.",
+      "title": "Losses and action follow-up",
+      "workbook_row": 140
+    },
+    "H136": {
+      "mode": "human",
+      "related": [
+        "BASE-B03"
+      ],
+      "note": "Reviewer owns assessment, overrides, action, renewal scope and final disposition.",
+      "title": "Renewal and change in scope",
+      "workbook_row": 141
+    },
+    "H137": {
+      "mode": "human",
+      "related": [
+        "BASE-B03"
+      ],
+      "note": "Reviewer owns assessment, overrides, action, renewal scope and final disposition.",
+      "title": "Right depth of review",
+      "workbook_row": 142
+    }
+  }
+}
