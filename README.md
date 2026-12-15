@@ -2,14 +2,37 @@
 
 # Underwriting Intelligence Lab
 
-This project extends the hotel underwriting research to seven U.S. commercial specialties. It holds the underwriting evidence library, a proposed integration with UW Workbench and the original training cases.
+UW Intelligence supplies investigation methods for Property and Casualty underwriting. The first implementation focuses on U.S. admitted retail submissions. Its Python library scopes seven specialties across five lines and applies evidence rules to selected hotel questions.
 
-**Getting started on GitHub** — Use **Code → Download ZIP** and extract it, or clone the repository. Open the [specialty guide](intelligence/phase1/Specialty-Guide.html) or [Night Audit](academy/Night-Audit.html) locally in a browser. Both run offline without a server. External reference links require an internet connection.
+## Run a hotel investigation
 
-The guide is a research edition for human review. Phase 1B interviews and file validation are planned. The Workbench skills are a draft for evaluation.
+With Python 3.12 or newer, run these commands from the project root.
+
+```sh
+python3 -m uw_intelligence examples/investigations/hotel-casualty.json --brief
+python3 -m uw_intelligence examples/investigations/hotel-overflow.json --brief
+python3 -m uw_intelligence examples/investigations/hotel-vendor.json --brief
+```
+
+The same shuttle exposure leads to an open question, a supported discrepancy for review or corroboration for sampled trips as the records change. The examples supply reviewed labels. The engine runs offline and makes no underwriting disposition.
+
+- [Read the five hotel investigation briefs](docs/hotel-investigation-briefs.md)
+- [Investigation engine and case walkthroughs](docs/investigation-engine.md)
+- [Read-only UW Workbench adapter and verification](docs/workbench-investigation.md)
+- [Property and Casualty method drafts](integration/hotel_skills/README.md)
+- [Paired evaluation packets and scoring](evaluation/README.md)
+
+## Try the manual submission review
+
+Open [UW Intelligence · Submission Review](intelligence/phase1b/Submission-Review.html) locally in a browser. On GitHub, download the HTML file first. It runs offline with no installation.
+
+The admitted retail pilot opens with a fictional hotel. Select **Try a sample reply from engineering**, confirm the scope and select **Add record**. Compare the survey with the invoice, record your conclusion and open **Handoff**. Use **New review** for a de-identified account. Save a local JSON file to resume later.
+
+[How the review works](intelligence/phase1b/README.md) covers the seven specialties, evidence states and test instructions. Interviews, historical validation and integration with a live UW Workbench remain future work.
 
 ## Underwriting intelligence
 
+- [Admitted retail underwriting decisions](docs/admitted-retail-underwriting.md) describes how evidence, technical pricing, coverage, authority and outcome review fit together in a hotel case.
 - [Phase 1B research plan — Why did this submission reach us?](docs/plans/2026-12-14-0017-phase-1b-placement-intelligence-plan.md) compares retail admitted and wholesale E&S placements and proposes a four-week pilot to test which information improves underwriting decisions.
 - [Open the Phase 1 field guide](intelligence/phase1/Specialty-Guide.html) for all seven specialties. Choose operations, account size and lines, then review the evidence, interview examples and triggers for follow-up.
 - [Use the Phase 1 Excel workbook](intelligence/phase1/outputs/phase1/Specialty-Underwriting.xlsx) for the six new specialties and [the hotel workbook](research/Hotel-Underwriting-Guide-WC-and-Auto.xlsx) for hospitality.

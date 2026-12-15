@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uw-intelligence"
+version = "0.1.0"
+description = "Evidence-led investigation planning for U.S. admitted retail submissions"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+uw-investigate = "uw_intelligence.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["uw_intelligence"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"intelligence/phase1/knowledge.json" = "uw_intelligence/knowledge.json"
+
+[tool.hatch.build.targets.sdist]
+include = ["/uw_intelligence", "/intelligence/phase1/knowledge.json", "/pyproject.toml"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

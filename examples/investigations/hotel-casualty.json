@@ -1,0 +1,55 @@
+{
+  "contract": "admitted-retail.investigation.v1",
+  "reference": "SYN-HOTEL-001",
+  "agent": "casualty",
+  "subject": {
+    "entity": "Alder Quay Hotels",
+    "site": "Seaport Hotel",
+    "period": "November 2026"
+  },
+  "lines": [
+    "property",
+    "general_liability",
+    "commercial_auto",
+    "workers_compensation",
+    "excess"
+  ],
+  "sectors": [
+    "hotels"
+  ],
+  "annual_revenue_usd": "28000000.00",
+  "locations": 3,
+  "large_casualty": false,
+  "observations": [
+    {
+      "code": "no_owned_vehicles",
+      "document": "D1",
+      "page": 1,
+      "quote": "The hotel owns no vehicles.",
+      "subject": {
+        "entity": "Alder Quay Hotels",
+        "site": "Seaport Hotel",
+        "period": "November 2026"
+      },
+      "origin": "vehicle-schedule",
+      "evidence": "verified",
+      "stale": false,
+      "basis": "Airport transfers including overflow"
+    },
+    {
+      "code": "service_advertised",
+      "document": "D2",
+      "page": 1,
+      "quote": "Complimentary airport transfers are available on request.",
+      "subject": {
+        "entity": "Alder Quay Hotels",
+        "site": "Seaport Hotel",
+        "period": "November 2026"
+      },
+      "origin": "guest-services",
+      "evidence": "verified",
+      "stale": false,
+      "basis": "Airport transfers including overflow"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "contract": "admitted-retail.investigation.v1",
+  "reference": "SYN-HOTEL-001",
+  "agent": "property",
+  "subject": {
+    "entity": "Alder Quay Hotels",
+    "site": "Seaport Hotel",
+    "period": "November 2026"
+  },
+  "lines": [
+    "property",
+    "general_liability",
+    "commercial_auto",
+    "workers_compensation",
+    "excess"
+  ],
+  "sectors": [
+    "hotels"
+  ],
+  "annual_revenue_usd": "28000000.00",
+  "locations": 3,
+  "large_casualty": false,
+  "observations": [
+    {
+      "code": "reported_exit",
+      "document": "D1",
+      "page": 1,
+      "quote": "The incumbent is getting off the account.",
+      "subject": {
+        "entity": "Alder Quay Hotels",
+        "site": "Seaport Hotel",
+        "period": "November 2026"
+      },
+      "origin": "producer-email",
+      "evidence": "verified",
+      "stale": false,
+      "basis": "Requested replacement at January renewal"
+    },
+    {
+      "code": "full_roof_reported",
+      "document": "D2",
+      "page": 1,
+      "quote": "All roof sections were replaced this year.",
+      "subject": {
+        "entity": "Alder Quay Hotels",
+        "site": "Seaport Hotel",
+        "period": "November 2026"
+      },
+      "origin": "property-schedule",
+      "evidence": "verified",
+      "stale": false,
+      "basis": "Main building roof following September works"
+    },
+    {
+      "code": "wing_invoice",
+      "document": "D3",
+      "page": 1,
+      "quote": "West wing membrane and flashing replaced in September.",
+      "subject": {
+        "entity": "Alder Quay Hotels",
+        "site": "Seaport Hotel",
+        "period": "November 2026"
+      },
+      "origin": "invoice-481",
+      "evidence": "verified",
+      "stale": false,
+      "basis": "Main building roof following September works"
+    },
+    {
+      "code": "repeat_water_events",
+      "document": "D4",
+      "page": 1,
+      "quote": "Three separate water entry reports in the east wing this month.",
+      "subject": {
+        "entity": "Alder Quay Hotels",
+        "site": "Seaport Hotel",
+        "period": "November 2026"
+      },
+      "origin": "engineering-log",
+      "evidence": "verified",
+      "stale": false,
+      "basis": "East wing water incidents"
+    }
+  ]
+}
