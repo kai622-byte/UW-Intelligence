@@ -52,7 +52,7 @@ Give a promised improvement little weight in pricing a one-year policy. Start wi
 - **Weight the exposure remaining.** Include the possibility of delay or noncompletion. Use the share of preventable losses expected after the improvement takes effect. Half a year remaining implies half the annual benefit only if that exposure is uniform. Check for seasonality and any credit already in the model.
 - **Revisit at renewal.** Record the effective date, verification and any recurrence. Test the next term on its own evidence. Keep expected loss changes separate from premium changes permitted under the rating plan.
 
-**Current implementation.** The [admitted retail pilot](../intelligence/phase1b/Submission-Review.html) covers the placement, evidence review and next action. The remaining sections describe the downstream underwriting process. The pilot leaves pricing and authority with their existing owners.
+**Current implementation.** The [admitted retail pilot](../intelligence/phase1b/Submission-Review.html) covers manual placement and evidence review. The [Python agent](agent-behavior.md) applies the seven principles to investigation actions and a [separate review of one pricing option](pricing-review.md). The underwriter and pricing team retain authority. The broader downstream process below includes work outside this pilot.
 
 ## 1. How underwriting evidence changes the technical price
 

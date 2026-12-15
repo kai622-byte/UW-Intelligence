@@ -22,6 +22,14 @@ Use only the relevant branches below. Cross-reference a record from another line
 - **General liability · H045.** Compare the executed agreement and insurance obligations to the named parties, services and dates in the available policy records. A certificate alone leaves the transfer of responsibility unresolved.
 - **Excess · H128.** Match underlying policies, participating entities, retentions, attachment terms and transport restrictions to the actual operations for the period. Leave the coverage determination to a person.
 
+## Decide what deserves another record
+
+Screen the available submission across all assigned lines. Treat an outside reference as a lead until its identity, activity and dates are verified. If a material question survives the available checks, give the underwriter one proposed question for the relevant parties. Never send a request.
+
+For a verified staff exception, compare driver authorization (H089), actual job duties (H051), employee mileage including unreimbursed use (H085), rental days and costs (H086), and any related valet procedures (H087) within the assigned lines. Ask for an explanation. Broaden review only when a recurring exception, inadequate explanation or common reporting weakness connects the records.
+
+When dispatches support the vendor, close the operator question for those trips. Verify common practice before extending to other hotels. Prioritize peak loads, varying procedures and weak controls in any additional sample. Treat an unexplained exit by an established writer of this line as a reason for prompt verification. Keep line-specific exposure evidence separate.
+
 ## Recording
 
 Read `recording-findings` before `record_finding`. Check `get_conflicts` before recording a disagreement. Cite a supported difference once, using exact words and page numbers from this run or the supplied fact references. A forwarded copy adds no independent support. Keep personal details out of the finding. A missing document alone cannot support a discrepancy. Leave unsupported inferences unresolved.

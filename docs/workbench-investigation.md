@@ -38,6 +38,12 @@ review = review_run(
 
 The host must use the current run's own ledger and retain the returned review within that run's access boundary. Workbench references can be reused in a different run. Do not mix snapshots or render an old reference against a new ledger. The adapter does not accept raw evidence verdicts, past findings, a skill version supplied by a model, a requested line override or tenant IDs.
 
+### Opt into the action plan
+
+Pass `with_actions=True` to the call above to get the [agent result](agent-behavior.md). An optional `context` supplies reviewed assessments for this same file. The adapter rechecks access to the run's document records, removes exact verified excerpts from the remaining page text and searches that text for leads. With `citations=[]` it can locate likely evidence on pages the agent has already read. Only reviewed citations checked by Workbench may establish an issue. Unclassified text stays local and the result includes only its page pointers.
+
+The adapter accepts neither pricing inputs nor a caller's page collection. The separate host pricing review uses an authorized, scoped pricing record. No Workbench prompt, deployed skill, tenant configuration or database record changes when the adapter runs.
+
 ### What can be piloted separately
 
 The [draft Markdown methods](../integration/hotel_skills/README.md) use the existing skill format. They can be evaluated through Workbench's normal configuration approval path. Loading approved instructions alone cannot connect the Python engine. The [older specialty archive](../intelligence/Workbench-review.md) is a separate research snapshot. Do not overwrite an active tenant's version with either seed baseline.

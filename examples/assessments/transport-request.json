@@ -1,0 +1,12 @@
+{
+  "reference": "SYN-HOTEL-001",
+  "subject": {"entity": "Alder Quay Hotels", "site": "Seaport Hotel", "period": "November 2026"},
+  "topics": {
+    "shuttle": {
+      "basis": "Airport transfers including overflow",
+      "impact": "pricing",
+      "search": "exhausted",
+      "reason": "In this exercise the file and approved sources leave the vehicle, driver and frequency of overflow trips unresolved."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "reference": "SYN-HOTEL-001",
+  "subject": {"entity": "Alder Quay Hotels", "site": "Seaport Hotel", "period": "November 2026"},
+  "topics": {
+    "placement": {
+      "basis": "Requested replacement at January renewal",
+      "incumbent": "established_in_line",
+      "line": "property",
+      "source": "Fictional underwriting market review for this exercise",
+      "period": "2025",
+      "broker": "indirect",
+      "market": "withdrawal_reported",
+      "reason": "Assume an experienced property incumbent and an indirect report of a territorial exit. Confirm the actual reason for this account."
+    }
+  }
+}

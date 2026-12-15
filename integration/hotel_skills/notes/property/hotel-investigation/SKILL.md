@@ -21,6 +21,14 @@ Use `get_losses` and the available incident logs and work orders to trace the af
 
 Compare the stated prevention plan to installation, test and response records for that wing. Keep planned work separate from documented use. A control tested at one hotel establishes nothing about its use at another.
 
+## Decide what deserves another record
+
+Screen the available file before proposing a request. Verify an unexplained exit promptly when evidence shows an established incumbent in this line. Check the producer's sources and market conditions while reviewing the building. Test timing against inspections and repairs. A matching territorial withdrawal can resolve placement while a roof question stays open.
+
+Investigate related renovation records and seek an explanation first. Broaden only for a supported connection. Limit conclusions to the reviewed sections and periods. Select additional records by severity, variation and control reliability. Combine material gaps for underwriter review after available sources are exhausted.
+
+Separate a promise, funded work and verified completion. Pass effective date, evidence of loss cause and remaining seasonal exposure to the pricing reviewer. Leave any adjustment, authority decision and commercial rationale with their owners.
+
 ## Recording
 
 Read `recording-findings` before `record_finding`. Check `get_conflicts` for an existing disagreement. Record a supported difference once, using sources served in this run. Copy a page's exact words and page number or use the supplied reference for a fact. A forwarded copy is the same source. Leave missing records unresolved. Never turn silence into a contradiction or an assumption about coverage.

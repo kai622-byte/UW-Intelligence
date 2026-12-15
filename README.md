@@ -4,6 +4,16 @@
 
 UW Intelligence supplies investigation methods for Property and Casualty underwriting. The first implementation focuses on U.S. admitted retail submissions. Its Python library scopes seven specialties across five lines and applies evidence rules to selected hotel questions.
 
+## Try the seven underwriting principles
+
+From the repository root, run `python3 -m evaluation.workshop` with Python 3.12 or newer. Open the resulting `dist/Agent-Workshop.html` locally. Select **Roof and water** and switch between the survey, notice and combined records. In **Pricing discretion**, remove the rationale or change authority to see when the agent requests further review. The offline viewer replays 15 scenarios computed by the Python package.
+
+For a new run, use the [agent guide](docs/agent-behavior.md). The optional action plan screens supplied material, prioritizes evidence, proposes limited follow-up and checks one pricing option. All results are for human review.
+
+```sh
+python3 -m uw_intelligence examples/investigations/hotel-survey.json --agent --pricing examples/pricing/hotel-promise.json --brief
+```
+
 ## Run a hotel investigation
 
 With Python 3.12 or newer, run these commands from the project root.

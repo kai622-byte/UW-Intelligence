@@ -9,6 +9,7 @@ from types import SimpleNamespace
 from uuid import uuid4
 
 from uw_intelligence import catalog
+from uw_intelligence.agent import run_agent
 from uw_intelligence.engine import CITATION_KEYS, investigate
 from uw_intelligence.workbench import review_run
 
@@ -110,6 +111,35 @@ class WorkbenchTests(unittest.TestCase):
                 self.assertEqual(report, investigate(self.fixture))
                 self.assertNotIn(str(self.org), json.dumps(report))
                 self.assertNotIn(str(self.docs[0].id), json.dumps(report))
+                self.assertEqual(self.review(with_actions=True), run_agent(self.fixture))
+
+    def test_action_mode_screens_unclassified_pages_within_run(self):
+        self.load("hotel-survey")
+        self.citations.clear()
+        original = self.ctx.ledger.pages.copy()
+        result = self.review(with_actions=True)
+        self.assertFalse(result["investigation"]["issues"])
+        self.assertIsNone(result["pricing"])
+        self.assertIn("review_lead", {a["kind"] for a in result["actions"]})
+        self.assertNotIn(original[("D6", 1)], json.dumps(result))
+        self.assertNotIn(str(self.docs[-1].id), json.dumps(result))
+        self.assertEqual(self.ctx.ledger.pages, original)
+        self.docs[-1].submission_id = uuid4()
+        with self.assertRaises(self.refused):
+            self.review(with_actions=True)
+
+    def test_unclassified_text_beside_a_citation_stays_a_lead(self):
+        self.load("hotel-vendor")
+        self.ctx.ledger.pages["D4", 1] += " The hotel rented vans for other events."
+        plan = self.review(with_actions=True)
+        leads = [a for a in plan["actions"] if a["kind"] == "review_lead"]
+        self.assertEqual(len(leads), 1)
+        self.assertIn("H086", leads[0]["checks"])
+        self.assertNotIn("rented vans", json.dumps(plan))
+        self.assertEqual(plan["investigation"], self.review())
+        self.citations[-1]["evidence"] = "verified"
+        with self.assertRaises(ValueError):
+            self.review(with_actions=True)
 
     def test_unread_or_invented_quote_held_without_echo(self):
         for change in (

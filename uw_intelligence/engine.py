@@ -6,7 +6,7 @@ from collections import defaultdict
 from . import catalog, methods
 
 CONTRACT = "admitted-retail.investigation.v1"
-ENGINE_VERSION = "0.1.0"
+ENGINE_VERSION = "0.2.0"
 DISCIPLINES = {
     "property": ("property",),
     "casualty": ("general_liability", "commercial_auto", "workers_compensation", "excess"),
@@ -145,6 +145,11 @@ def _group(request: dict) -> tuple[dict, list]:
 def investigate(request: dict) -> dict:
     """Consume a full, host-checked snapshot, not a partial update or a model's self-assessment."""
     plan, assigned = _scope(request)
+    return _evaluate(request, plan, assigned)
+
+
+def _evaluate(request: dict, plan: dict, assigned: list[str]) -> dict:
+    """Evaluate once against the same scoped catalog used for initial screening."""
     rows = {row["id"]: row for row in plan["rows"]}
     groups, held = _group(request)
     issues = []

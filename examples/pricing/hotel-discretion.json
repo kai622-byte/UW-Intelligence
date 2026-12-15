@@ -1,0 +1,17 @@
+{
+  "reference": "SYN-DISCRETION-001",
+  "line": "property",
+  "policy_start": "2027-01-01",
+  "policy_end": "2028-01-01",
+  "terms_version": "A-water-deductible-25000",
+  "technical_target": "120000.00",
+  "economic_floor": "108000.00",
+  "premium": "112000.00",
+  "broker_estimate": "112000.00",
+  "expected_losses": "84000.00",
+  "other_costs": "24640.00",
+  "rating_support": "Illustrative worksheet A supports $112,000 with a $25,000 water deductible.",
+  "risk_understood": true,
+  "within_authority": true,
+  "economic_rationale": "The expected $11,200 contribution leaves $3,360 after overhead. Capacity has no better identified use."
+}

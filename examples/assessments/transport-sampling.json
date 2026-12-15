@@ -1,0 +1,12 @@
+{
+  "reference": "SYN-HOTEL-001",
+  "subject": {"entity": "Alder Quay Hotels", "site": "Seaport Hotel", "period": "November 2026"},
+  "topics": {
+    "shuttle": {
+      "basis": "Airport transfers including overflow",
+      "severity": "high",
+      "variation": "high",
+      "reason": "Assume a seasonal holiday surge and larger vans at peak occupancy. November may miss the highest passenger loads."
+    }
+  }
+}

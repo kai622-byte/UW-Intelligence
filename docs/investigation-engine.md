@@ -1,6 +1,6 @@
 # UW Intelligence investigation engine
 
-**Version 0.1.0 · U.S. admitted retail · Local pilot**
+**Version 0.2.0 · U.S. admitted retail · Local pilot**
 
 A submission can have zero recorded discrepancies and still leave an important question unanswered. The engine keeps the open question visible, identifies which requested lines it affects and preserves the evidence that prompted it. It uses the [existing Phase 1 catalog](../intelligence/phase1/knowledge.json). UW Workbench remains responsible for the user interface, authorized records and underwriting workflow.
 
@@ -20,7 +20,7 @@ In Cases 4 and 5, test each new document independently. Adding only the territor
 
 [Limit credit to the benefit during the policy term](admitted-retail-underwriting.md#agreed-principle-7--limit-credit-to-the-benefit-during-the-policy-term). In the Case 5 pricing exercise, track the east-wing replacement promise separately from evidence of completed work and evidence that water entry has stopped. Keep the water question open until the cause and effectiveness of the repair are established. Pass timing and remaining exposure to pricing for review.
 
-The current pilot evaluates supplied observations and lists untouched checks. Automated source gathering, prioritization by materiality and incumbent experience, broader credibility review, exposure measurement, sampling across locations and tracking future improvements remain design goals.
+The [optional agent plan](agent-behavior.md) screens available text and uses reviewed facts and host assessments to prioritize records, limit extensions, suggest samples, prioritize incumbent research and request exposure measurements. It also supports a separate [pricing review](pricing-review.md). Retrieval from live sources, automatic exposure estimation and persistent tracking of improvements remain outside the pilot.
 
 ## Walk through one account
 

@@ -17,8 +17,10 @@ def review_run(
     locations=None,
     large_casualty=False,
     source_families=None,
+    with_actions=False,
+    context=None,
 ):
-    """Review human-tagged, document-page citations against the current run.
+    """Review human-tagged citations, optionally screening other run-local text for leads.
 
     Accept no caller-supplied verification verdicts, tenant IDs or requested lines.
     The host can group separate documents that copy the same original via
@@ -34,6 +36,8 @@ def review_run(
         raise TypeError("Expected a list of reviewed citations")
     if source_families is not None and not isinstance(source_families, dict):
         raise TypeError("Expected a source family mapping")
+    if type(with_actions) is not bool or (context is not None and not with_actions):
+        raise ValueError("Enable with_actions to supply host assessments")
     ctx.user(Permission.AGENT_RUN)
     submission = ctx.submission(ctx.user(Permission.SUBMISSION_READ))
     run = ctx.db.get(AgentRun, ctx.run_id)
@@ -55,11 +59,12 @@ def review_run(
     refs = {}
     origins = {}
     by_family = {}
+    pending = dict(ctx.ledger.pages) if with_actions else {}
     for citation in citations:
         validate_citation(citation, checked=False)
-        ref = citation["document"]
-        if ref in refs:
-            continue
+    documents = dict.fromkeys(c["document"] for c in citations)
+    documents.update(dict.fromkeys(ref for ref, _ in pending))
+    for ref in documents:
         served = ctx.ledger.get(ref)
         if served is None or served.kind != "document":
             refs[ref] = "unavailable"
@@ -95,6 +100,10 @@ def review_run(
         given = {k: c[k] for k in ("document", "page", "quote")}
         side = checks.check_side(ctx.db, ctx.organisation_id, ctx.ledger, given)
         origin = refs[c["document"]]
+        page = (c["document"], c["page"])
+        if page in pending and str(side.evidence) == "verified":
+            # Screen the remaining text. Never promote it to a verified observation.
+            pending[page] = pending[page].replace(c["quote"], "\n")
         observations.append(
             {
                 **c,
@@ -103,17 +112,26 @@ def review_run(
                 "stale": bool(side.source.get("changed_since_read")),
             }
         )
-    return investigate(
-        {
-            "contract": CONTRACT,
-            "reference": submission.reference,
-            "agent": str(ctx.agent),
-            "lines": [str(line) for line in assigned],
-            "subject": subject,
-            "sectors": sectors,
-            "annual_revenue_usd": annual_revenue_usd,
-            "locations": locations,
-            "large_casualty": large_casualty,
-            "observations": observations,
-        }
-    )
+    snapshot = {
+        "contract": CONTRACT,
+        "reference": submission.reference,
+        "agent": str(ctx.agent),
+        "lines": [str(line) for line in assigned],
+        "subject": subject,
+        "sectors": sectors,
+        "annual_revenue_usd": annual_revenue_usd,
+        "locations": locations,
+        "large_casualty": large_casualty,
+        "observations": observations,
+    }
+    if not with_actions:
+        return investigate(snapshot)
+
+    from .agent import run_agent
+
+    snapshot["pages"] = [
+        {"document": ref, "page": page, "quote": text}
+        for (ref, page), text in pending.items()
+        if refs[ref] != "unavailable" and text and text.strip()
+    ]
+    return run_agent(snapshot, context=context)

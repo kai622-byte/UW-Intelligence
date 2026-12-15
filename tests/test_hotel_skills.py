@@ -58,7 +58,19 @@ class HotelSkillsTests(unittest.TestCase):
         refs = {r["id"]: r["line"] for r in data["hotel_reference"]["decisions"]}
         expected = {
             "property": {"H009", "H014", "H023", "H024"},
-            "casualty": {"H009", "H074", "H084", "H062", "H045", "H128"},
+            "casualty": {
+                "H009",
+                "H045",
+                "H051",
+                "H062",
+                "H074",
+                "H084",
+                "H085",
+                "H086",
+                "H087",
+                "H089",
+                "H128",
+            },
         }
         for agent in AGENTS:
             note = (NOTES / agent / SKILL / "SKILL.md").read_text()

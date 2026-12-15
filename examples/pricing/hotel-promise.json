@@ -1,0 +1,32 @@
+{
+  "reference": "SYN-HOTEL-001",
+  "subject": {
+    "entity": "Alder Quay Hotels",
+    "site": "Seaport Hotel",
+    "period": "November 2026"
+  },
+  "line": "property",
+  "policy_start": "2027-01-01",
+  "policy_end": "2028-01-01",
+  "terms_version": "Seaport-January-renewal-1",
+  "technical_target": "1077777.78",
+  "economic_floor": null,
+  "premium": "950000.00",
+  "broker_estimate": "950000.00",
+  "expected_losses": "720000.00",
+  "other_costs": "250000.00",
+  "rating_support": null,
+  "risk_understood": false,
+  "within_authority": null,
+  "economic_rationale": null,
+  "improvement": {
+    "status": "promised",
+    "description": "Proposed east-wing roof replacement. The cause of water entry remains open.",
+    "effective_date": "2027-07-01",
+    "full_term_savings": "120000.00",
+    "completion_probability": "1.0",
+    "remaining_exposure": "0.5",
+    "exposure_basis": "Optimistic sensitivity only. Six months remain with equal monthly exposure.",
+    "already_reflected": false
+  }
+}
