@@ -77,7 +77,12 @@ The notes preserve the original research discussion. The expanded workbook is th
 
 ## Project conversations
 
-These links require access to the original T3 Code workspace.
+The [project roadmap](docs/project-roadmap.md) covers each team's charter, decisions, open questions and next exercise. The conversations below require access to the original T3 Code workspace.
 
-- [Underwriting Hospitality Property Risks](t3-thread://v2/b664a8fe-6898-4fea-b793-813056f22934/2e09dc9f-242f-45d7-9389-d5619839fac8)
-- [Hotel Underwriter — Property & Casualty Training Game](t3-thread://v2/b664a8fe-6898-4fea-b793-813056f22934/mcp:launch:56247d2568b6e889167c47874112e616d4cc570858e60c76823d5589457e9789)
+- [Headquarter](t3-thread://v2/b664a8fe-6898-4fea-b793-813056f22934/2e09dc9f-242f-45d7-9389-d5619839fac8) coordinates product strategy, architecture and integration.
+- [Underwriting Decision Framework](t3-thread://v2/b664a8fe-6898-4fea-b793-813056f22934/mcp:launch:460c3a4547997e595897e9997ae5ffc95a17c103f94f21bfd1584442c26b01a1) — Which uncertainty could change our decision?
+- [Industry Underwriting Intelligence](t3-thread://v2/b664a8fe-6898-4fea-b793-813056f22934/mcp:launch:605cee319c106b4fb7184b54e323268c75e5e0d5033df073e8a4b22973874ee7) — Which operations and records establish the exposure?
+- [Placement Intelligence](t3-thread://v2/b664a8fe-6898-4fea-b793-813056f22934/mcp:launch:51ca8e00a11410f8dcb0333f9c48d36fb615cbcae01add7e3ef7848afa1fed8b) — Why has this account reached us now?
+- [Actuarial Pricing Interaction](t3-thread://v2/b664a8fe-6898-4fea-b793-813056f22934/mcp:launch:8a671443f388ca9c7096f531a292a86b4c6a21910bb4147574419aded5ffac17) — What return do these terms support?
+- [UW Workbench Integration](t3-thread://v2/b664a8fe-6898-4fea-b793-813056f22934/mcp:launch:91c01ad1007f008b3e29ed18f9219e77090656784be9fc0a67debd10b6160ee9) — Can the agent support each conclusion with authorized evidence?
+- [Underwriting Simulation Academy](t3-thread://v2/b664a8fe-6898-4fea-b793-813056f22934/mcp:launch:56247d2568b6e889167c47874112e616d4cc570858e60c76823d5589457e9789) covers the separate training game.
